@@ -1,11 +1,41 @@
 {
-  "updated": "2026-11-28T15:18:40+00:00",
+  "updated": "2026-11-29T15:20:58+00:00",
   "window_days": 1,
   "datetype": "edat",
-  "count": 104,
+  "count": 84,
   "tier1_count": 6,
   "source": "PubMed (NCBI E-utilities)",
   "articles": [
+    {
+      "pmid": "43106699",
+      "title": "The role of the renin-angiotensin system in cisplatin-induced kidney disease: Pathophysiology and pharmacological interventions to improve cancer treatment.",
+      "abstract": "Cisplatin is a potent chemotherapeutic agent widely used as a standard treatment for various types of cancer. However, its clinical utility is limited by multiorgan toxicities, with nephrotoxicity being the most significant dose-limiting side effect. Cisplatin-induced nephrotoxicity, which typically presents as acute kidney injury, remains a major unresolved issue, compromising cancer treatment success and contributing to long-term organ damage and reduced quality of life. Identifying the mechanisms underlying nephrotoxicity is crucial to improving cancer patient outcomes. The renin-angiotensin system (RAS) is a key regulator in renal and vascular physiology and has emerged as a potential contributor to chemotherapy-induced nephrotoxicity. This review provides a current overview of key RAS mediators implicated in cisplatin-induced nephrotoxicity and evaluates RAS-targeted therapies as potential strategies to mitigate kidney injury and enhance treatment outcomes in cancer patients.",
+      "journal": "Br J Pharmacol",
+      "date": "2026-11-28",
+      "authors": [
+        "Swiderski J",
+        "Gadanec LK",
+        "Hayes A",
+        "Apostolopoulos V",
+        "Zulli A"
+      ],
+      "pubtypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "doi": "10.1111/bph.70752",
+      "journal_tier": 1,
+      "impact": 6.8,
+      "section": "kardiyometabolik",
+      "score": 110.0,
+      "score_parts": {
+        "journal": 100,
+        "pubtype": 10,
+        "recency": 0.0
+      },
+      "tier": 1,
+      "abstract_tr": ""
+    },
     {
       "pmid": "43104180",
       "title": "Advances in CFTR Therapies: Recent Innovations and Future Perspectives.",
@@ -24,11 +54,11 @@
       "journal_tier": 1,
       "impact": 13.4,
       "section": "toksikoloji",
-      "score": 112.0,
+      "score": 110.0,
       "score_parts": {
         "journal": 100,
         "pubtype": 10,
-        "recency": 2.0
+        "recency": 0.0
       },
       "tier": 1,
       "abstract_tr": ""
@@ -160,35 +190,100 @@
       "abstract_tr": ""
     },
     {
-      "pmid": "43098984",
-      "title": "Pharmacogenomic Testing in Pediatric Medicine: A Literature-Based Overview of Implementation Programs.",
-      "abstract": "Clinical implementation of pharmacogenomics (PGx) can optimize drug response and minimize adverse drug reactions. However, barriers exist toward implementation in clinical practice, particularly in pediatrics, where robust evidence is limited. A comprehensive literature search across three databases identified studies reporting current PGx implementation in pediatric care. Studies were independently assessed by two individuals, and inclusion required active or near-future PGx implementation in pediatrics. The search identified 46 articles describing 45 institutes with documented pediatric PGx implementation, most based in China (n = 15), the United States (n = 13), Canada (n = 3), and Europe (n = 3). PGx testing was mainly used in oncology (15.5%), neurology (14.7%), and hematology (11.6%). The most frequently tested genes were TPMT (56%), CYP2C19 (56%), CYP3A5 (50%), CYP2D6 (47%), and CYP2C9 (47%). Over 140 drugs were included in PGx testing in pediatrics, of which 31 drugs were tested for at ≥5 institutes. The top drugs were mercaptopurine, azathioprine, and thioguanine. Notably, these PGx targets cluster in pediatric hemato-oncology, where they contribute to optimization of anticancer treatment, supportive care, and may be used to reduce direct and late treatment-related adverse effects. Successful implementation programs often started by establishing a PGx project team, increasing awareness of possible clinical implications, developing standard operating procedures, integrating PGx results into the electronic health record with clinical decision support, and educating physicians and patients. To improve the use of PGx in pediatric care, more clinical studies in pediatric populations are needed to improve generalizability and geographic representativeness of evidence and to support integration into clinical protocols.",
-      "journal": "Clin Pharmacol Ther",
-      "date": "2026-11-26",
+      "pmid": "43106562",
+      "title": "Push and Pull mechanisms facilitating drug repurposing: development of a Catalogue of Actions.",
+      "abstract": "BACKGROUND AND PURPOSE: Drug repurposing is an important yet under-utilised complement to de novo drug development, with potentially faster and more affordable pathways that address unmet medical needs. This study provides a systematic overview of policy incentives and facilitating mechanisms designed to encourage drug repurposing, consolidated into a Catalogue of Actions (CoA). METHODS: Facilitator mechanisms were identified from three complementary sources: systematic literature review; policy incentives from adjacent healthcare areas facing similar market and commercial challenges (e.g., rare and neglected diseases) with relevance to drug repurposing; and reference cases of authorised repurposed medicines. Mechanisms were thematically analysed and categorised as Push and Pull incentives across policy domains. The draft CoA underwent iterative refinement and multi-stakeholder validation through interviews involving 35 drug repurposing experts from academia, industry, patient advocacy and policy fields. RESULTS: Overall, 761 facilitator mechanisms were extracted. After validation, the CoA was refined to 10 Push and 9 Pull categories, comprising 29 and 30 mechanisms, respectively. Push mechanisms included supportive regulatory pathways, increased regulatory know-how, accelerated timelines and reduced/waived regulatory fees and expanded R&D funding options. Pull mechanisms included exclusivity incentives, monitoring off-label use and facilitating transition to on-label, supportive health technology assessment frameworks, differentiating pricing from on-patent and generic medicines, reduced time and cost of post-authorisation processes, and compensation mechanisms for successful R&D. CONCLUSIONS: The validated CoA provides a structured dataset of Push and Pull mechanisms to improve the effectiveness and sustainability of the drug repurposing ecosystem. This dataset provides a starting point for informed discussion on policy changes to address previously identified barriers.",
+      "journal": "Br J Pharmacol",
+      "date": "2026-11-28",
       "authors": [
-        "van Gijzen MW",
-        "Masroor A",
-        "Diekstra MHM",
-        "Te Loo DMWM",
-        "van Schaik RHN",
-        "van den Heuvel-Eibrink MM",
-        "Coenen MJH"
+        "Hosszú D",
+        "Gyöngyösi K",
+        "Pozsár ZR",
+        "Pantziarka P",
+        "Vandamme P",
+        "van der Meer HG",
+        "Huijbers D",
+        "Radu R",
+        "Thompson R",
+        "Hivert V",
+        "de Visser S",
+        "Lo DC",
+        "Kaló Z",
+        "Inotai A"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1111/bph.70754",
+      "journal_tier": 1,
+      "impact": 6.8,
+      "section": "diger",
+      "score": 100.0,
+      "score_parts": {
+        "journal": 100,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 2,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43106416",
+      "title": "Pharmacokinetics of Drugs in Pregnancies Complicated by Fetal Growth Restriction.",
+      "abstract": "BACKGROUND AND OBJECTIVE: Fetal growth restriction (FGR) is associated with placental and fetal pathophysiological changes that may alter drug pharmacokinetics (PK). Pregnant women are structurally excluded from clinical PK research, and dosing recommendations are extrapolated from nonpregnant adults, leaving evidence-based dosing absent particularly in FGR, where placental dysfunction may unpredictably alter drug disposition. The aim of this systematic review is to evaluate the impact of FGR on maternal and fetal drug PK. METHODS: A systematic review was conducted on 8 October 2026 using PubMed/MEDLINE and Embase. Eligible studies included pregnant women with FGR reporting at least one quantitative PK or exposure outcome. RESULTS: Of the 7864 records identified, only one study met the inclusion criteria, evaluating tadalafil PK in five pregnancies (four with FGR and one with preeclampsia). However, the mixed cohort precludes attribution of the findings to FGR alone. Compared with nonpregnant adults, the area under the concentration-time curve from 0 to 24 h was 54.9% lower, apparent oral clearance was 65.2% higher, terminal half-life was 25.7% shorter, peak plasma concentration was 13.0% lower, apparent volume of distribution at steady state was 23.0% higher, and time to peak plasma concentration was 100.0% longer. No FGR-specific PK data were identified for any other drug class. CONCLUSIONS: PK evidence in FGR is critically limited, with only a single eligible study available. Dedicated PK studies in well-characterized FGR populations are urgently needed.",
+      "journal": "Clin Pharmacokinet",
+      "date": "2026-11-28",
+      "authors": [
+        "Poshnjari C",
+        "Feenstra M",
+        "Elzinga FA",
+        "Bourgonje MF",
+        "Bourgonje AR",
+        "Gordijn SJ",
+        "Mian P"
       ],
       "pubtypes": [
         "Journal Article",
-        "Review"
+        "Systematic Review"
       ],
-      "doi": "10.1002/cpt.70577",
-      "journal_tier": 1,
-      "impact": 6.3,
-      "section": "onko",
-      "score": 110.0,
+      "doi": "10.1007/s40262-026-01736-z",
+      "journal_tier": 2,
+      "impact": 4.6,
+      "section": "klinik",
+      "score": 100.0,
       "score_parts": {
-        "journal": 100,
-        "pubtype": 10,
+        "journal": 60,
+        "pubtype": 40,
         "recency": 0.0
       },
-      "tier": 1,
+      "tier": 2,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43106330",
+      "title": "Preparing for the next wave of intoxications: UHPLC-MS/MS determination of 21 benzimidazolone synthetic opioids (Orphines) in whole blood.",
+      "abstract": "The rapid emergence of piperidine benzimidazolone opioids ('orphines') represents a new analytical concern for forensic and clinical toxicology. Their increasing structural diversity, high potency, poorly characterized metabolism, and expected low concentrations in biological samples require analytical approaches specifically adapted to this evolving class of synthetic opioids. In this study, an UHPLC-MS/MS method was developed and fully-validated for the simultaneous determination of 21 orphines in human whole blood (including potential and well-recognized metabolites). Particular emphasis was placed on understanding the analytical behavior of these substances and identifying limitations relevant to their determination in biological samples. Different sample preparation strategies, extraction solvents, stationary phases, chromatographic conditions, and MRM transitions were systematically evaluated. Liquid-liquid extraction of 500 µL whole blood with ethyl acetate at pH 9 and separation on BEH C18 (100 × 2.1 mm i.d., particle size 1.7 μm) column were selected, providing separation of all 21 analytes within a 12-min gradient. Limits of quantification ranged from 10 to 250 pg/mL, with R2 of 0.996-0.999, precision of 0.9-14.5%, and accuracy - 13.6-14.7%. The method represents the first validated approach for the simultaneous determination of 21 orphines and their metabolites in whole blood, providing the broadest analytical panel reported to date together with ultra-low quantification limits. By closing a current analytical gap in forensic and clinical toxicology, the method provides the preparedness needed to recognize and respond to a potential next wave of orphine-related intoxications.",
+      "journal": "Arch Toxicol",
+      "date": "2026-11-28",
+      "authors": [
+        "Wachełko O",
+        "Zawadzki M",
+        "Szpot P"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1007/s00204-026-04660-0",
+      "journal_tier": 1,
+      "impact": 6.1,
+      "section": "noro",
+      "score": 100.0,
+      "score_parts": {
+        "journal": 100,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 2,
       "abstract_tr": ""
     },
     {
@@ -207,11 +302,11 @@
       "journal_tier": 1,
       "impact": 13.4,
       "section": "diger",
-      "score": 102.0,
+      "score": 100.0,
       "score_parts": {
         "journal": 100,
         "pubtype": 0,
-        "recency": 2.0
+        "recency": 0.0
       },
       "tier": 2,
       "abstract_tr": ""
@@ -578,227 +673,149 @@
       "abstract_tr": ""
     },
     {
-      "pmid": "43102084",
-      "title": "Accelerating Drug Development Using Zebrafish Disease Models Supported by Pharmacokinetic-Pharmacodynamic Modeling as New Approach Methodology (NAM).",
-      "abstract": "The development of novel therapeutics for infectious diseases remains a global health priority. To accelerate the treatment development, innovative strategies through new approach methodology (NAM) are needed to bridge speed of in vitro with predictive power of in vivo studies, while reducing mammalian experiments. The zebrafish (Danio rerio), particularly the embryo/larva, has been established as a valuable non-mammalian in vivo model in biomedical research. We developed a standardized and streamlined workflow for the zebrafish as NAM, which consisted of three steps: drug selection and efficacy evaluation, internal exposure assessment, and PKPD modeling. Compounds with higher tolerated doses than minimum inhibitory concentration were selected. Drug efficacy was quantified through longitudinal individual fluorescence microscopy at baseline and 24 and 48 h on treatment. Drug exposure was quantified in larval homogenates and exposure medium from 0 to 48 h on treatment. The PKPD relationship was quantified by non-linear mixed effects modeling. For case study bedaquiline, PKPD was quantified using a one-compartment model with age-dependent elimination and an Emax concentration-response relationship on the delayed logistic bacterial growth function, with an EC50 of 26.5 μg/mL and an Emax of 1.09-1.37. In the case of clarithromycin, in contrast, negligible internal exposure after waterborne treatment was observed, illustrating the risk of false negatives without internal exposure assessments. Bactericidal efficacy was confirmed by intravenous drug injections, showing a clear dose-dependent antimycobacterial effect. The standardized zebrafish NAM workflow presented here facilitates the translation of drug efficacy to higher vertebrates, reducing rodent studies to confirmatory or replacing them completely, thus accelerating drug development.",
-      "journal": "Clin Pharmacol Ther",
-      "date": "2026-11-27",
-      "authors": [
-        "Forn-Cuní G",
-        "van Lieshout B",
-        "Koch B",
-        "Villellas C",
-        "van Asten S",
-        "Berlina D",
-        "Lanckacker E",
-        "Stoops B",
-        "Vreeken RJ",
-        "Roymans D",
-        "Krekels EHJ",
-        "van Hasselt JGC",
-        "Spaink HP",
-        "van Wijk RC"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1002/cpt.70567",
-      "journal_tier": 1,
-      "impact": 6.3,
-      "section": "klinik",
-      "score": 100.0,
-      "score_parts": {
-        "journal": 100,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 2,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43100171",
-      "title": "Counterfactual Biomarker Modeling for Efficacy Inference and Dose Finding in Uncontrolled Early-Phase Trials of Acute Organ Injury.",
-      "abstract": "Early-phase clinical trials of regenerative therapies for acute organ injury are small and uncontrolled, and typically infer activity from serum markers of tissue damage. The difficulty is not only the absent control arm: The biomarker trajectory confounds ongoing injury with biomarker clearance, so the outcome a treated patient would have followed untreated cannot be observed or estimated directly. We describe a Bayesian framework that separates those two processes within each patient and predicts that unobserved trajectory from the patient's own pre-treatment measurements, so that each patient serves as their own control and efficacy can be inferred without a control group. Developed in a cohort of 195 patients with acetaminophen-induced hepatotoxicity, and resting on a mouse model showing that cumulative biomarker exposure tracks histological necrosis, the framework lowers the minimum detectable effect of a simulated uncontrolled phase 1 cell-therapy trial from a 67.5% to a 24.5% increase in clearance, and returns per-dose distributions and a minimum effective dose distribution rather than a pass or fail verdict. Additionally, applied without retraining to a published case series of a mechanistically contrasting drug, it yields per-patient pharmacodynamic signatures consistent with that drug's preclinical mechanism and indicates that a confirmatory trial powered on those signatures would need 16 participants, vs. 200 for a naive biomarker-change analysis. The framework allows small uncontrolled early-phase studies to return both an efficacy signal and dose-finding information; prospective evaluation is pre-specified in an ongoing phase 1 trial.",
-      "journal": "Clin Pharmacol Ther",
-      "date": "2026-11-27",
-      "authors": [
-        "Humphries C",
-        "Kilpatrick AM",
-        "Cartwright JA",
-        "Potter C",
-        "Fernando AJ",
-        "Candela ME",
-        "Man TY",
-        "Aird R",
-        "Simpson KJ",
-        "Lyall MJ",
-        "Starkey Lewis P",
-        "Rodriguez A",
-        "Weir CJ",
-        "Dear JW",
-        "Forbes SJ",
-        "Schumacher LJ"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1002/cpt.70580",
-      "journal_tier": 1,
-      "impact": 6.3,
-      "section": "klinik",
-      "score": 100.0,
-      "score_parts": {
-        "journal": 100,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 2,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43100035",
-      "title": "Comparative effects of metformin, semaglutide and tirzepatide on oxidative stress, thiol-disulfide homeostasis and oxidative DNA damage in type 2 diabetes.",
-      "abstract": "BACKGROUND AND PURPOSE: Oxidative stress, impaired thiol-disulfide (DIS) homeostasis and oxidative DNA damage contribute to vascular complications in type 2 diabetes mellitus (T2DM). We compared redox-related biomarker changes among patients receiving metformin, semaglutide, or tirzepatide and examined associations between thiol-DIS homeostasis and oxidative DNA damage. EXPERIMENTAL APPROACH: 141 participants with T2DM were categorised according to prescribed glucose-lowering management and followed for 3 months. Anthropometric measures, glycaemic indices, oxidative stress markers, thiol-DIS homeostasis parameters and serum 8-hydroxy-2'-deoxyguanosine (8-OHdG) were assessed at baseline and follow-up. Correlation analyses examined associations with changes in 8-OHdG, and multivariable regression assessed the independent association between changes in native thiol (NT) and 8-OHdG. KEY RESULTS: Improvements in weight, glycaemic control and insulin resistance were observed in all active treatment groups. Greater improvements in redox status and thiol-DIS homeostasis were observed in the semaglutide and tirzepatide groups than in the metformin group. Oxidative DNA damage decreased during follow-up in all active treatment groups, with the greatest reductions observed in the semaglutide and tirzepatide groups. Changes in NT showed the strongest association with oxidative DNA damage and remained independently associated after adjustment for selected covariates. CONCLUSIONS AND IMPLICATIONS: Metformin, semaglutide and tirzepatide treatment was associated with improvements in redox status, thiol-DIS homeostasis and oxidative DNA damage, with greater changes in the semaglutide and tirzepatide groups. NT may have the potential as a biomarker of treatment response and support an association between changes in thiol-DIS homeostasis and oxidative DNA damage during contemporary antidiabetic therapy.",
-      "journal": "Br J Pharmacol",
-      "date": "2026-11-26",
-      "authors": [
-        "Gokce M",
-        "Sen AV",
-        "Zorlu M",
-        "Dayan A",
-        "Doğan C",
-        "Kıskaç M",
-        "Eğici MT",
-        "Güler EM"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1111/bph.70751",
-      "journal_tier": 1,
-      "impact": 6.8,
-      "section": "klinik",
-      "score": 100.0,
-      "score_parts": {
-        "journal": 100,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 2,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43099977",
-      "title": "Incident or Worsening Diabetes With Abiraterone Versus Enzalutamide in Metastatic Castration-Resistant Prostate Cancer.",
-      "abstract": "Abiraterone and enzalutamide are frequently used to treat metastatic castration-resistant prostate cancer (mCRPC), yet their comparative safety is incompletely understood. We sought to determine whether abiraterone is associated with an increased risk of incident diabetes or progression of diabetes severity in older US adults with mCRPC. Using the SEER-Medicare database, we designed an active-comparator, new user study comparing sustained use of abiraterone versus enzalutamide. We established two cohorts at baseline: one free of diabetes and one with prevalent diabetes. A marginal structural model was implemented to account for time-varying confounding. Two-year risks of incident diabetes and increase in the adapted diabetes complications severity index (aDSCI) were estimated. The cohort without diabetes at baseline consisted of 2,321 abiraterone and 1,369 enzalutamide initiators. The cohort with baseline diabetes consisted of 749 abiraterone and 569 enzalutamide initiators. The cumulative incidence of diabetes was 11.9 and 7.8 percentage points for the continuous abiraterone use and enzalutamide use strategies, respectively (risk difference (RD) = 4.1; 95% confidence interval [CI]: 1.2, 7.0). The cumulative incidence of a worsening aDCSI score was 23.1 and 19.0 percentage points for the continuous abiraterone use and enzalutamide use strategies, respectively (RD = 4.1; 95% CI: -1.7, 9.8). Abiraterone is associated with increased risk of new-onset diabetes among men with mCRPC, compared with enzalutamide. Among those with prevalent diabetes, progression in diabetes severity may be greater with abiraterone, though findings were less precise. The safety profiles of androgen receptor pathway inhibitors warrant consideration when individualizing treatment.",
-      "journal": "Clin Pharmacol Ther",
-      "date": "2026-11-26",
-      "authors": [
-        "Gaber CE",
-        "Hanson KA",
-        "Lee L",
-        "Kim K",
-        "Lee TA",
-        "Winn AN",
-        "Petito LC",
-        "Reizine NM"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1002/cpt.70576",
-      "journal_tier": 1,
-      "impact": 6.3,
-      "section": "kardiyometabolik",
-      "score": 100.0,
-      "score_parts": {
-        "journal": 100,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 2,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43099266",
-      "title": "Pharmacokinetics of Gadoquatrane in Patients of all Ages: Characterization within an Integrated Population Pharmacokinetic Modeling Framework.",
-      "abstract": "Gadoquatrane is a next-generation gadolinium-based contrast agent for contrast-enhanced MRI in patients of all ages. To thoroughly evaluate the pharmacokinetics of gadoquatrane in adult and pediatric participants, an integrated modeling approach including covariate analysis was chosen. Nonlinear mixed effects methods were employed to develop two population pharmacokinetic models, an \"adult model\" based on data from 871 adult participants in eight phase I-III studies and a \"pediatric model\" based on data from 92 participants in a pediatric phase I/III study. Derived exposure metrics for gadoquatrane were compared between adult subgroups, between adult and pediatric participants, and with other gadolinium-based contrast agents. The final adult model was a linear 3-compartment model with lean body mass-based allometric scaling and estimated glomerular filtration rate as a covariate on clearance. The corresponding base model provided the starting point for the pediatric analysis. The final pediatric model was a linear 2-compartment model with lean body mass-based allometric scaling and a maturation factor on clearance. Derived exposure metrics indicated similar pharmacokinetic behavior of gadoquatrane in adult and pediatric participants and compared with other gadolinium-based contrast agents. Exposure metrics derived for participants with mild or moderate renal impairment confirmed published data. Overall, gadoquatrane exhibited pharmacokinetic characteristics across the entire age spectrum that are consistent with those of established extracellular gadolinium-based contrast agents. The integrated modeling approach provided a robust basis for understanding gadoquatrane exposure across diverse populations and supported the streamlined clinical development and regulatory submission of gadoquatrane for use in patients of all ages.",
-      "journal": "Clin Pharmacol Ther",
-      "date": "2026-11-26",
-      "authors": [
-        "Sutter G",
-        "Vendel E",
-        "Vis P",
-        "Zisowsky J",
-        "Feldmueller M",
-        "Hofmann BM"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1002/cpt.70579",
-      "journal_tier": 1,
-      "impact": 6.3,
-      "section": "klinik",
-      "score": 100.0,
-      "score_parts": {
-        "journal": 100,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 2,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43099122",
-      "title": "Unleashing an E3 ligase to degrade multiple targets.",
-      "abstract": "",
-      "journal": "Nat Rev Drug Discov",
-      "date": "2026-11-26",
-      "authors": [
-        "Eccleston A"
-      ],
-      "pubtypes": [
-        "News"
-      ],
-      "doi": "10.1038/d41573-026-00190-7",
-      "journal_tier": 1,
-      "impact": 60.8,
-      "section": "diger",
-      "score": 100.0,
-      "score_parts": {
-        "journal": 100,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 2,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43104153",
-      "title": "Lipid-based nanocarriers for combination therapy in lung cancer: pharmacokinetic harmonization, multidrug resistance, toxicological challenges, and translational perspectives.",
-      "abstract": "Lung cancer continues to be a predominant cause of death, propelled by adaptive signaling alterations and multidrug resistance (MDR) through ATP-binding cassette (ABC) transporters. Precision combination treatments, such as TKIs and cytotoxic drugs, strive to achieve synthetic lethality; nevertheless, their effectiveness is hindered by significant pharmacokinetic mismatches and dose-limiting systemic toxicities. This assessment rigorously examines the pharmacological mechanisms and translational potential of lipid-based nanocarriers (SLNs, NLCs, and nanoemulsions) as vehicles for pharmacokinetic harmonization. We analyze the biochemical routes associated with efflux modulation, including the IκB kinase (IKK)-mediated transcriptional suppression of P-glycoprotein observed in vitro. Importantly, we move past mere descriptive formulation metrics to rigorously assess the molecular toxicology induced by nanocarriers, encompassing complement activation-related pseudoallergy (CARPA) and the significant risks associated with thermodynamic instability (alpha-to-beta polymorphic transitions) during clinical scale-up (e.g., NCT06001244). We conclude that the advancement of synergistic nanomedicine requires rigorous experimental validation alongside computational frameworks, such as molecular dynamics and quantitative structure-activity relationship (QSAR) algorithms, to help optimize stimuli-responsive matrices and mitigate thermodynamic instability.",
-      "journal": "Naunyn Schmiedebergs Arch Pharmacol",
+      "pmid": "43106721",
+      "title": "Repurposing RAS inhibitors for the prevention or treatment of MASLD, MASH and liver fibrosis: Evidence from preclinical studies and randomized trials.",
+      "abstract": "Metabolic-dysfunction associated steatotic liver disease (MASLD) is common and may have a severe course leading to steatohepatitis, liver cirrhosis, and hepatocellular carcinoma. Hence, a better understanding of the pathophysiology of MASLD and metabolic-dysfunction associated steatohepatitis (MASH) and new pharmacotherapeutic options for the prevention and treatment of MASLD/MASH are needed. Our narrative review aimed to provide an up-to-date and critical overview of the literature regarding the role of renin-angiotensin system (RAS) in the pathophysiology of MASLD/MASH and the potential beneficial effects of RAS inhibitors in the prevention and treatment of MASLD/MASH. To this end, we searched PubMed and ClinicalTrials.gov up to October 2025 focusing on preclinical studies and randomized trials. We found that activation of RAS is an important pathophysiologic mechanism that links arterial hypertension and MASLD. We also found that certain RAS components such as angiotensin II can promote liver fibrosis, a histologic feature often associated with MASLD/MASH. Moreover, there was consistent higher quality evidence from animal studies supporting that pharmacologic RAS inhibition via angiotensin-converting enzyme inhibitors and angiotensin II receptor blockers can lead to antifibrotic, anti-inflammatory and antioxidative effects, both in preventive and in therapeutic settings. Finally, we found that the evidence from randomized trials in the area was limited and inconsistent. Overall, preclinical evidence seems to support the notion that pharmacologic RAS inhibition could be repurposed in the context of MASLD prevention and treatment. Given the scarce clinical evidence, additional human studies focusing on clinically relevant endpoints are needed.",
+      "journal": "Br J Clin Pharmacol",
       "date": "2026-11-28",
       "authors": [
-        "Khan D",
-        "Anees A",
-        "Haider MF",
-        "Abohassan M"
+        "Algharably EAE",
+        "Gast M",
+        "Riemer TG",
+        "Douros A"
       ],
       "pubtypes": [
         "Journal Article",
         "Review"
       ],
-      "doi": "10.1007/s00210-026-06130-x",
+      "doi": "10.1002/bcp.70952",
       "journal_tier": 2,
-      "impact": 3.2,
-      "section": "klinik",
-      "score": 72.0,
+      "impact": 3.5,
+      "section": "kardiyometabolik",
+      "score": 70.0,
       "score_parts": {
         "journal": 60,
         "pubtype": 10,
-        "recency": 2.0
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43106716",
+      "title": "Designing retrospective real-world studies to generate regulatory evidence for new combinations of established antihypertensive drugs.",
+      "abstract": "Retrospective studies using routinely collected health data are increasingly used to complement evidence from conventional clinical trials. This is also relevant to hypertension research. This review focuses on the current regulatory and methodological landscape for retrospective studies of antihypertensive combination therapy. It also examines how methodological approaches identified in published studies might inform future research intended to contribute to regulatory decision-making for new antihypertensive combinations of established substances. A substantial methodological heterogeneity was observed across the included studies. Although no single approach emerged as consistently superior, individual studies provide valuable solutions that may guide future research in this field. The principal methodological threats concerned selection, time-related and survivorship biases. Target trial emulation provides a useful framework for defining key study elements. However, it should not require the uncritical reproduction of restrictive randomized trial conditions, as gains in internal validity may come at the expense of representativeness and generalizability.",
+      "journal": "Br J Clin Pharmacol",
+      "date": "2026-11-28",
+      "authors": [
+        "Mogielnicki M"
+      ],
+      "pubtypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "doi": "10.1002/bcp.70930",
+      "journal_tier": 2,
+      "impact": 3.5,
+      "section": "kardiyometabolik",
+      "score": 70.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 10,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43105581",
+      "title": "The context-dependent roles of ATG5 in age-related lung diseases.",
+      "abstract": "Lung aging, characterized by the decline in lung structure and function, increases the susceptibility to age-related lung diseases. Autophagy-related 5 (ATG5) is a critical protein of the autophagy machinery and exhibits remarkably complex functions in the aging lung. Depending on the biological context, ATG5-associated processes may promote either cellular homeostasis and tissue repair or inflammation and tissue remodeling. In this review, we propose a context-dependent conceptual framework to explain the diverse roles of ATG5 in age-related lung diseases. Distinct ATG5-associated substrates and mechanisms produce different biological effects, while cellular states and disease stages influence which mechanisms predominate. We further highlight precision strategies for therapeutic modulation of ATG5, including context-dependent regulatory mechanisms, pharmacological approaches, targeted delivery, the potential role of artificial intelligence, and clinical translation. A comprehensive understanding of when, where, and how ATG5 should be modulated may open new avenues for precision pharmacotherapy and ultimately improve the treatment of age-related lung diseases.",
+      "journal": "Front Pharmacol",
+      "date": "2026-11-13",
+      "authors": [
+        "Liu Y",
+        "Bian B",
+        "Li Y",
+        "Zhou X",
+        "Qiao Y",
+        "Chen H"
+      ],
+      "pubtypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "doi": "10.3389/fphar.2026.1973016",
+      "journal_tier": 2,
+      "impact": 4.4,
+      "section": "immuno",
+      "score": 70.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 10,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43105527",
+      "title": "Mitochondrial transplantation in ischaemia-reperfusion injury: progress and challenges in clinical translation.",
+      "abstract": "Timely restoration of blood flow is essential to salvage ischaemic tissues and donor organs, but reperfusion may itself cause ischaemia-reperfusion injury (IRI), limiting recovery after coronary or cerebral revascularisation, organ transplantation, major surgery, or trauma resuscitation. Mitochondrial dysfunction is a central component of IRI and provides a rationale for delivering functional exogenous mitochondria to restore cellular bioenergetics and modulate injury responses. This strategy has recently been evaluated in multiple IRI models. We synthesise evidence from cellular, isolated-organ, animal, and patient studies and evaluate mitochondrial preparation, functional potency, organ exposure, cellular uptake, mechanisms of action, and safety. Cross-organ evidence indicates that the biological effects of mitochondrial transplantation depend on the functional state of the mitochondrial material and effective target-organ exposure; neither particle count, protein content, nor tissue-level tracer signals alone adequately predict these effects. In studies with material-state controls, mitochondria retaining membrane integrity and respiratory function improved energy metabolism, reduced tissue injury, and improved some short-term functional measures, whereas inactivated or damaged preparations did not reproduce these effects. Mechanistic studies suggest that exogenous mitochondria can alter cellular bioenergetics and endogenous mitochondrial networks. They may also influence local tissue responses before widespread cellular uptake or undergo processing by tissue-resident immune cells. Mitochondrial source, preparation and storage, administered load, and delivery route further influence functional potency, organ exposure, and safety. One study of high-load, non-targeted administration observed increased inflammation and mortality, indicating that tissue detection cannot substitute for assessments of efficacy and safety. Machine perfusion provides a controlled platform for delivery, measurement of organ exposure, and preimplantation assessment of organ function. Existing patient studies have been small and mainly support procedural feasibility, short-term safety observations, and preliminary functional signals. Current evidence supports biological effects of functional exogenous mitochondria across multiple IRI models, but clinical efficacy has not been reproducibly demonstrated in controlled studies. Future studies should integrate traceable preparation, batch-level functional potency, actual organ exposure, and route-specific safety within a unified validation framework and use controlled clinical trials to define effective doses, appropriate clinical settings, and patient benefit.",
+      "journal": "Front Pharmacol",
+      "date": "2026-11-13",
+      "authors": [
+        "Liang C",
+        "Jiang X",
+        "Luo Y",
+        "Yin S",
+        "Song T",
+        "Lin T"
+      ],
+      "pubtypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "doi": "10.3389/fphar.2026.1987914",
+      "journal_tier": 2,
+      "impact": 4.4,
+      "section": "kardiyometabolik",
+      "score": 70.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 10,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43105398",
+      "title": "Molecular mechanisms of plant-derived saponins against ulcerative colitis: a narrative review.",
+      "abstract": "Ulcerative colitis (UC) is a chronic, relapsing-remitting inflammatory disorder of the colorectal mucosa whose incidence is rising globally. Current therapies remain limited by incomplete efficacy and long-term safety concerns, underscoring the need for novel, multi-targeted therapeutic agents. Plant-derived saponins, a structurally diverse class of triterpenoid and steroidal glycosides widely distributed in botanical drugs, have emerged as promising candidates owing to their capacity to simultaneously modulate multiple pathogenic axes of UC. This structured narrative review provides an evidence-graded account of the physiological and pathological mechanisms of UC, the chemical characteristics and pharmacological basis of plant-derived saponins, and the molecular mechanisms through which saponins counteract experimental colitis. Five interconnected mechanistic axes are delineated: suppression of pro-inflammatory signaling cascades, particularly NF-kB/MAPK and NLRP3 inflammasome pathways; protection and renewal of the intestinal epithelial barrier through tight junction restoration and mucin regulation; remodeling of the gut microbiota and its metabolite output, including short-chain fatty acid production; regulation of intestinal immune homeostasis via macrophage polarization and Th17/Treg balance; and control of oxidative stress, ferroptosis, and immunometabolic reprogramming. Mechanistic claims are graded by evidence level-distinguishing direct target engagement, inhibitor/genetic validation, and correlative downstream readouts-and parent saponins are distinguished from their microbiota-derived deglycosylation metabolites. This review further discusses the structural determinants of saponin bioactivity, gut-microbiota-dependent biotransformation, and current limitations including poor oral bioavailability, hemolytic potential, scarcity of clinical trials, and inter-individual microbiome variability. Future directions encompass structure-activity-guided scaffold optimization, advanced colon-targeted delivery systems, microbiome-stratified biomarker development, and systems-level target integration. Collectively, convergent preclinical evidence identifies plant-derived saponins as selectively multi-targeted candidates for UC; however, no purified plant-derived saponin has yet been tested in a randomised controlled trial in UC, and therapeutic claims must await evaluation against STRIDE-II targets such as faecal calprotectin normalisation, endoscopic healing and histological remission.",
+      "journal": "Front Pharmacol",
+      "date": "2026-11-03",
+      "authors": [
+        "Qu C",
+        "Wang B",
+        "Su H",
+        "Zhao J",
+        "Niu R",
+        "Zhang J"
+      ],
+      "pubtypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "doi": "10.3389/fphar.2026.1978896",
+      "journal_tier": 2,
+      "impact": 4.4,
+      "section": "immuno",
+      "score": 70.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 10,
+        "recency": 0.0
       },
       "tier": 3,
       "abstract_tr": ""
@@ -823,6 +840,35 @@
       "journal_tier": 2,
       "impact": 4.4,
       "section": "kardiyometabolik",
+      "score": 70.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 10,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43104153",
+      "title": "Lipid-based nanocarriers for combination therapy in lung cancer: pharmacokinetic harmonization, multidrug resistance, toxicological challenges, and translational perspectives.",
+      "abstract": "Lung cancer continues to be a predominant cause of death, propelled by adaptive signaling alterations and multidrug resistance (MDR) through ATP-binding cassette (ABC) transporters. Precision combination treatments, such as TKIs and cytotoxic drugs, strive to achieve synthetic lethality; nevertheless, their effectiveness is hindered by significant pharmacokinetic mismatches and dose-limiting systemic toxicities. This assessment rigorously examines the pharmacological mechanisms and translational potential of lipid-based nanocarriers (SLNs, NLCs, and nanoemulsions) as vehicles for pharmacokinetic harmonization. We analyze the biochemical routes associated with efflux modulation, including the IκB kinase (IKK)-mediated transcriptional suppression of P-glycoprotein observed in vitro. Importantly, we move past mere descriptive formulation metrics to rigorously assess the molecular toxicology induced by nanocarriers, encompassing complement activation-related pseudoallergy (CARPA) and the significant risks associated with thermodynamic instability (alpha-to-beta polymorphic transitions) during clinical scale-up (e.g., NCT06001244). We conclude that the advancement of synergistic nanomedicine requires rigorous experimental validation alongside computational frameworks, such as molecular dynamics and quantitative structure-activity relationship (QSAR) algorithms, to help optimize stimuli-responsive matrices and mitigate thermodynamic instability.",
+      "journal": "Naunyn Schmiedebergs Arch Pharmacol",
+      "date": "2026-11-28",
+      "authors": [
+        "Khan D",
+        "Anees A",
+        "Haider MF",
+        "Abohassan M"
+      ],
+      "pubtypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "doi": "10.1007/s00210-026-06130-x",
+      "journal_tier": 2,
+      "impact": 3.2,
+      "section": "klinik",
       "score": 70.0,
       "score_parts": {
         "journal": 60,
@@ -1014,325 +1060,180 @@
       "abstract_tr": ""
     },
     {
-      "pmid": "43102610",
-      "title": "Impact of cannabidiol on inflammatory and oxidative stress-related mechanisms in experimental breast cancer: a comprehensive review.",
-      "abstract": "Breast cancer is a major health issue worldwide. Chronic inflammation and oxidative stress in the tumor microenvironment contribute to progression and resistance to treatment. Inflammatory mediators and reactive oxygen species (ROS) cooperate to promote tumor-cell growth, survival, invasion, metastasis, immune dysregulation, and treatment resistance. Interest in cannabidiol (CBD), a non-intoxicating phytocannabinoid, has been aroused by its anti-inflammatory, redox-modulatory, immunoregulatory and potential anticancer effects. However, its therapeutic use for breast cancer is limited by context dependent mechanistic evidence, complex pharmacokinetics, poor aqueous solubility, variable bioavailability and insufficient dose-response characterization. This review critically discusses the pre-clinical evidence of CBD-mediated modulation of pathways involved in inflammatory and oxidative stress in experimental breast cancer, with particular emphasis on the crosstalk among NF-κB-related signaling, ROS production, mitochondrial dysfunction, immune responses, and tumor-cell fate. It also covers combination therapies, pharmacokinetic and safety issues, potential biomarkers and new drug delivery methods developed to overcome the biopharmaceutical limitations of CBD. By examining the differences in breast cancer subtypes, experimental models, treatment concentrations, exposure durations and reported outcomes, sources of variability and limitations in the translation of the preclinical findings are identified. To summarize, this review identifies important knowledge gaps and research priorities for evaluating CBD as a potential modulator of the inflammation-oxidative stress axis in breast cancer. Therapeutic relevance requires standardized preclinical studies and rigorous clinical investigations.",
-      "journal": "Naunyn Schmiedebergs Arch Pharmacol",
-      "date": "2026-11-27",
+      "pmid": "43106521",
+      "title": "Drug delivery systems and administration devices as reactive partners: the nitrosamine question the revised ICH Q1 leaves to the applicant.",
+      "abstract": "INTRODUCTION: The draft consolidated International Council for Harmonization (ICH) Q1 guideline brings container closure systems, drug-device combinations and in-use conditions into a single stability framework. Draft ICH Q3E recognizes that interactions between extractables and formulation components may generate compounds of greater safety concern. Translating these principles into experiments for material-associated nitrosamine formation requires product-specific judgment. AREAS COVERED: This report draws on selected ICH, European Medicines Agency (EMA) and U.S. Food and Drug Administration (FDA) documents, primary studies and reviews concerning nitrosamines, contact materials and point-of-care manufacturing. Sources were identified through PubMed searches, the ICH, EMA and FDA websites and published product information, up to September 2026. It distinguishes the transfer of preformed nitrosamines, the release of reactive precursors, changes in the reaction environment and the influence of processing. Established observations and mechanistic hypotheses are considered in relation to stability and extractables-and-leachables assessments. EXPERT OPINION: A tiered investigation can combine nitrosation stress, precursor characterization and controlled studies using the actual delivery system. Both drug substance-related and small-molecule nitrosamines should be considered. Connecting mechanistic findings to delivered exposure would help prioritize material-formulation combinations and determine where additional controls are warranted.",
+      "journal": "Expert Opin Drug Deliv",
+      "date": "2026-11-28",
       "authors": [
-        "Shadab A",
-        "Tiwari R",
-        "Ahmad U"
+        "Saunier J",
+        "Tortolano L",
+        "Secretan PH"
       ],
       "pubtypes": [
-        "Journal Article",
-        "Review"
+        "Journal Article"
       ],
-      "doi": "10.1007/s00210-026-06096-w",
+      "doi": "10.1080/17425247.2026.2772289",
+      "journal_tier": 2,
+      "impact": 5.0,
+      "section": "formulasyon",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43106417",
+      "title": "Population Pharmacokinetics of Mycophenolic Acid with the Inclusion of Mycophenolic Acid Glucuronide in Children with Nephrotic Syndrome.",
+      "abstract": "BACKGROUND AND OBJECTIVE: Interindividual variability in mycophenolic acid (MPA) pharmacokinetics is partly related to mycophenolic acid glucuronide (MPAG) metabolism and enterohepatic recirculation (EHC). This study aimed to develop and evaluate a population pharmacokinetic model describing MPA and MPAG disposition in children with nephrotic syndrome. METHODS: Data from 62 children aged 3-17 years treated with mycophenolate mofetil were analyzed using nonlinear mixed-effects modeling in MonolixSuite-2024R1. Model selection was based on likelihood criteria, parameter precision, biological plausibility, goodness-of-fit plots, and visual predictive checks. Parameter uncertainty was explored using a nonparametric bootstrap with 50 replicates. RESULTS: The final model comprised two-compartment MPA disposition with first-order absorption and linear elimination and one-compartment MPAG disposition. MPAG formation was modeled as an assumed fixed fraction of MPA clearance (CL). The secondary MPA peak was described empirically using a delayed-input depot with a fixed 6-h lag time and first-order transfer to the MPA central compartment. Interindividual variability was retained on the absorption rate constant, CL, and MPAG clearance (CLm). Body weight was a significant covariate on CL, CLm, and MPAG volume of distribution. Random effects on CL and CLm were positively correlated. Goodness-of-fit plots and prediction-corrected visual predictive checks showed an adequate overall description of both analytes, with minor discrepancies in late MPAG concentrations. Bootstrap results indicated substantial uncertainty in the peripheral MPA volume and delayed-input parameters. CONCLUSIONS: The model simultaneously described MPA and MPAG pharmacokinetics and reproduced the secondary MPA peak using an empirical delayed-input component. Body weight explained part of the variability in MPA and MPAG disposition. External validation is required before the model can be used for Bayesian dose individualization in children with nephrotic syndrome.",
+      "journal": "Clin Pharmacokinet",
+      "date": "2026-11-28",
+      "authors": [
+        "Gabliczak J",
+        "Ostalska-Nowicka D",
+        "Sobiak J"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1007/s40262-026-01734-1",
+      "journal_tier": 2,
+      "impact": 4.6,
+      "section": "klinik",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43106242",
+      "title": "Tangeretin ameliorates delirium-like cognitive impairment via modulation of intestinal BMAL1.",
+      "abstract": "Delirium lacks effective pharmacotherapy, and circadian disruption is linked to its pathogenesis. This study investigated whether tangeretin (TAN), a polymethoxyflavone from citrus peels, protects against surgery-induced delirium-like cognitive impairment by targeting the intestinal core clock factor BMAL1, and explored the underlying mechanisms. C57BL/6J, intestinal epithelial-specific Bmal1 knockout (Bmal1-iKO) mice and CT26 cells were used. Mice received TAN (15 or 30 mg/kg, oral gavage) for 7 days before undergoing isoflurane anesthesia combined with laparotomy (AS) to induce delirium-like deficits. Cognitive function was evaluated using novel object recognition (NOR) and Y-maze tests. Western blotting, RT-qPCR, and LC-MS/MS were operated for quantification. AS suppressed intestinal BMAL1 and elevated adenosine kinase (ADK), whereas TAN administration reversed these changes, restored adenosine homeostasis, and attenuated cognitive deficits. Bmal1-iKO mice exhibited exacerbated cognitive impairment and heightened susceptibility to AS-induced delirium. In addition, TAN may influence hippocampal adenosine signaling, potentially involving A1R-dependent pathways, altering AC, PKC, GSK3β, p-NF-κB, and BDNF expression. In vitro, TAN dose-dependently upregulated BMAL1 and suppressed ADK in CT26 cells. These findings suggest that TAN is a promising preventive agent for delirium-like cognitive impairment, and its protective effects are associated with intestinal BMAL1. Furthermore, its oral administration mimics clinical dietary supplementation, enhancing translational relevance.",
+      "journal": "Naunyn Schmiedebergs Arch Pharmacol",
+      "date": "2026-11-28",
+      "authors": [
+        "Ha L",
+        "Zhao C",
+        "Li P",
+        "Li J",
+        "Wu P",
+        "Qing Y",
+        "Yang J",
+        "Dong D",
+        "Qin Z"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1007/s00210-026-06113-y",
       "journal_tier": 2,
       "impact": 3.2,
-      "section": "klinik",
-      "score": 70.0,
+      "section": "diger",
+      "score": 60.0,
       "score_parts": {
         "journal": 60,
-        "pubtype": 10,
+        "pubtype": 0,
         "recency": 0.0
       },
       "tier": 3,
       "abstract_tr": ""
     },
     {
-      "pmid": "43101649",
-      "title": "Fibroblast mechanopharmacology: mechanical regulation of fibroblast states and therapeutic response.",
-      "abstract": "Fibroblasts integrate mechanical and biochemical signals to maintain tissue integrity, yet sustained mechanical remodeling drives pathological phenotypes and modifies therapeutic responses. Matrix stiffness, collagen structure, tissue loading and fluid forces activate coordinated mechanosensory systems that regulate cytoskeletal, transcriptional, nuclear and metabolic programs. These pathways control overlapping repair, inflammatory, contractile and senescent fibroblast states, whose persistence and reversibility depend on tissue context and mechanical history. This review introduces fibroblast mechanopharmacology as a framework connecting the mechanical microenvironment, fibroblast plasticity and drug responses in fibrosis, cancer, cardiovascular remodeling and chronic inflammation. We discuss how fibroblast-matrix feedback affects drug delivery, signaling reliance, stable cellular functions and immune infiltration, shaping treatment efficacy independently of target expression. Such mechanisms support combined strategies including matrix normalization, mechanotransduction blockade, antifibrotic therapy, cell-state reprogramming and stromal-immune co-targeting. We also address how mechanically tuned cultures and human tissue models separate poor drug exposure from changed cellular sensitivity, and distinguish blocking fibroblast activation from reversing established dysfunction. Combining mechanical readouts, fibroblast-state profiling and functional drug testing can tailor interventions to disease-driving mechanical conditions and cellular dependencies. This perspective advances therapies designed around mechanical context and state reversibility without disrupting normal tissue repair.",
-      "journal": "Front Pharmacol",
-      "date": "2026-11-12",
+      "pmid": "43106034",
+      "title": "Endogenous oleoylethanolamide and bilirubin co-delivered nanoparticles synergistically reprogram macrophage polarization for rheumatoid arthritis therapy.",
+      "abstract": "Rheumatoid arthritis (RA) is driven by a self-sustaining cycle of synovial inflammation, oxidative stress, and M1-skewed macrophage activation. Oleoylethanolamide (OEA) and bilirubin (BR) are endogenous agents with anti-inflammatory and antioxidant properties, respectively, yet their clinical use is restricted by poor solubility and bioavailability. To address these limitations, we developed a folate-conjugated, ROS-responsive nanocarrier (FA-BONPs) that packages both molecules for synergistic delivery to inflamed joints. Upon systemic administration, FA-BONPs accumulate preferentially at arthritic sites via folate receptor-mediated recognition, and release their payloads in response to the elevated ROS microenvironment. In LPS-activated macrophages, FA-BONPs effectively eliminated intracellular ROS, preserved mitochondrial membrane potential, and drove the reorientation of M1 cells toward the M2 phenotype. In a rat model of adjuvant-induced arthritis, FA-BONP treatment substantially reduced paw swelling, lowered arthritis scores, protected against bone erosion, and suppressed serum levels of TNF-α, IL-6, and IL-1β to near-normal values. These results establish FA-BONPs as a promising nanotherapeutic strategy for RA, and highlight the broader potential of endogenous molecule-based nanoplatforms in chronic inflammatory disease management.",
+      "journal": "Drug Deliv",
+      "date": "2026-11-28",
       "authors": [
-        "Li X",
-        "Hao H"
+        "Yang X",
+        "Zhang Y",
+        "Zhang L",
+        "Tao X",
+        "Wu S"
       ],
       "pubtypes": [
-        "Journal Article",
-        "Review"
+        "Journal Article"
       ],
-      "doi": "10.3389/fphar.2026.2003726",
+      "doi": "10.1080/10717544.2026.2766368",
       "journal_tier": 2,
-      "impact": 4.4,
-      "section": "kardiyometabolik",
-      "score": 70.0,
+      "impact": 6.0,
+      "section": "immuno",
+      "score": 60.0,
       "score_parts": {
         "journal": 60,
-        "pubtype": 10,
+        "pubtype": 0,
         "recency": 0.0
       },
       "tier": 3,
       "abstract_tr": ""
     },
     {
-      "pmid": "43101450",
-      "title": "Targeting inflammation: the emerging role of JAK inhibitors in dermatologic and rheumatologic pharmacotherapy.",
-      "abstract": "BACKGROUND: Janus kinase (JAK) inhibitors have changed the treatment of immune-mediated dermatologic and rheumatologic disease by targeting intracellular cytokine signaling. The ORAL Surveillance trial and the regulatory actions that followed made safety a primary determinant of clinical positioning. Interpretation depends on separating what has been shown for a given molecule in a given population from what has been extrapolated across a heterogeneous class. METHODS: We performed a narrative review of PubMed and MEDLINE through 31 July 2026, supplemented by reference lists and by United States Food and Drug Administration (FDA) and European Medicines Agency (EMA) documents. Available studies were eligible if they informed the pharmacology, efficacy, safety, or regulatory status of JAK-pathway inhibitors. Evidentiary weight was assigned hierarchically by study design. RESULTS: Efficacy is established in rheumatoid arthritis, psoriatic arthritis, axial spondyloarthritis, juvenile idiopathic arthritis, giant cell arteritis, atopic dermatitis, alopecia areata, plaque psoriasis, vitiligo, and chronic hand eczema. Filgotinib, a JAK1-preferential inhibitor authorized in Europe and Japan but not the United States, is reviewed alongside FDA-approved agents. ORAL Surveillance found higher rates of major adverse cardiovascular events (3.4% versus 2.5%) and malignancy (4.2% versus 2.9%) with tofacitinib than with tumor necrosis factor inhibitors among patients with rheumatoid arthritis aged 50 years or older with at least one cardiovascular risk factor. Regulators then extended warnings across systemic agents, whereas direct evidence for other molecules, routes, and indications remains uneven. Selectivity has not been shown to confer safety superiority. CONCLUSION: These agents are pharmacologically diverse rather than uniform. Selection should follow indication, treatment history, route, and baseline cardiovascular, malignancy, thromboembolic, infectious, and reproductive risk, with structured screening and monitoring. Long-term comparative safety data remain incomplete.",
+      "pmid": "43105421",
+      "title": "Delta-8-tetrahydrocannabinol attenuates colitis and is associated with changes in myeloid cell phenotypes and let-7a-5p expression.",
+      "abstract": "Colitis is a form of inflammatory bowel disease characterized by chronic inflammation of the colon. In this study, we investigated the therapeutic potential of Δ8-tetrahydrocannabinol (Δ8-THC), a cannabinoid with lower psychoactive potency than the well-characterized Δ9-THC, in murine models of colitis. Colitis was induced with dextran sulfate sodium (DSS) in C57BL/6J mice or 2,4,6-trinitrobenzenesulfonic acid (TNBS) in BALB/c mice, and Δ8-THC was administered intraperitoneally at 20 mg/kg. Treatment with Δ8-THC significantly attenuated disease severity, as evidenced by improved colonoscopic findings and restoration of colon length. At the cellular level, Δ8-THC reduced the infiltration of myeloid cells and shifted macrophage polarization from a pro-inflammatory M1 phenotype toward an anti-inflammatory M2 phenotype. Exploratory miRNA sequencing in colonic samples identified alterations in regulatory miRNAs, with mmu-let-7a-5p emerging as a key candidate. Differential expression of let-7a-5p was validated by qPCR. In the RAW 264.7 macrophage cell line, mimic and inhibitor experiments showed that manipulation of let-7a-5p modulated Cd86 transcript levels. Computational analyses predicted a potential let-7a-5p-Cd86 interaction. Together, these findings demonstrate that Δ8-THC attenuates colitis, which is associated with increased let-7a-5p expression in the colon, and support a potential role for this miRNA in regulating macrophage-associated inflammatory responses.",
       "journal": "Front Pharmacol",
-      "date": "2026-11-12",
+      "date": "2026-11-13",
       "authors": [
-        "Jani YC",
-        "Shah M",
-        "Jani PC",
-        "Shaffer B",
-        "Thompson A",
-        "Rajalingam K",
-        "Cohen D",
-        "Krishnamurthy K"
+        "Garcia-Sanchez JI",
+        "Carter TH",
+        "Halder U",
+        "Nagarkatti M",
+        "Nagarkatti P"
       ],
       "pubtypes": [
-        "Journal Article",
-        "Review"
+        "Journal Article"
       ],
-      "doi": "10.3389/fphar.2026.1955209",
+      "doi": "10.3389/fphar.2026.1973874",
       "journal_tier": 2,
       "impact": 4.4,
-      "section": "kardiyometabolik",
-      "score": 70.0,
+      "section": "immuno",
+      "score": 60.0,
       "score_parts": {
         "journal": 60,
-        "pubtype": 10,
+        "pubtype": 0,
         "recency": 0.0
       },
       "tier": 3,
       "abstract_tr": ""
     },
     {
-      "pmid": "43101376",
-      "title": "Targeting soluble epoxide hydrolase in cardiovascular diseases: from mechanistic insights to clinical translation.",
-      "abstract": "The cytochrome P450 monooxygenase (CYP) system is a multigene superfamily of enzymes essential for metabolizing both exogenous and endogenous compounds. CYP epoxygenases metabolize various n-3 and n-6 polyunsaturated fatty acids (PUFAs) into bioactive epoxy fatty acids (EpFAs), including arachidonic acid (AA)-derived epoxyeicosatrienoic acids (EETs), eicosapentaenoic acid (EPA)-derived epoxyeicosatetraenoic acids (EEQs), and docosahexaenoic acid (DHA)-derived epoxydocosapentaenoic acids (EDPs). These lipid mediators have emerged as important regulators of cardiovascular homeostasis. Preclinical studies indicate that EpFAs suppress inflammatory activation, promote vasodilation, preserve mitochondrial function, and attenuate fibrosis and adverse cardiac remodelling. Emerging evidence further suggests that these protective actions may also be relevant to cardiovascular aging, where mitochondrial dysfunction, chronic low-grade inflammation, and cellular senescence contribute to the progressive decline in cardiac reserve. However, the beneficial actions of EpFAs are greatly limited by their rapid hydrolysis into less active diol metabolites, mediated by soluble epoxide hydrolase (sEH). Increased sEH expression and activity have been implicated in several inflammatory cardiovascular injuries, ischaemic heart disease, heart failure (HF), and cardiovascular aging. Genetic deletion or pharmacological inhibition of sEH in preclinical studies has shown significant therapeutic effects across various cardiovascular diseases, suggesting strong potential for developing sEH inhibitors as CVD therapeutics. In this review, we summarize preclinical and clinical evidence on the roles of EpFAs and sEH targeting in CVD, with particular emphasis on inflammatory signalling, mitochondrial preservation, cellular senescence, and cell-specific cardiovascular responses. We further discuss the translational development of sEH-targeted therapeutics, including preclinical studies, the development of pharmacological inhibitors, ongoing clinical trials, and current limitations. Finally, we explore emerging concepts in epoxide-based therapeutics and propose sEH inhibition as a promising therapeutic strategy for cardiovascular aging and CVD. Overall, a better understanding of the mechanisms and translational potential of EpFAs and sEH inhibition in inflammation and cardiovascular disease will provide valuable insight for basic and clinical researchers investigating CVD.",
-      "journal": "Front Pharmacol",
-      "date": "2026-11-12",
-      "authors": [
-        "Fang L",
-        "Bezik L",
-        "Stagliano M",
-        "Seubert JM"
-      ],
-      "pubtypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "doi": "10.3389/fphar.2026.1989120",
-      "journal_tier": 2,
-      "impact": 4.4,
-      "section": "kardiyometabolik",
-      "score": 70.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 10,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43101353",
-      "title": "Beyond the \"double-edged sword\": a stage-resolved framework for autophagy in Helicobacter pylori-associated gastric cancer.",
-      "abstract": "Stomach colonization by Helicobacter pylori (H. pylori) has been reported in over 50% of the global human population. Although H. pylori is the main etiological factor influencing the development of gastric cancer (GC), the mechanisms through which H. pylori impairs host autophagy and facilitates malignant transformation of host cells are unknown. This review advances the central hypothesis of a stage-dependent, dual role of autophagy during the natural H. pylori infection course. In acute H. pylori infection, autophagy acts as a crucial tumor-suppressive mechanism: it degrades internalized bacteria and the translocated oncoprotein CagA, removes damaged mitochondria, mitigates reactive oxygen species generation, and restricts inflammatory signaling, thus preserving epithelial homeostasis and genomic integrity. However, during chronic H. pylori infection, the pathogen disrupts this balance by impairing autophagic flux, transforming the pathway into a pro-tumorigenic phenotype that promotes SQSTM1/p62 accumulation, sustained NF-κB and STAT3 activation, genomic instability, and epithelial-mesenchymal transition. Here, we dissect the mechanistic crosstalk through which the key virulence factors-VacA, CagA, HP0175, and HpGGT-differentially modulate autophagosome biogenesis and lysosomal degradation. Moreover, we integrate the role of host genetic determinants (ATG16L1, NOD2, and IRGM) that impact the outcome of H. pylori infection. We further synthesize the networks of H. pylori-responsive microRNAs that fine-tune autophagy and elucidate their emerging significance as diagnostic and prognostic biomarkers. Furthermore, as potential GC interventions, we critically evaluate treatments that modulate autophagy, including inducers and inhibitors of autophagy. We also assess a persistent and often neglected source of evidence with conflicting perspectives: the inability to differentiate between actual autophagy induction and blocked autophagic flux; moreover, we describe the methodological rigor required to effectively address this issue. In this review, we reconcile these controversies within a single stage-dependent framework to provide a mechanistic and translational roadmap to target the autophagy-H. pylori axis for preventing and treating GC.",
+      "pmid": "43105420",
+      "title": "Comparison of intravenous thrombolysis agents for acute ischemic stroke: a systematic review and network meta-analysis.",
+      "abstract": "BACKGROUND: Intravenous thrombolysis (IVT) is the most important treatment for acute ischemic stroke (AIS) patients within 4.5 h of symptom onset, but the lack of head-to-head trials prevents comparisons of the IVT agents' efficacy and safety, posing challenges for the selection of the best IVT agent. We aimed to evaluate all IVT agents' effectiveness and safety in AIS treatment within 4.5 h of symptom onset. METHODS: We conducted a frequentist random-effects network meta-analysis to calculate relative risks (RRs) along with 95% confidence intervals (95% CI) using Stata. Between-study clinical and methodological heterogeneity was evaluated through pre-specified subgroup and sensitivity analyses; because the evidence formed a star-shaped network centered on alteplase (rt-PA) without closed loops, a consistency model was fitted. The primary efficacy outcome was excellent functional outcome (modified Rankin Scale [mRS] 0-1 at 90 days), and the primary safety outcome was symptomatic intracranial hemorrhage (SICH, ECASS III criteria) within 24-48 h. Secondary functional and safety outcomes were also evaluated. The risk of bias and the quality of evidence were assessed with the Cochrane Risk of Bias tool and the Confidence in Network Meta-Analysis tool. RESULTS: Nineteen RCTs involving 14,464 patients evaluated five IVT agents (rt-PA, tenecteplase [TNK], reteplase [rPA], recombinant human prourokinase [rhPro-UK], and staphylokinase [SAK]) and placebo. For primary efficacy outcome (mRS 0-1 at 90 days): SUCRA ranking was SAK (91.3%), rPA (83.8%), rhPro-UK (51.2%), TNK (50.5%), and rt-PA (23.2%). Compared with rt-PA, rPA significantly increased the likelihood of excellent recovery (RR 1.13, 95% CI: 1.06-1.19; high certainty), outperforming TNK (RR 1.09, 95% CI: 1.01-1.16; high certainty) and rhPro-UK (RR 1.08, 95% CI: 1.00-1.17; high certainty). TNK was also associated with a higher likelihood of excellent recovery compared with rt-PA (RR 1.04, 95% CI: 1.00-1.08; moderate certainty). For primary safety outcome (24-48 h SICH): SUCRA ranking for reducing bleeding risk was rhPro-UK (97.4%), rt-PA (56.5%), rPA (29.3%), and TNK (16.9%). rhPro-UK conferred a significantly lower risk of SICH compared with TNK (RR 0.23, 95% CI: 0.06-0.87; moderate certainty). No significant differences in SICH risk were detected among rPA, TNK, and rt-PA. No significant differences were observed across agents for 90-day all-cause mortality or any intracranial hemorrhage. CONCLUSION: The rPA and TNK were associated with improved functional recovery compared with standard rt-PA, while rhPro-UK demonstrated potential in minimizing sICH risk, and direct head-to-head randomized trials remain needed. SYSTEMATIC REVIEW REGISTRATION: PROSPERO, CRD42024615928.",
       "journal": "Front Pharmacol",
       "date": "2026-11-05",
       "authors": [
-        "Li F",
-        "Luo B",
-        "He J",
-        "Hu C",
-        "Xie W",
-        "Liu H",
-        "Wu Z",
-        "Gong W"
+        "Xu R",
+        "Li N",
+        "Cheng S",
+        "Lai X",
+        "Zhang H",
+        "Gao Y",
+        "Qin M",
+        "Liu Z",
+        "Feng L",
+        "Gao Y"
       ],
       "pubtypes": [
-        "Journal Article",
-        "Review"
+        "Journal Article"
       ],
-      "doi": "10.3389/fphar.2026.2000318",
+      "doi": "10.3389/fphar.2026.1884696",
       "journal_tier": 2,
       "impact": 4.4,
-      "section": "onko",
-      "score": 70.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 10,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43101145",
-      "title": "Clinical translation of circulating tumor DNA: technological innovation and future pathways from molecular monitoring to precision decision-making.",
-      "abstract": "As the core technology of liquid biopsy, circulating tumor DNA (ctDNA) is emerging as a promising approach in precision oncology-from static tissue genotyping to dynamic molecular monitoring. Leveraging its unique advantages of non-invasiveness, real-time assessment and repeatable sampling, ctDNA analysis offers incremental value beyond traditional tissue biopsy across key clinical scenarios, including early cancer screening, minimal residual disease (MRD) assessment, treatment response monitoring and resistance mechanism dissection. This review systematically discusses the biological foundations and core technological platforms of ctDNA, with a particular focus on the trade-offs between sensitivity and applicability in tumor-informed versus tumor-naïve strategies. We further summarize the latest clinical evidence for ctDNA across multiple solid tumors, including colorectal cancer, non-small-cell lung cancer and melanoma. Despite its tremendous potential, the clinical translation of ctDNA still faces four major challenges: the sensitivity bottleneck in detecting ultra-low-abundance variants; the \"low-shedder\" phenotype arising from heterogeneous tumor release; false-positive interference from clonal hematopoiesis; and the lack of end-to-end standardization coupled with cost-effectiveness concerns. Notably, recent studies have revealed a possible \"decoupling\" between absolute ctDNA levels and relative tumor fraction during dynamic monitoring, highlighting the importance of multi-parameter integrated assessment to avoid clinical misinterpretation. Looking forward, five major trends may shape the evolution of ctDNA technologies. First, a shift towards multi-omics integration-encompassing methylation, fragmentomics and copy number alterations-to construct a panoramic molecular portrait beyond mutation detection. Second, the incorporation of artificial intelligence and machine learning for ultra-low-frequency signal denoising, multimodal data fusion and clonal evolution modeling. Third, the validation of ctDNA-guided clinical decision-making through prospective adaptive trials (e.g., treatment escalation and de-escalation strategies). Fourth, expansion into alternative biofluids such as cerebrospinal fluid and urine to overcome the limitations of blood-based assays. Fifth, reducing testing costs and expanding reimbursement to improve accessibility and equity. In summary, ctDNA analysis is transitioning from research laboratories into routine clinical practice, with the ultimate goal of achieving truly personalized, whole-course cancer management through real-time, non-invasive and panoramic molecular monitoring.",
-      "journal": "Front Pharmacol",
-      "date": "2026-11-12",
-      "authors": [
-        "Tao S",
-        "Xu M",
-        "Sun H",
-        "Yao X",
-        "Ye Z"
-      ],
-      "pubtypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "doi": "10.3389/fphar.2026.1926454",
-      "journal_tier": 2,
-      "impact": 4.4,
-      "section": "onko",
-      "score": 70.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 10,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43100165",
-      "title": "Medication optimization during glucagon-like peptide-1-based therapy and cardiometabolic improvement: A structured review and clinical framework.",
-      "abstract": "Glucagon-like peptide-1 (GLP-1) receptor agonists and dual glucose-dependent insulinotropic polypeptide (GIP) receptor/GLP-1 receptor agonists can change the need for other treatments as weight, glycaemia, blood pressure, food intake, volume status and drug-exposure change. This structured narrative review examined how concomitant medications should be reassessed during GLP-1-based therapy. PubMed/MEDLINE was searched through 9 August 2026. Targeted searches and citation checking were used across eight medication domains. Evidence was classified as direct, guideline based, mechanistic or extrapolated. Key studies were reviewed for design, population, the medication outcome measured and limitations relevant to the clinical decision. The evidence is clearest for insulin. Requirements may fall substantially, and selected patients can simplify basal-bolus regimens by discontinuing prandial insulin with close follow-up. Sulfonylureas and meglitinides also warrant early review as glycaemia and food intake fall. Antihypertensive and loop-diuretic use may decrease, although these changes have generally been clinician directed rather than tested withdrawal strategies. Lower blood pressure or LDL cholesterol does not remove an independent cardiovascular, kidney or heart-failure indication. For levothyroxine, lithium, warfarin, tacrolimus and other concentration-sensitive drugs, current evidence supports reassessment and monitoring rather than preset dose changes. GLP-1-based therapy may also create new treatment needs. TRACK organizes these decisions around indication, treatment intensity, duplication and adverse effects, continuing indications and follow-up. It is a clinical framework derived from this review and has not been prospectively validated.",
-      "journal": "Br J Clin Pharmacol",
-      "date": "2026-11-27",
-      "authors": [
-        "Belani JD"
-      ],
-      "pubtypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "doi": "10.1002/bcp.70945",
-      "journal_tier": 2,
-      "impact": 3.5,
-      "section": "klinik",
-      "score": 70.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 10,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43099985",
-      "title": "Microneedle array safety: a review of skin irritation, infection risk, and repeated application.",
-      "abstract": "INTRODUCTION: The local skin safety of microneedles (MNs) for drug and vaccine delivery depends on product design, formulation, actual skin exposure, and conditions of use. This review covers four types: solid pretreatment, coated, dissolving, and hydrogel-forming MNs. AREAS COVERED: Targeted PubMed searches covered database inception through 3 November 2026; official regulatory guidance was also examined. The review distinguishes irritation, vaccine reactogenicity, hypersensitivity, sensitization, and infection, and discusses skin barrier recovery, mechanical integrity, material and formulation exposure, and microbial control. Selected human studies are summarized by design, exposure, follow-up, safety findings, and limitations. Repeated application and self-administration are also considered. EXPERT OPINION: Most local reactions in the reviewed clinical studies were mild or moderate, but severe reactions, discontinuations, and prolonged pigmentation changes were also reported. Safety assessment should consider severity, duration, recovery, and the ability to continue use. Evidence on rare infections, sensitization, and long-term repeated use remains limited. Observed tolerability should therefore be interpreted within the products and conditions studied. We propose prioritizing evidence that links actual exposure to skin reactions and supports the microbiological quality of the finished product. Low bioburden does not replace required sterility.",
-      "journal": "Expert Opin Drug Deliv",
-      "date": "2026-11-27",
-      "authors": [
-        "Kwon MJ",
-        "Byun S",
-        "Kim CY",
-        "Jung JH",
-        "Jin SG",
-        "Park JH"
-      ],
-      "pubtypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "doi": "10.1080/17425247.2026.2768595",
-      "journal_tier": 2,
-      "impact": 5.0,
-      "section": "antimikrobiyal",
-      "score": 70.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 10,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43104189",
-      "title": "Symptoms triggering symptom-onset serotonin reuptake inhibitor treatment in premenstrual dysphoric disorder: a prospective evaluation.",
-      "abstract": "OBJECTIVE: To evaluate which symptoms lead to the initiation of serotonin reuptake inhibitor (SRI) treatment for premenstrual dysphoric disorder (PMDD) and explore which symptoms respond best to SRI treatment. METHODS: This study is a secondary analysis of a double-blind, placebo-controlled, multisite, parallel-group randomized clinical trial. Women that met criteria for PMDD were randomized to sertraline 50-100 mg/d or matching placebo and started treatment at symptom onset and continued until the first few days of menses for 6 menstrual cycles. PMDD symptoms were measured using the Daily Record of Severity of Problems (DRSP) rated on a scale from 1 (not at all) to 6 (extreme). RESULTS: 233 participants were included in the analysis. The most frequently reported symptoms at the time of symptom onset dosing were irritability (23%), mood lability (18%), and anxiety (20%). Treatment with sertraline led to significantly greater reductions in symptom ratings compared to placebo for anger/irritability, mood swings, trouble sleeping, emotional sensitivity, depression, conflicts with people, feeling overwhelmed, and feeling out of control. Symptom ratings improved within 3 days after treatment with sertraline before plateauing. Treatment with sertraline led to a clinically significant rating reduction of at least 30% compared to placebo for anger/irritability (p = 0.0006), mood swings (p = 0.0034), emotional sensitivity (p = 0.0021), conflicts with people (p = 0.009), feeling overwhelmed (p = 0.0317), and feeling out of control (p = 0.0208). CONCLUSIONS: Based on the current findings, symptom-onset treatment with SRIs appears to be efficacious for PMDD symptoms of irritability, affective lability, or depressive symptoms. Trial registration number clinicaltrials.gov NCT00536198 (4/14/2017).",
-      "journal": "Psychopharmacology (Berl)",
-      "date": "2026-11-28",
-      "authors": [
-        "Forray A",
-        "Gilstad-Hayden K",
-        "Gueorguieva R",
-        "Yonkers KA"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1007/s00213-026-07222-5",
-      "journal_tier": 2,
-      "impact": 3.5,
-      "section": "noro",
-      "score": 62.0,
+      "section": "diger",
+      "score": 60.0,
       "score_parts": {
         "journal": 60,
         "pubtype": 0,
-        "recency": 2.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43104152",
-      "title": "Age-stratified integrative multi-omics analysis identifies ACOT7 as an mtFAO-associated candidate in bladder cancer progression.",
-      "abstract": "Mitochondrial fatty acid β-oxidation (mtFAO) is increasingly recognized as a metabolic adaptation implicated in cancer progression and therapeutic resistance. However, clinically relevant mtFAO-associated candidates in bladder cancer (BLCA), particularly in the context of age-related tumor heterogeneity, remain incompletely characterized. We performed an integrative multi-cohort analysis incorporating pan-cancer transcriptomic, clinical, genomic, spatial transcriptomic, single-cell RNA sequencing, immunostaining, and CRISPR-based dependency datasets. An mtFAO-related transcriptional score was inferred using a curated gene signature, and multidimensional analyses were used to prioritize candidate genes. Higher mtFAO-related transcriptional scores were associated with unfavorable survival and enrichment of mitochondrial metabolic programs across multiple cancers, while spatial transcriptomics showed preferential enrichment of the mtFAO-related transcriptional program in malignant tumor compartments. Multi-omic prioritization identified ACOT7 as a leading mtFAO-associated candidate. ACOT7 was broadly upregulated across cancers and, in BLCA, was associated with advanced clinicopathological features, adverse survival, and transcriptional programs related to proliferation, invasion, metastasis, epithelial-mesenchymal transition, and cell cycle progression. ACOT7 expression was also reproducibly correlated with MYC expression and MYC target signatures. Across ten independent cancer cohorts, older patients consistently showed higher combined ACOT7/MYC expression scores, including in BLCA. Single-cell analyses demonstrated preferential ACOT7 expression in malignant cells, whereas CRISPR dependency data indicated heterogeneous, context-dependent fitness effects following ACOT7 loss. These findings identify ACOT7 as a clinically relevant mtFAO-associated candidate linked to malignant progression, MYC-related transcriptional programs, and age-associated tumor heterogeneity, supporting further investigation of its prognostic and biological relevance in BLCA.",
-      "journal": "Naunyn Schmiedebergs Arch Pharmacol",
-      "date": "2026-11-28",
-      "authors": [
-        "Xu DM",
-        "Zhuang XY",
-        "Zhan ZZ",
-        "Wu FG",
-        "Chen XW",
-        "Chen JQ",
-        "Li M",
-        "Yin J"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1007/s00210-026-06145-4",
-      "journal_tier": 2,
-      "impact": 3.2,
-      "section": "onko",
-      "score": 62.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 2.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43104151",
-      "title": "Potentiation of collagen-induced in vitro platelet aggregation by indoxyl sulfate in healthy participants.",
-      "abstract": "Indoxyl sulfate is an endogenous uremic toxin in patients with chronic kidney disease (CKD) and contributes to the progression of atherosclerosis and resulting cardiovascular complications. We aimed to investigate the effects of indoxyl sulfate on platelet aggregation in vitro. The effects of indoxyl sulfate and/or superoxide dismutase (SOD) on human platelet aggregation and thromboxane B2 (TXB2) formation were evaluated using the light transmittance method and enzyme-linked immunosorbent assay, respectively. In some experiments, platelet aggregation in whole blood was assessed using the screen filtration pressure method. Indoxyl sulfate significantly augmented collagen-induced platelet aggregation and TXB2 formation in the presence of a lower Ca2+ concentration (0.1 mM) but not at a higher Ca2+ concentration (1.5 mM). These effects of indoxyl sulfate were abolished in the presence of SOD. SOD alone significantly inhibited collagen-induced platelet aggregation and TXB2 formation. Reactive oxygen species levels in platelets, evaluated by CM-H2DCFDA fluorescence, were increased by indoxyl sulfate and decreased by SOD. The augmenting effect of indoxyl sulfate and inhibitory effect of SOD were not observed in the presence of aspirin. Indoxyl sulfate also augmented collagen-induced aggregation in whole blood. However, indoxyl sulfate alone did not induce platelet aggregation, even at a higher Ca2+ concentration (1.5 mM). Indoxyl sulfate potentiates collagen-induced platelet aggregation, which is mediated by increased thromboxane A2 production due to an increase in oxidative stress in platelets. Indoxyl sulfate may contribute to the pathogenesis of arterial thrombosis in CKD by potentiating platelet aggregation.",
-      "journal": "Naunyn Schmiedebergs Arch Pharmacol",
-      "date": "2026-11-28",
-      "authors": [
-        "Ekawa K",
-        "Marumo M",
-        "Wakabayashi I"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1007/s00210-026-06125-8",
-      "journal_tier": 2,
-      "impact": 3.2,
-      "section": "kardiyometabolik",
-      "score": 62.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 2.0
+        "recency": 0.0
       },
       "tier": 3,
       "abstract_tr": ""
@@ -1553,6 +1454,93 @@
       "journal_tier": 2,
       "impact": 4.4,
       "section": "antimikrobiyal",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43104189",
+      "title": "Symptoms triggering symptom-onset serotonin reuptake inhibitor treatment in premenstrual dysphoric disorder: a prospective evaluation.",
+      "abstract": "OBJECTIVE: To evaluate which symptoms lead to the initiation of serotonin reuptake inhibitor (SRI) treatment for premenstrual dysphoric disorder (PMDD) and explore which symptoms respond best to SRI treatment. METHODS: This study is a secondary analysis of a double-blind, placebo-controlled, multisite, parallel-group randomized clinical trial. Women that met criteria for PMDD were randomized to sertraline 50-100 mg/d or matching placebo and started treatment at symptom onset and continued until the first few days of menses for 6 menstrual cycles. PMDD symptoms were measured using the Daily Record of Severity of Problems (DRSP) rated on a scale from 1 (not at all) to 6 (extreme). RESULTS: 233 participants were included in the analysis. The most frequently reported symptoms at the time of symptom onset dosing were irritability (23%), mood lability (18%), and anxiety (20%). Treatment with sertraline led to significantly greater reductions in symptom ratings compared to placebo for anger/irritability, mood swings, trouble sleeping, emotional sensitivity, depression, conflicts with people, feeling overwhelmed, and feeling out of control. Symptom ratings improved within 3 days after treatment with sertraline before plateauing. Treatment with sertraline led to a clinically significant rating reduction of at least 30% compared to placebo for anger/irritability (p = 0.0006), mood swings (p = 0.0034), emotional sensitivity (p = 0.0021), conflicts with people (p = 0.009), feeling overwhelmed (p = 0.0317), and feeling out of control (p = 0.0208). CONCLUSIONS: Based on the current findings, symptom-onset treatment with SRIs appears to be efficacious for PMDD symptoms of irritability, affective lability, or depressive symptoms. Trial registration number clinicaltrials.gov NCT00536198 (4/14/2017).",
+      "journal": "Psychopharmacology (Berl)",
+      "date": "2026-11-28",
+      "authors": [
+        "Forray A",
+        "Gilstad-Hayden K",
+        "Gueorguieva R",
+        "Yonkers KA"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1007/s00213-026-07222-5",
+      "journal_tier": 2,
+      "impact": 3.5,
+      "section": "noro",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43104152",
+      "title": "Age-stratified integrative multi-omics analysis identifies ACOT7 as an mtFAO-associated candidate in bladder cancer progression.",
+      "abstract": "Mitochondrial fatty acid β-oxidation (mtFAO) is increasingly recognized as a metabolic adaptation implicated in cancer progression and therapeutic resistance. However, clinically relevant mtFAO-associated candidates in bladder cancer (BLCA), particularly in the context of age-related tumor heterogeneity, remain incompletely characterized. We performed an integrative multi-cohort analysis incorporating pan-cancer transcriptomic, clinical, genomic, spatial transcriptomic, single-cell RNA sequencing, immunostaining, and CRISPR-based dependency datasets. An mtFAO-related transcriptional score was inferred using a curated gene signature, and multidimensional analyses were used to prioritize candidate genes. Higher mtFAO-related transcriptional scores were associated with unfavorable survival and enrichment of mitochondrial metabolic programs across multiple cancers, while spatial transcriptomics showed preferential enrichment of the mtFAO-related transcriptional program in malignant tumor compartments. Multi-omic prioritization identified ACOT7 as a leading mtFAO-associated candidate. ACOT7 was broadly upregulated across cancers and, in BLCA, was associated with advanced clinicopathological features, adverse survival, and transcriptional programs related to proliferation, invasion, metastasis, epithelial-mesenchymal transition, and cell cycle progression. ACOT7 expression was also reproducibly correlated with MYC expression and MYC target signatures. Across ten independent cancer cohorts, older patients consistently showed higher combined ACOT7/MYC expression scores, including in BLCA. Single-cell analyses demonstrated preferential ACOT7 expression in malignant cells, whereas CRISPR dependency data indicated heterogeneous, context-dependent fitness effects following ACOT7 loss. These findings identify ACOT7 as a clinically relevant mtFAO-associated candidate linked to malignant progression, MYC-related transcriptional programs, and age-associated tumor heterogeneity, supporting further investigation of its prognostic and biological relevance in BLCA.",
+      "journal": "Naunyn Schmiedebergs Arch Pharmacol",
+      "date": "2026-11-28",
+      "authors": [
+        "Xu DM",
+        "Zhuang XY",
+        "Zhan ZZ",
+        "Wu FG",
+        "Chen XW",
+        "Chen JQ",
+        "Li M",
+        "Yin J"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1007/s00210-026-06145-4",
+      "journal_tier": 2,
+      "impact": 3.2,
+      "section": "onko",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43104151",
+      "title": "Potentiation of collagen-induced in vitro platelet aggregation by indoxyl sulfate in healthy participants.",
+      "abstract": "Indoxyl sulfate is an endogenous uremic toxin in patients with chronic kidney disease (CKD) and contributes to the progression of atherosclerosis and resulting cardiovascular complications. We aimed to investigate the effects of indoxyl sulfate on platelet aggregation in vitro. The effects of indoxyl sulfate and/or superoxide dismutase (SOD) on human platelet aggregation and thromboxane B2 (TXB2) formation were evaluated using the light transmittance method and enzyme-linked immunosorbent assay, respectively. In some experiments, platelet aggregation in whole blood was assessed using the screen filtration pressure method. Indoxyl sulfate significantly augmented collagen-induced platelet aggregation and TXB2 formation in the presence of a lower Ca2+ concentration (0.1 mM) but not at a higher Ca2+ concentration (1.5 mM). These effects of indoxyl sulfate were abolished in the presence of SOD. SOD alone significantly inhibited collagen-induced platelet aggregation and TXB2 formation. Reactive oxygen species levels in platelets, evaluated by CM-H2DCFDA fluorescence, were increased by indoxyl sulfate and decreased by SOD. The augmenting effect of indoxyl sulfate and inhibitory effect of SOD were not observed in the presence of aspirin. Indoxyl sulfate also augmented collagen-induced aggregation in whole blood. However, indoxyl sulfate alone did not induce platelet aggregation, even at a higher Ca2+ concentration (1.5 mM). Indoxyl sulfate potentiates collagen-induced platelet aggregation, which is mediated by increased thromboxane A2 production due to an increase in oxidative stress in platelets. Indoxyl sulfate may contribute to the pathogenesis of arterial thrombosis in CKD by potentiating platelet aggregation.",
+      "journal": "Naunyn Schmiedebergs Arch Pharmacol",
+      "date": "2026-11-28",
+      "authors": [
+        "Ekawa K",
+        "Marumo M",
+        "Wakabayashi I"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1007/s00210-026-06125-8",
+      "journal_tier": 2,
+      "impact": 3.2,
+      "section": "kardiyometabolik",
       "score": 60.0,
       "score_parts": {
         "journal": 60,
@@ -2057,555 +2045,28 @@
       "abstract_tr": ""
     },
     {
-      "pmid": "43102611",
-      "title": "Sinapine attenuates LPS/palmitic acid-induced inflammatory and loss of mitochondrial membrane potential in RAW264.7 macrophages: an integrated computational and experimental study.",
-      "abstract": "This study investigated whether sinapine, a major bioactive constituent of Sinapis alba, protects against inflammatory lipotoxic injury relevant to metabolic dysfunction-associated steatohepatitis (MASH) and explored the potential involvement of the PTGS2/PPAR signalling axis. Differentially expressed genes associated with MASH were identified in the GSE48452 and GSE89632 GEO datasets. Network pharmacology, protein-protein interaction analysis, and KEGG enrichment were used to identify candidate targets and pathways of sinapine. Molecular docking and 100 ns molecular dynamics simulations assessed interactions between sinapine and candidate targets. An LPS/palmitic acid-induced inflammatory lipotoxicity model was established in RAW264.7 macrophages. Cell viability, inflammatory-mediator release, intracellular reactive oxygen species (ROS), mitochondrial membrane potential, and expression of PTGS2/PPAR pathway-related proteins were assessed. Integrated bioinformatics and network pharmacology analyses identified PTGS2 and the PPAR signalling pathway as candidate mediators of the potential anti-MASH activity of sinapine. Molecular docking predicted favourable interactions between sinapine and PTGS2 or PPARα, with a stronger predicted interaction for PTGS2. Molecular dynamics simulations supported the structural stability of the sinapine-PTGS2 complex. In RAW264.7 macrophages, sinapine attenuated LPS/palmitic acid-induced lipotoxic injury, increased cell viability, suppressed the release of NO, PGE2, TNF-alpha, and IL-6, reduced intracellular ROS accumulation, and restored mitochondrial membrane potential. Sinapine also downregulated PTGS2 and upregulated PPARα protein expression, consistent with modulation of the PTGS2/PPAR axis. Sinapine attenuated inflammatory lipotoxic injury in macrophages, potentially through modulation of the PTGS2/PPAR signalling axis. These findings support further evaluation of sinapine as a natural lead compound for MASH.",
-      "journal": "Naunyn Schmiedebergs Arch Pharmacol",
-      "date": "2026-11-27",
+      "pmid": "43106733",
+      "title": "AI Driven Drug Discovery and Pharmaceutical Development: A Critical Review of Regulatory Validation, GMP Translation, and Industrial Pharmacy Readiness.",
+      "abstract": "OBJECTIVE: Artificial intelligence is now embedded across drug discovery and pharmaceutical development, but its movement into regulated industrial pharmacy remains uneven. This critical narrative review examines how artificial intelligence approaches can support target identification, hit discovery, property prediction, formulation engineering, manufacturing control, analytical development, and quality systems, while resolving the validation barriers that restrict routine adoption. SIGNIFICANCE OF REVIEW: Recent pharmaceutical development literature increasingly addresses machine learning, generative models, formulation optimization, Industry 4.0, and continuous manufacturing. Much of this work, however, foregrounds predictive performance without making the necessary pharmaceutical parameters sufficiently visible for Good Manufacturing Practice, Chemistry Manufacturing and Controls (CMC), Quality by Design (QbD), Process Analytical Technology (PAT), batch release, stability, and scale up decisions. This review establishes a translation framework treating artificial intelligence as an operational technology that must be validated, governed, interpreted, and documented before deployment in regulated pharmaceutical environments. KEY FINDINGS: The reviewed evidence demonstrates substantial capability across discovery and formulation, but predictive performance alone does not establish regulatory readiness. Practical industrial translation requires explicit mapping of Critical Process Parameters (CPPs) to Critical Quality Attributes (CQAs) across unit operations including high shear wet granulation, hot melt extrusion, spray drying, and rotary tablet compression. In line Process Analytical Technology sensors (near infrared and Raman spectroscopy) require formal chemometric calibration maintenance under ICH Q2(R2) and ICH Q14. Furthermore, Good Manufacturing Practice deployment requires GAMP 5 Category 5 software qualification, 21 CFR Part 11 and EU GMP Annex 11 compliant audit trails, and transparent Common Technical Document (eCTD) Module 3 dossier placement. CONCLUSIONS: Artificial intelligence can contribute meaningfully to drug development and industrial pharmacy only when computational models are integrated with physical process understanding, validated under context of use boundaries, and governed through auditable quality systems.",
+      "journal": "Drug Dev Ind Pharm",
+      "date": "2026-11-28",
       "authors": [
-        "Ren X",
-        "Zhang R",
-        "Shang Y",
-        "Jing Y",
-        "Niu L",
-        "Sun C"
+        "Chauhan Y",
+        "Lathia N",
+        "Sagwal Verma R"
       ],
       "pubtypes": [
-        "Journal Article"
+        "Journal Article",
+        "Review"
       ],
-      "doi": "10.1007/s00210-026-06064-4",
-      "journal_tier": 2,
-      "impact": 3.2,
-      "section": "immuno",
-      "score": 60.0,
+      "doi": "10.1080/03639045.2026.2771936",
+      "journal_tier": 3,
+      "impact": 2.9,
+      "section": "formulasyon",
+      "score": 45.0,
       "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43102609",
-      "title": "Protective effect of hordenine on paracetamol-induced acute liver injury.",
-      "abstract": "Paracetamol is used as an analgesic and antipyretic drug; however, at high doses, it is a cause of acute liver injury. Hordenine is a naturally occurring compound with pharmacological properties, including antioxidant, anti-inflammatory, antitumor, and antifibrotic activities. This study aimed to evaluate the hepatoprotective effects of hordenine against paracetamol-induced liver toxicity in rats. Rats were randomly divided into seven groups (n = 6 per group). Hordenine was administered at doses of 25, 50, and 100 mg/kg, and hepatotoxicity was induced by oral paracetamol administration at 2 g/kg 1 h after hordenine or N-acetylcysteine (NAC) treatment. Animals were sacrificed after 24 h. Serum levels of alanine aminotransferase (ALT), aspartate aminotransferase (AST), alkaline phosphatase (ALP), and dopamine were measured. Liver tissues were analyzed for superoxide dismutase (SOD) activity, glutathione (GSH), and malondialdehyde (MDA) levels, as well as mRNA expression of tumor necrosis factor-α (TNF-α), interleukin-1β (IL-1β), interleukin-6 (IL-6), transforming growth factor-β1 (TGF-β1), dopamine D2 receptor (DRD2), inducible nitric oxide synthase (iNOS), and nuclear factor-κB (NF-κB). Histopathological examinations were performed. Hordenine reduced serum ALT, AST, and ALP levels and increased dopamine concentrations, particularly at doses of 50 and 100 mg/kg. Compared with the PARA group, hordenine at 50 and 100 mg/kg reduced ALT levels by 47.06% and 67.99%, AST levels by 27.97% and 73.89%, and ALP levels by 33.25% and 55.89%, respectively (p < 0.001). In addition, hordenine increased SOD and GSH levels and decreased MDA concentrations compared with the PARA group (p < 0.001 for SOD and GSH). Pro-inflammatory gene expression (TNF-α, IL-1β, IL-6, TGF-β1, iNOS, and NF-κB) was downregulated, whereas DRD2 expression was upregulated at higher doses. Histopathological findings confirmed reduced hepatic injury. Overall, the results demonstrate that hordenine exerts preventive hepatoprotective effects through antioxidant, anti-inflammatory, and dopaminergic mechanisms in a pretreatment model of paracetamol-induced hepatotoxicity.",
-      "journal": "Naunyn Schmiedebergs Arch Pharmacol",
-      "date": "2026-11-27",
-      "authors": [
-        "Balli E",
-        "Ugan RA",
-        "Aydin A",
-        "Celep NA",
-        "Kurt P",
-        "Cadirci E"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1007/s00210-026-06079-x",
-      "journal_tier": 2,
-      "impact": 3.2,
-      "section": "noro",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43101714",
-      "title": "Mapping the antibody-drug conjugate safety landscape: a real-world pharmacovigilance study of platform-driven and target-modulated toxicity.",
-      "abstract": "PURPOSE: To characterize and compare the real-world safety profile of antibody-drug conjugates (ADCs) using large-scale pharmacovigilance data and to identify factors associated with fatal reporting. METHODS: We conducted a retrospective pharmacovigilance study using the U.S. Food and Drug Administration Adverse Event Reporting System (FAERS) from Q1 2004 to Q1 2025. A total of 38,371 reports associated with 13 approved ADCs were included. Safety profiles were evaluated across system organ classes, technological platforms, and target distributions. Multivariable logistic regression was further used to evaluate drug-, platform-, SOC-, and patient/report-level factors associated with fatal reporting. RESULTS: Across all ADCs, blood and lymphatic disorders, general disorders and administration-site conditions, investigations, and respiratory, thoracic mediastinal disorders constituted a consistent core toxicity pattern, although marked organ-specific heterogeneity was observed across individual ADCs and linker-payload Platforms. The vedotin platform was associated with bone marrow suppression and neurotoxicity, with marked inter-drug variability (e.g., brentuximab vedotin showed severe infections and acute organ injury with high mortality; enfortumab vedotin predominantly manifested severe dermatologic toxicity; and tisotumab vedotin showed prominent ocular toxicity). The calicheamicin platform was characterized by high-mortality hepatotoxicity and bone marrow suppression (gemtuzumab ozogamicin: fatal gastrointestinal complications and infections; inotuzumab ozogamicin (INO): progressive liver injury and systemic inflammatory responses). The DxD platform exhibited gastrointestinal, pulmonary, and hepatic toxicities with differing risk concentrations: trastuzumab deruxtecan was primarily associated with interstitial lung disease (ROR = 57.1). Notably, ADCs targeting the same antigen on different platforms (HER2, Trop-2) showed marked toxicity divergence. In multivariable analyses, INO showed the strongest drug-level association with fatal reporting (adjusted OR = 2.61, 95% CI 2.27-2.99), while the calicheamicin platform showed the strongest platform-level association relative to vedotin (adjusted OR = 1.75, 95% CI 1.58-1.94). Age ≥75 years, male sex, and a greater number of co-reported preferred terms were also associated with increased odds of fatal reporting. CONCLUSION: ADC safety profiles showed both shared and distinct patterns across linker-payload platforms and therapeutic targets, while fatal-reporting associations also varied according to individual ADCs and patient/report-level characteristics. These findings support a multidimensional approach to ADC risk assessment and may inform more tailored safety monitoring and risk-based clinical decision-making.",
-      "journal": "Front Pharmacol",
-      "date": "2026-11-12",
-      "authors": [
-        "Zhang Y",
-        "Jia J",
-        "Hao Y",
-        "Ma J",
-        "Ren M",
-        "Wang X"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.3389/fphar.2026.1963748",
-      "journal_tier": 2,
-      "impact": 4.4,
-      "section": "klinik",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43101549",
-      "title": "Development and full validation of a UPLC-MS/MS method for the simultaneous quantification of esketamine, noresketamine, and hydroxynoresketamine in beagle dog plasma and its application to a pharmacokinetic study.",
-      "abstract": "BACKGROUND: Esketamine (ESK), the S-enantiomer of ketamine, has garnered significant clinical interest as a rapid-acting antidepressant. Its pharmacokinetic profile is critically shaped by its major metabolites, noresketamine (NESK) and hydroxynoresketamine (HNESK), which may contribute to its overall pharmacological effects. Reliable bioanalytical methods for simultaneous quantification of ESK and these metabolites in preclinical species are essential for translational research. METHODS: We developed and comprehensively validated a highly sensitive ultra-performance liquid chromatography-tandem mass spectrometry (UPLC-MS/MS) method for the concurrent determination of ESK, NESK, and HNESK in beagle dog plasma. Analyte separation was achieved on a UPLC BEH C18 column (2.1 × 50 mm, 1.7 µm) using gradient elution with a mobile phase composed of acetonitrile and 0.1% formic acid in water at a flow rate of 0.4 mL/min, with a total run time of 4.0 min. Methoxyphenamine served as the internal standard. Detection was performed in positive electrospray ionization mode with multiple reaction monitoring, employing specific ion transition pairs for each target compound to guarantee selectivity and accuracy. Sample preparation involved a simple one-step protein precipitation with acetonitrile using only 100 µL of plasma. RESULTS: The method exhibited excellent linearity across the tested concentration ranges, with all calibration curves yielding determination coefficients (R2) exceeding 0.999 7. The lower limits of quantification were 1 ng/mL for both ESK and NESK, and 0.5 ng/mL for HNESK. Intra- and inter-batch precision (RSD, %) ranged from 3.17% to 14.22% for ESK, 5.41%-10.94% for NESK, and 4.70%-12.40% for HNESK, while accuracy (RE, %) was within ±15% for all analytes. Matrix effects were well controlled (ME%: 93.27%-104.59%), and mean extraction recoveries exceeded 80.22%. Stability under relevant storage and handling conditions was also confirmed, along with satisfactory dilution integrity for 2-fold dilution. The validated method was successfully applied to a pharmacokinetic study in beagle dogs following a single intramuscular dose of 1.0 mg/kg ESK, providing reliable concentration-time profiles for all three analytes. CONCLUSION: This is the first reported UPLC-MS/MS method enabling simultaneous quantification of ESK, NESK, and HNESK in beagle dog plasma. The assay features a short run time (4.0 min), simple sample preparation, low plasma volume requirement (100 µL), and excellent sensitivity, making it a robust and practical analytical tool for preclinical pharmacokinetic investigations and future mechanistic studies of ESK and its active metabolites.",
-      "journal": "Front Pharmacol",
-      "date": "2026-11-12",
-      "authors": [
-        "Zhou W",
-        "Guo Z",
-        "Li Y",
-        "Tu Y",
-        "Zheng Z",
-        "Qiu X"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.3389/fphar.2026.1961192",
-      "journal_tier": 2,
-      "impact": 4.4,
-      "section": "klinik",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43101266",
-      "title": "An interpretable machine-learning model for Traditional Chinese Medicine syndrome differentiation in ischemic stroke using integrated disease-syndrome features.",
-      "abstract": "OBJECTIVE: To develop and internally validate an interpretable machine-learning model for traditional Chinese medicine (TCM) syndrome differentiation in ischemic stroke by integrating modern clinical characteristics with TCM-related features. METHODS: A total of 616 patients with ischemic stroke from a tertiary TCM hospital in Sichuan Province, China, were included. Fifty-one candidate predictors covered demographics, stroke severity, laboratory indices, infarction characteristics, medical history, TCM symptoms, tongue features, and pulse characteristics. Five TCM syndrome classes were considered. Patients were stratified into a training set (n = 495) and a held-out test set (n = 121). Grouped multinomial least absolute shrinkage and selection operator regression was used for feature selection. Random forest (RF), support vector machine with a radial basis function kernel (SVM-RBF), and extreme gradient boosting (XGBoost) were trained using identical stratified 10-fold cross-validation partitions. Performance was assessed using accuracy, Cohen's κ, Macro-F1, macro balanced accuracy, Macro AUC, and Hand-Till multiclass AUC, with 95% confidence intervals estimated by 2,000 bootstrap resamples. Model calibration and TreeSHAP-based interpretability were further evaluated for the final model. RESULTS: At λ1se = 0.0281, 33 encoded features were retained. In the held-out test set, RF achieved the highest accuracy (0.752; 95% CI, 0.678-0.826) and Macro-F1 (0.744; 0.650-0.819), whereas XGBoost achieved the highest Macro AUC (0.945; 0.916-0.970) and Hand-Till multiclass AUC (0.944; 0.912-0.970). Overall classification correctness did not differ significantly among the three models (Q = 4.065, P = 0.131), and paired RF-XGBoost bootstrap differences showed no clear overall performance advantage. XGBoost was therefore selected for further analysis. Its multiclass Brier score was 0.358 (0.264-0.463), with a Brier skill score of 0.540. SHAP identified LDL-C, age, wiry pulse, BMI, waist and knee soreness, red tongue, enlarged tongue, homocysteine, triglycerides, and hypertension as leading global contributors, with distinct class-specific attribution patterns across syndromes. CONCLUSION: XGBoost showed promising discrimination in the single-center internal test set; however, classification performance and calibration varied across syndrome classes. These findings represent a preliminary internal evaluation and do not establish clinical readiness or support the use of the model for clinical decision-making or prescription guidance. External validation and prospective evaluation are required before clinical implementation.",
-      "journal": "Front Pharmacol",
-      "date": "2026-11-12",
-      "authors": [
-        "Liang R",
-        "Ding H",
-        "Jian R",
-        "Jia Y",
-        "Lin M"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.3389/fphar.2026.1983993",
-      "journal_tier": 2,
-      "impact": 4.4,
-      "section": "kardiyometabolik",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43101181",
-      "title": "Modulation of the TGF-β1-related response of human dental pulp stem cells by PRF membranes with and without bone allograft.",
-      "abstract": "INTRODUCTION: To our knowledge, no previous study has directly compared the TGF-β1-related responses of human dental pulp stem cells (hDPSCs) to conditioned media derived from A-PRF+, H-PRF, Gel A-PRF+, and e-PRF, with and without bone allograft. AIM: To evaluate the TGF-β1-related cellular response of hDPSCs following exposure to conditioned media derived from different PRF preparations, used alone or combined with bone allograft. MATERIALS AND METHODS: Four PRF preparations (A-PRF+, H-PRF, Gel A-PRF+, and e-PRF) were investigated with and without bone allograft. Each experimental group included 10 independent biological samples (n = 10). Conditioned media were collected after 24 h and on day 14. hDPSCs cultured in unconditioned medium served as controls. After 48 h of treatment, TGF-β1-related cellular immunoreactivity was assessed using Cell ELISA and normalized to glyceraldehyde-3-phosphate dehydrogenase (GAPDH). Statistical analysis included the Kruskal-Wallis test with Dunn's post hoc test and Bonferroni correction. Direct paired comparisons were performed using the Wilcoxon signed-rank test with Bonferroni correction. RESULTS: PRF preparations without allograft showed no significant increases in the normalized TGF-β1/GAPDH signal compared with controls. After 24 h of conditioning, significant increases were observed for H-PRF, Gel A-PRF+, and e-PRF combined with allograft compared with controls. After 14 days, significant increases were observed for Gel A-PRF+ and e-PRF with allograft. Direct paired comparisons demonstrated significantly higher signals for Gel A-PRF+ and e-PRF with allograft after 14 days compared with the corresponding preparations without allograft, whereas no significant differences were detected after 24 h. CONCLUSION: The TGF-β1-related response of hDPSCs varied according to PRF preparation, allograft supplementation, and conditioning period. The significant effects observed for Gel A-PRF+ and e-PRF combined with allograft support further investigation of these constructs as potential bioactive materials for vital pulp therapy.",
-      "journal": "Front Pharmacol",
-      "date": "2026-11-12",
-      "authors": [
-        "Vladova R",
-        "Kirilova J",
-        "Petrova V",
-        "Yantcheva S",
-        "Deliverska E",
-        "Ishkitiev N"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.3389/fphar.2026.1997803",
-      "journal_tier": 2,
-      "impact": 4.4,
-      "section": "immuno",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43101152",
-      "title": "The impact of centralized drug purchasing policy on pediatric medicines and related health system performance outcomes: a systematic review and evidence gap map.",
-      "abstract": "BACKGROUND: Centralized drug purchasing policies have been applied in many countries, but the impact on pediatric medicine supply has been controversial. In this study, we evaluated the impact of centralized drug purchasing policies on pediatric medicines and related health system performance outcomes. METHODS: Eight databases, including Cochrane, Embase (Ovid), and PubMed and so on, were searched from inception to August 2026. Two researchers independently conducted literature screening, data extraction, and quality assessment. The main outcomes were categorized according to the WHO-HSPA framework. Thematic analysis was used to summarize the evidence of these outcomes and create an evidence gap map. RESULTS: Twelve studies were included in this study, all from China. These comprised two ITS, three uncontrolled before-after studies, two controlled before-after studies, and four surveys, with seven at high risk of bias, four at moderate risk, and one at low risk. The studies covered seven pharmaceutical system outcome domains and four health system performance outcome domains. Centralized drug purchasing policies could reduce the price, cost, and increase the affordability of selected medicines, indicating financial protection, without a significant impact on effectiveness, safety, and efficiency. However, they could also lead to issues such as clinicians' distrust in the quality of selected medicines, the reduced accessibility of some pediatric medicines, increased costs and use of alternative medicines, and unsuitable dosage forms and specifications of selected medicines. CONCLUSION: The included studies indicate decreased prices and cost, increased affordability after the policy, without a significant difference in effectiveness, safety, and efficiency. However, the selected drugs are not suitable for children. As all studies were from China, with small numbers and high risk of bias of most included studies, and off-label drugs were not identified in this study, the impact of centralized drug procurement policies on pediatric medicines remains to be further explored. PROSPERO REGISTRATION NUMBER: CRD42024495063.",
-      "journal": "Front Pharmacol",
-      "date": "2026-11-12",
-      "authors": [
-        "Han L",
-        "Liu J",
-        "Li H",
-        "Zou K",
-        "Gao R",
-        "Zeng L",
-        "Jiang Y",
-        "Gao Y",
-        "Tang Y",
-        "Zhao S",
-        "Jiang Y",
-        "Zhang L"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.3389/fphar.2026.1934521",
-      "journal_tier": 2,
-      "impact": 4.4,
-      "section": "diger",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43101064",
-      "title": "Gut dysbiosis and bile acid metabolic perturbations in post-stroke cognitive impairment: a multi-omics study.",
-      "abstract": "BACKGROUND: Post-stroke cognitive impairment (PSCI) is a major contributor to post-stroke disability worldwide, yet its underlying mechanisms remain incompletely understood. This study aims to characterize the gut microbial and metabolic signatures of PSCI and explore their potential diagnostic value. METHODS: This prospective cohort included 94 patients with acute ischemic stroke. Cognition was assessed 3 months after stroke using the Montreal Cognitive Assessment; PSCI was defined as a score ≤24. Fecal metagenomics, targeted plasma metabolomics, and multiplex cytokine assays were performed. Machine-learning (ML) models with nested cross-validation evaluated multimodal discrimination of PSCI. RESULTS: Compared to non-PSCI controls, PSCI patients exhibited a distinct gut ecosystem characterized by an enrichment of opportunistic pathogens (e.g., Clostridioides difficile) and a depletion of beneficial commensals (e.g., Phocaeicola vulgatus). Plasma metabolomics revealed elevated conjugated bile acids (glycochenodeoxycholic acid (GCDCA) and glycodeoxycholic acid (GDCA)), microbial-derived toxins (p-cresyl sulfate), and neuroendocrine markers, alongside nominal elevated IL-22. An exploratory mediation analysis suggested a nominal indirect association of P. vulgatus with PSCI via conjugated bile acids. A multimodal ML model (SVM-RBF) achieved an AUC of 0.817 (95% CI 0.729-0.897) with favorable calibration. CONCLUSION: PSCI is associated with a multimodal gut-brain axis signature involving gut dysbiosis, conjugated bile acid elevation, and systemic inflammatory changes. These descriptive findings provide a basis for future targeted studies in larger cohorts.",
-      "journal": "Front Pharmacol",
-      "date": "2026-11-12",
-      "authors": [
-        "Wen L",
-        "Li X",
-        "Huang L",
-        "Du Y",
-        "Guo M",
-        "Qu M"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.3389/fphar.2026.1979631",
-      "journal_tier": 2,
-      "impact": 4.4,
-      "section": "immuno",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43101035",
-      "title": "Exposure-oriented molecular profiling and machine learning prioritize the citrus flavonoid nobiletin as an antitumor candidate for colorectal cancer: integrated pharmacological evaluation.",
-      "abstract": "Colorectal cancer (CRC) remains a major health burden, and the pharmacologically relevant constituents of complex natural-product preparations are difficult to prioritize because chemical presence does not necessarily reflect systemic exposure. Here, we established an exposure-oriented pharmacological workflow integrating ultra-performance liquid chromatography-quadrupole time-of-flight tandem mass spectrometry (UPLC-QTOF-MS/MS) serum profiling, machine learning, public human CRC single-cell RNA sequencing, target integration, molecular modeling, and experimental evaluation to identify and characterize a prioritized bioactive candidate from Wumen Xianzhu Jiedu Decoction (WMXZJDD). Serum profiling after oral administration annotated 127 serum-exposure-related features, including 42 prototype components and 85 putative metabolites. After parent-compound mapping, deduplication, and structural filtering, 47 exposure-related parent compounds were retained for machine-learning prioritization. Nobiletin (NOB), a citrus-derived polymethoxylated flavonoid, ranked first according to the four-model composite prioritization score (0.77). Integrative analyses supported MAPK/JNK signaling as a candidate mechanism underlying NOB activity. NOB inhibited CT26 cell proliferation (24-h IC50, 70.8 μM) and reduced EdU incorporation, accompanied by increased JNK phosphorylation and upregulation of Beclin-1, ATG5, and NCOA4. In syngeneic CT26 tumor-bearing mice, NOB suppressed tumor growth without treatment-associated body-weight loss. These findings prioritize NOB as an anti-CRC candidate within an exposure-informed screening framework and illustrate the potential of integrating serum profiling, machine learning, and pharmacological evaluation for active-component discovery from complex natural-product preparations.",
-      "journal": "Front Pharmacol",
-      "date": "2026-11-12",
-      "authors": [
-        "Chen Z",
-        "Xiong Z",
-        "Wan J",
-        "Zhu Z",
-        "Chen M",
-        "Yang Y",
-        "Shen S",
-        "Wang C",
-        "Wang X",
-        "Li J"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.3389/fphar.2026.1976105",
-      "journal_tier": 2,
-      "impact": 4.4,
-      "section": "onko",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43101015",
-      "title": "ISRIB regulates UFMylation system homeostasis in fibroblasts to attenuate ER stress-associated inflammation and cellular senescence.",
-      "abstract": "Intervertebral disc degeneration (IVDD) is a major contributor to chronic low back pain, but effective treatments that target the underlying disease process remain limited. In this study, we investigated the therapeutic potential of targeting the DDRGK1/UFMylation system to reduce endoplasmic reticulum (ER) stress, inflammation, and cellular senescence in fibroblasts. We demonstrated that ISRIB, a selective ER stress inhibitor, significantly suppressed thapsigargin (Tg)-induced inflammatory responses and reduced DDRGK1 expression in rat fibroblasts. Notably, overexpression of DDRGK1, a key component of the UFMylation system, alleviated ER stress and improved protein quality control, effectively reversed Tg-induced cellular senescence, restored proliferation capacity, and attenuated the expression of inflammatory markers. Importantly, in vivo experiments using a needle-puncture rat tail model of IVDD confirmed that DDRGK1 overexpression significantly ameliorated intervertebral disc degeneration. These findings indicate that ISRIB attenuates ER stress-associated inflammatory and senescent phenotypes in fibroblasts, and that DDRGK1 overexpression alleviates disc degeneration in a rat tail puncture model, suggesting the UFMylation system as a potential therapeutic target for IVDD. warranting further validation in disc-derived cells.",
-      "journal": "Front Pharmacol",
-      "date": "2026-11-12",
-      "authors": [
-        "Zhang H",
-        "Chen J",
-        "Rong K",
-        "Ma H",
-        "Cao X",
-        "Zhou T",
-        "Zhao J"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.3389/fphar.2026.1964615",
-      "journal_tier": 2,
-      "impact": 4.4,
-      "section": "noro",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43100962",
-      "title": "Luteolin ameliorates neurological deficits and dopaminergic neuronal damage in MPTP-induced Parkinson's disease mice via regulating the AKT/BNIP3 mitophagy signaling axis.",
-      "abstract": "BACKGROUND: Parkinson's disease (PD) is a progressive neurodegenerative disorder characterized by the loss of dopaminergic neurons in the substantia nigra pars compacta (SNpc). Luteolin, a natural dietary flavonoid monomer, exhibits neuroprotective potential; however, its molecular targets and regulatory mechanisms in PD require further exploration. METHODS: Network pharmacology was employed to predict potential targets of Luteolin against PD. Subsequently, a subacute MPTP-induced PD mouse model was established to evaluate the preventive and therapeutic effects of Luteolin (20, 40, and 100 mg/kg), with levodopa/benserazide serving as a symptomatic pharmacological reference. Motor performance, serum biosafety indicators (ALT, AST, BUN, Cr, CK), pro-inflammatory cytokines, oxidative stress markers, TH-positive neuronal survival, and AKT/BNIP3/LC3 pathway proteins were systematically evaluated. RESULTS: Network analysis prioritized AKT1 as a top hub target linking Luteolin to PD pathogenesis. In vivo experiments showed that MPTP intoxication led to severe motor deficits, depletion of SNpc TH-positive neurons (preserving only 43.1% compared with the Normal group, 7.50 ± 1.87 vs. 17.40 ± 2.65 cells/field, P < 0.01), elevated oxidative stress (increased ROS and MDA, decreased SOD), and reduced expression of TH, p-AKT/AKT (decreased by 67.3%), BNIP3 (decreased by 66.7%), and LC3-II/I (all P < 0.01). Luteolin treatment, particularly at medium (40 mg/kg) and high (100 mg/kg) doses, significantly attenuated oxidative stress and central inflammation (TNF-α, IL-1β, IL-6), preserved TH-positive neurons (high-dose preserving 93.1% of control levels, 16.20 ± 2.39 cells/field), and upregulated p-AKT/AKT and BNIP3 protein levels, while serum biochemical parameters of hepatic and renal functions remained within physiological baseline ranges with no significant group differences (P > 0.05). CONCLUSION: Luteolin confers robust neuroprotection against MPTP neurotoxicity, which is closely associated with anti-inflammatory activity, attenuation of oxidative stress, and positive modulation of AKT/BNIP3 mitophagy-related signaling proteins.",
-      "journal": "Front Pharmacol",
-      "date": "2026-11-12",
-      "authors": [
-        "Ma J",
-        "Gu Y",
-        "Wang Y",
-        "Xi F",
-        "Hao J"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.3389/fphar.2026.1993520",
-      "journal_tier": 2,
-      "impact": 4.4,
-      "section": "noro",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43100949",
-      "title": "Predicting severe outcomes in acute pancreatitis.",
-      "abstract": "Acute pancreatitis (AP) is among the most complex inflammatory illnesses, with its incidence rising due to heightened stress, particularly from warfare. In fact, the severity prognosis, especially the severe (S) course in AP (SAP) in the early hours, is essential, as it considerably determines the patient's treatment options. Although there are various clinical, biochemical, and imaging criteria for determining the severity of AP, each scoring system has distinct limitations, as it is time-consuming because it requires evaluating approximately 10 parameters. This study presents a developed prognostic criterion (PC) that provides rapid prediction of the SAP, as it is based on the evaluation of just two parameters. The PC is calculated as the ratio of the urine urea concentration, measured by a proposed amperometric biosensor, to the serum urea concentration. The findings indicate that a PC value between 60 and 15 suggests a mild or moderate-severe course. Conversely, a PC value below 15 predicts a S course or potential lethal outcome (LO). The PC shows exceptional diagnostic accuracy in differentiating S/LO from healthy controls, yielding an area under the curve of 0.969 (95% CI: 0.924-0.998). At an optimal cutoff of ≤ 19.55, the PC yields 88.0% sensitivity and a perfect specificity of 100.0%. This PC offers a simple, personalized tool for physicians to identify high-risk patients and optimize treatment to reduce mortality. The proposed amperometric urea biosensor demonstrates reliable performance in raw urine, providing a practical solution for rapid clinical assessment. Overall, this represents a foundational step toward the development of non-invasive point-of-care diagnostics and prognostics, especially in resource-limited settings, such as Ukraine and neighboring countries currently providing care to refugees. A simple-to-operate amperometric biosensor with reliable performance in biological samples is proposed for PC determination.",
-      "journal": "Front Pharmacol",
-      "date": "2026-11-12",
-      "authors": [
-        "Razumiene J",
-        "Gureviciene V",
-        "Sakinyte-Urbikiene I"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.3389/fphar.2026.1946528",
-      "journal_tier": 2,
-      "impact": 4.4,
-      "section": "immuno",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43100898",
-      "title": "Cost-effectiveness and price threshold analysis of daraxonrasib versus chemotherapy for previously treated metastatic pancreatic ductal adenocarcinoma in China.",
-      "abstract": "BACKGROUND: Metastatic pancreatic ductal adenocarcinoma (mPDAC) is a highly lethal malignancy with limited treatment options after first-line progression. Daraxonrasib (RMC-6236), a RAS(ON) inhibitor, has demonstrated clinical benefit in previously treated mPDAC patients in the RASolute 302 trial. However, its economic value in China remains uncertain. This study evaluated the cost-effectiveness of Daraxonrasib versus Chemotherapy in previously treated mPDAC. METHODS: A three-state partitioned survival model was developed to evaluate costs and health outcomes from the Chinese healthcare system perspective. Clinical inputs were derived from reconstructed individual patient data from the RASolute 302 randomized clinical trial, with long-term survival extrapolated using parametric survival models. Costs were estimated using China-specific healthcare resource utilization and medical service prices. Outcomes included costs, quality-adjusted life years (QALYs), and incremental cost-effectiveness ratios (ICERs). A 10-year time horizon with an annual discount rate of 4.5% was applied. Deterministic sensitivity analyses, probabilistic sensitivity analyses, and price scenario analyses were performed. RESULTS: Compared with chemotherapy, the model estimated that daraxonrasib generated an additional 0.30 QALYs (0.98 vs. 0.68 QALYs) at an increased cost of US$38,125.89 (US$44,844.71 vs. US$6,718.82), resulting in an ICER of US$127,020.77 per QALY gained, which exceeded the Chinese willingness-to-pay threshold. Sensitivity analyses identified the acquisition cost of daraxonrasib, rather than chemotherapy drug costs, as the most influential determinant of cost-effectiveness. Price threshold analyses suggested that substantial price reductions would be required for daraxonrasib to approach the willingness-to-pay threshold. CONCLUSION: From the perspective of the Chinese healthcare system, daraxonrasib provides additional clinical benefits for previously treated patients with mPDAC but is unlikely to be cost-effective compared with chemotherapy at the assumed price of US$5,000 per treatment cycle. Pricing strategies and reimbursement negotiations will be critical determinants of its potential economic value in China.",
-      "journal": "Front Pharmacol",
-      "date": "2026-11-12",
-      "authors": [
-        "Chen R",
-        "Fu M",
-        "Lin H",
-        "Jiang Q",
-        "Li C",
-        "Xu L",
-        "Wu R",
-        "Zhang K",
-        "Chen Y",
-        "Wu L"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.3389/fphar.2026.1930284",
-      "journal_tier": 2,
-      "impact": 4.4,
-      "section": "onko",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43100780",
-      "title": "Consistency-regularized graph-tabular evidence fusion for cold-start drug-drug interaction prioritization.",
-      "abstract": "BACKGROUND: Drug-drug interactions (DDIs) remain difficult to prioritize for new, rarely prescribed, or poorly characterized drugs because interaction evidence is sparse and conventional random pair splits can overestimate generalization. OBJECTIVE: This study evaluated whether a consistency-regularized heterogeneous graph-tabular model can improve cold-start DDI prioritiza-tion under a strict drug-disjoint protocol. METHODS: We constructed RxPairEvid, a multi-source evidence resource that links curated drug knowledge, drug-protein-pathway relations, protein interaction context, side-effect resources, transcriptomic perturbation evidence, and spontaneous-report safety signals. RxDDI-ConsisGAT encodes mechanistic context with relation-aware GATv2 layers, encodes pairwise evidence through a tabular pathway, and fuses both views for binary interaction scoring. Training uses two stochastic forward passes with independent dropout masks and penalizes probability disagreement alongside label-smoothed binary classification loss. RESULTS: On held-out cold-start testing, RxDDI-ConsisGAT achieved AUROC = 0.8352 and AUPRC = 0.6910. Same-protocol baselines and ablations showed lower test AUROC for the no-consistency model (0.8255), tabular-only model (0.7734), graph-only model (0.7163), HeteroSAGE-fusion model (0.7318), logistic regression (0.7597), and HistGradientBoosting (0.7803). Diagnostic analyses showed useful score separation, broadly reasonable calibration, and interpretable evidence patterns. CONCLUSION: The findings support graph-tabular evidence fusion as a practical strategy for expert-facing cold-start DDI triage, while prospective validation and threshold calibration remain necessary before clinical deployment.",
-      "journal": "Front Pharmacol",
-      "date": "2026-11-12",
-      "authors": [
-        "Hashir Q",
-        "Asfand E Yar M",
-        "Asadullah",
-        "Kamal S",
-        "Hassan MH",
-        "Ullah F",
-        "Alobaedy MM"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.3389/fphar.2026.1914483",
-      "journal_tier": 2,
-      "impact": 4.4,
-      "section": "klinik",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43100722",
-      "title": "Repurposing the cystic fibrosis drug ivacaftor as an efflux pump inhibitor to inhibit antimicrobial resistance in Pseudomonas aeruginosa.",
-      "abstract": "Pseudomonas aeruginosa: is one of the predominant pathogens associated with cystic fibrosis (CF) airway infections. Treatment is often challenging due to its intrinsic multidrug resistance, particularly because of the activity of tripartite resistance-nodulation-division (RND) drug efflux pumps such as the MexAB-OprM system. We have previously shown that ivacaftor, a cystic fibrosis transmembrane conductance regulator (CFTR) potentiator used in CF therapy, could enhance antibiotic activity against Escherichia coli through inhibition of the AcrB drug efflux protein. Given the high level of homology between the resistance-nodulation-division (RND) transporters from the drug efflux complexes, AcrB and MexB, the aim of this study was to investigate if ivacaftor could also synergise with antibiotics used to treat Pseudomonas aeruginosa infections in people with cystic fibrosis. Molecular dynamics simulation interrogated the interaction between ivacaftor and MexB. Thermal shift analysis and surface plasmon resonance were employed to determine the affinity of ivacaftor binding to MexB. The effects of ivacaftor on antibiotic susceptibility, efflux activity, and membrane integrity were investigated for reference strains and clinical P. aeruginosa strains isolated from people with CF. Our results predicted binding of ivacaftor to the distal binding site of MexB. Ivacaftor interacted with the RND transporters AcrB and MexB with a similar affinity as the efflux pump inhibitor (EPI) phenylalanine-arginine beta-naphthylamide (PAβN). Checkerboard assays demonstrated that ivacaftor restored susceptibility to several antibiotics currently used in anti-pseudomonal CF therapy, particularly aztreonam, ceftazidime, ciprofloxacin, and meropenem, while enhancing the antibiotic activity of azithromycin, erythromycin and minocycline. Nile Red efflux and Hoechst 33342 accumulation assays further supported inhibition of efflux activity by ivacaftor. Ivacaftor did not produce any off-target effects on the bacterial inner- or outer membrane. Overall, the results suggest that ivacaftor can function as an EPI in P. aeruginosa, thereby enhancing antibiotic activity. These findings support further investigation of CFTR modulators as adjunctive therapies against chronic infections caused by multidrug-resistant P. aeruginosa.",
-      "journal": "Front Pharmacol",
-      "date": "2026-11-12",
-      "authors": [
-        "Liu S",
-        "Semple SJ",
-        "Sapula SA",
-        "Phanchana M",
-        "Suriya U",
-        "Polyak SW",
-        "Chen Y",
-        "Chen H",
-        "Morton JM",
-        "Venter H"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.3389/fphar.2026.1979931",
-      "journal_tier": 2,
-      "impact": 4.4,
-      "section": "antimikrobiyal",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43100676",
-      "title": "Astragaloside IV treatment is associated with caecal microbial differences without an observed reduction in high-choline-associated plasma TMAO: a pilot mouse study.",
-      "abstract": "BACKGROUND: Astragaloside IV (AS-IV) has reported anti-atherosclerotic effects and may alter the gut microbiota, but its relationship to the microbial choline-trimethylamine (TMA)-trimethylamine-N-oxide (TMAO) axis remains unclear. METHODS: In this exploratory pilot, twelve male C57BL/6J mice were assigned to Control, 1% choline (Model), or 1% choline plus AS-IV (40 mg/kg/day) groups (n = 4 each) for 28 days. Caecal 16S rRNA profiles, plasma choline/TMA/TMAO, and a sensitivity-tested CutC docking analysis were evaluated. The four mice in each group shared one cage, so cage and treatment were completely confounded. RESULTS: Bray-Curtis community composition differed among groups (PERMANOVA R2 = 0.619, P = 0.001), although the small sample and one-cage-per-group design preclude population-level or causal inference. High-choline exposure was associated with a 10.7-fold higher mean plasma TMAO than Control (668.3 vs. 62.3 ng/mL); mean TMAO remained high with AS-IV (709.8 ng/mL; AS-IV vs. Model P = 1.000). TMA and choline showed similar group patterns, but several measurements exceeded the vendor-reported quantification range and are exploratory. Taxonomic functional predictions were hypothesis-generating only. Docking scores for AS-IV and cycloastragenol were strongly dependent on search-box size and were not interpreted as evidence for or against CutC inhibition. CONCLUSION: AS-IV treatment was associated with a different caecal microbial composition without an observed reduction in high-choline-associated plasma TMAO. These findings generate hypotheses but require replication in a powered, multi-cage study including both sexes and direct functional measurements.",
-      "journal": "Front Pharmacol",
-      "date": "2026-11-12",
-      "authors": [
-        "Zhou Q",
-        "Shu X",
-        "Zhou Y"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.3389/fphar.2026.1955228",
-      "journal_tier": 2,
-      "impact": 4.4,
-      "section": "kardiyometabolik",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43099202",
-      "title": "A fentanyl vaccine adjuvanted with a TLR7/8 agonist does not precipitate withdrawal in fentanyl-dependent rats but does block fentanyl's acute reinforcement-enhancing effects.",
-      "abstract": "RATIONALE: Opioid use disorder (OUD) and overdose involving synthetic opioids such as fentanyl are major public health problems. Vaccines against opioids have several advantages over current OUD pharmacotherapies (e.g., longer duration of action), can reduce several OUD- and overdose-related effects of fentanyl and other opioids in animals, and are being evaluated in clinical trials. A potential concern regarding this approach is that the resulting reduction in brain opioid levels could precipitate withdrawal symptoms (e.g., anhedonia), which could motivate relapse. OBJECTIVE: This study assessed the potential for the anti-fentanyl vaccine F1-CRM + INI-4001 to precipitate withdrawal in fentanyl-dependent rats as measured by elevations in intracranial self-stimulation (ICSS) thresholds (anhedonia-like behavior), weight loss, and somatic (physical) withdrawal signs. We also evaluated the ability of F1-CRM + INI-4001 to attenuate the acute ICSS threshold-lowering (i.e., reinforcement-enhancing) effects of fentanyl in fentanyl-naïve rats. METHODS AND RESULTS: Despite eliciting a strong anti-fentanyl antibody response and increasing serum fentanyl levels, vaccination with F1-CRM + INI-4001 did not precipitate withdrawal in fentanyl (0.3 mg/kg/day)-dependent rats as measured by elevation of ICSS thresholds, weight loss, or somatic signs. However, F1-CRM + INI-4001 did attenuate the amount and duration of weight loss during spontaneous fentanyl withdrawal. F1-CRM + INI-4001 also reduced the acute ICSS threshold-lowering effects of fentanyl (0.0032-0.01 mg/kg, s.c.), indicating reduced fentanyl abuse liability. CONCLUSIONS: These findings support the safety and efficacy of F1-CRM + INI-4001 in preclinical models of OUD and support its evaluation for the treatment of OUD and prevention of overdose in clinical trials.",
-      "journal": "Psychopharmacology (Berl)",
-      "date": "2026-11-27",
-      "authors": [
-        "Harris AC",
-        "Muelken P",
-        "Wilde S",
-        "Howard S",
-        "Vigliaturo J",
-        "Raleigh MD",
-        "Evans JT",
-        "Pravetoni M",
-        "LeSage MG"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1007/s00213-026-07203-8",
-      "journal_tier": 2,
-      "impact": 3.5,
-      "section": "noro",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43099116",
-      "title": "18β-Glycyrrhetinic acid attenuates colistin-induced cortico-hippocampal injury in rats: associations with rno-miR-495-3p/rno-miR-543-3p/rno-miR-134-3p/rno-miR-101a-3p/rno-miR-15a-5p, NRF2/KEAP1, and PGC-1α/TFAM expression.",
-      "abstract": "Colistin (COL) is a last-resort antibiotic whose clinical use is limited by neurotoxicity. We investigated whether 18β-glycyrrhetinic acid (18BGA) protects against COL-induced cortico-hippocampal injury in rats. Male Wistar albino rats were allocated to Control, 18BGA (100 mg/kg/day, oral), COL (15 mg/kg/day, intraperitoneal), and COL + 18BGA groups (n = 7 per group) for 7 days. COL increased the expression of nuclear factor erythroid 2-related factor 2 (Nfe2l2), heme oxygenase 1 (Hmox1), and NAD(P)H quinone dehydrogenase 1 (Nqo1), decreased Kelch-like ECH-associated protein 1 (Keap1), and suppressed peroxisome proliferator-activated receptor gamma coactivator 1-alpha (Ppargc1a), nuclear respiratory factor 1 (Nrf1), mitochondrial transcription factor A (Tfam), and sirtuin 1 (Sirt1). COL elevated serum cytokines and brain transmembrane protein 119 (TMEM119), glial fibrillary acidic protein (GFAP), ionized calcium-binding adapter molecule 1 (Iba1), and phosphorylated histone H2AX (γ-H2AX), as well as serum neurofilament light chain (NfL), total Tau (t-Tau), phosphorylated Tau at threonine 181 (pTau181), and amyloid-β1-42 (Aβ1-42). COL upregulated rno-miR-495-3p, rno-miR-543-3p, and rno-miR-134-3p and downregulated rno-miR-101 a-3p and rno-miR-15 a-5p. Histopathology and double immunofluorescence showed neuronal degeneration in the cortex and hippocampal cornu ammonis (CA) subfields CA1/CA2 and CA3, with increased Toll-like receptor 2 (TLR2) and acetylcholinesterase (AChE) immunoreactivity, and increased interleukin-6 (IL-6) and phosphorylated glycoprotein 130 (p-gp130) immunoreactivity confined to the hippocampus. Co-treatment with 18BGA attenuated these alterations, although several markers remained different from Control. The 18BGA-alone group did not differ significantly from Control in the biochemical and molecular measurements. Thus, 18BGA attenuates COL-induced cortico-hippocampal injury and associated molecular disturbances in rats.",
-      "journal": "Naunyn Schmiedebergs Arch Pharmacol",
-      "date": "2026-11-27",
-      "authors": [
-        "Yıldız F",
-        "Kandemir FM",
-        "Kızıl HE",
-        "Özkaraca M",
-        "Özdemir S",
-        "Akaras N"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1007/s00210-026-06138-3",
-      "journal_tier": 2,
-      "impact": 3.2,
-      "section": "immuno",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
+        "journal": 35,
+        "pubtype": 10,
         "recency": 0.0
       },
       "tier": 3,
@@ -2638,96 +2099,84 @@
       "abstract_tr": ""
     },
     {
-      "pmid": "43101260",
-      "title": "Successful treatment of NDM-type carbapenemase-producing CRKP bacteremia and intra-abdominal infection in severe acute pancreatitis with aztreonam-avibactam: a case report.",
-      "abstract": "BACKGROUND: Carbapenem-resistant Klebsiella pneumoniae (CRKP), particularly NDM-type carbapenemase-producing isolates, remains a major therapeutic challenge in critically ill patients. Severe acute pancreatitis (SAP) may be complicated by intra-abdominal infection (IAI) and bloodstream infection (BSI), requiring timely antimicrobial susceptibility assessment to guide therapy. CASE PRESENTATION: A 40-year-old male with SAP was admitted on hospital day 1 (D1) with respiratory and circulatory failure and multiple organ dysfunction. After initial stabilization, he developed recurrent fever with rising inflammatory markers. Blood and peripancreatic drainage fluid specimens obtained on D22 subsequently yielded CRKP with concordant susceptibility profiles. Phenotypic testing was suggestive of metallo-β-lactamase production and demonstrated marked in vitro activity of aztreonam-avibactam (ATM-AVI) (inhibition zone 32 mm; MIC <0.064 mg/L), whereas ceftazidime-avibactam (CZA) was inactive (MIC >16 mg/L). Based on these phenotypic susceptibility results, targeted ATM-AVI therapy (2 g plus 0.5 g IV every 6 h) was initiated on D27. Subsequent whole-genome sequencing identified a blaNDM-like carbapenemase gene with 99.3% sequence identity to blaNDM-1, providing mechanistic characterization of the resistance phenotype. Blood cultures on D34 and D39 were negative. Fever resolved, inflammatory markers decreased, and clinical improvement was observed without radiological progression. Therapeutic drug monitoring (TDM) confirmed adequate plasma exposure, and no clinically significant hepatic, renal, or hematologic abnormalities were observed. CONCLUSION: The favorable clinical and microbiological outcome occurred in the context of combined source control and phenotypic susceptibility-guided ATM-AVI therapy, with subsequent WGS providing mechanistic characterization of the resistance phenotype.",
-      "journal": "Front Pharmacol",
-      "date": "2026-11-12",
+      "pmid": "43107199",
+      "title": "Combined Therapeutic Effects of Ganoderma lucidum-Derived Exosome-Like Nanovesicles and Celastrol in a Rat Model of Collagen-Induced Rheumatoid Arthritis.",
+      "abstract": "BACKGROUND: Rheumatoid arthritis (RA) is a chronic autoimmune disease characterized by persistent synovial inflammation and progressive joint destruction, driven primarily by an imbalance between proinflammatory and anti-inflammatory cytokines. OBJECTIVES: This study investigated, for the first time, the therapeutic efficacy of Ganoderma lucidum-derived exosome-like nanovesicles (GLENVs), celastrol, and their combined immunomodulatory activity in rats with collagen-induced arthritis, a model of RA. METHODS: GLENVs were purified and characterized using dynamic light scattering. Collagen-induced arthritis was induced in Sprague-Dawley rats, and disease severity was evaluated using a standardized scoring system. After CIA had developed, rats were assigned to a vehicle control group receiving phosphate-buffered saline plus 10% DMSO, a GLENV-treated group, a celastrol-treated group, or a combination treatment group. Enzyme-linked immunosorbent assay was used to measure serum levels of tumor necrosis factor-alpha (TNF-α), interleukin (IL)-1β, IL-6, IL-10, and transforming growth factor-beta (TGF-β). The expression of inflammatory mediators, including Janus kinase 1 (JAK1), signal transducer and activator of transcription 3 (STAT3), cyclooxygenase-2, matrix metalloproteinase-3, and nucleotide-binding oligomerization domain-like receptor family pyrin domain containing 3 (NLRP3), was assessed in joint tissue using quantitative reverse transcription PCR. RESULTS: Combined treatment with GLENVs and celastrol markedly decreased serum levels of the proinflammatory cytokines TNF-α, IL-1β, and IL-6 and increased levels of the anti-inflammatory cytokines IL-10 and TGF-β. Furthermore, mRNA expression of JAK1, STAT3, cyclooxygenase-2, matrix metalloproteinase-3, and NLRP3 was significantly reduced, suggesting transcriptional suppression of inflammatory pathways. CONCLUSIONS: These findings suggest that combining GLENVs with celastrol could provide a novel, natural nanotherapeutic platform to suppress inflammation and regulate immune responses in RA.",
+      "journal": "Iran J Pharm Res",
+      "date": "2026-10-17",
       "authors": [
-        "Wu Z",
-        "Zhang J",
-        "Wang Y",
-        "Zhang X",
-        "Li Z"
+        "Wang L",
+        "Hao W",
+        "Chen R",
+        "Yang W",
+        "Zhang Y",
+        "Yang T"
       ],
       "pubtypes": [
-        "Case Reports",
         "Journal Article"
       ],
-      "doi": "10.3389/fphar.2026.1910647",
-      "journal_tier": 2,
-      "impact": 4.4,
-      "section": "klinik",
-      "score": 45.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": -15,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43100668",
-      "title": "Case Report: Complete metabolic response to alectinib in a TNS1-ALK-rearranged uterine inflammatory myofibroblastic tumor, with stereotactic body radiotherapy for oligoprogression.",
-      "abstract": "Inflammatory myofibroblastic tumors of the uterus harboring a TNS1-ALK fusion are rare, and their response to the anaplastic lymphoma kinase (ALK) inhibitor alectinib, including the management of oligoprogression with stereotactic body radiotherapy, is poorly documented. Inflammatory myofibroblastic tumors (IMTs) are mesenchymal tumors that, although generally regarded as rare and low-grade neoplasms, have the potential for local recurrence and, rarely, distant metastasis. Anaplastic lymphoma kinase (ALK) gene rearrangements are detected in approximately half of IMTs, representing an important biomarker for targeted therapies. Here we present a 53-year-old woman diagnosed with an inflammatory myofibroblastic tumor of uterine origin who developed metastatic recurrence after surgery and, following the detection of ALK fusion positivity (TNS1-ALK), achieved a complete metabolic response with alectinib therapy. A CHEK2 mutation was also identified in the patient, who was evaluated for hereditary cancer predisposition. A rapid response was achieved with alectinib in both the pulmonary metastases and the vaginal recurrence site. After approximately 12 months of alectinib therapy, limited (oligoprogressive) disease developed in the lung; stereotactic body radiotherapy was applied to the pulmonary nodules while systemic alectinib therapy was continued. This case highlights the efficacy of ALK inhibitors in the treatment of IMT and the critical importance of identifying molecular targets in rare tumors.",
-      "journal": "Front Pharmacol",
-      "date": "2026-11-12",
-      "authors": [
-        "Özçelik H",
-        "Güner AL",
-        "Barış Iİ",
-        "Çakan Demirel B",
-        "Bilici A"
-      ],
-      "pubtypes": [
-        "Case Reports",
-        "Journal Article"
-      ],
-      "doi": "10.3389/fphar.2026.2003728",
-      "journal_tier": 2,
-      "impact": 4.4,
+      "doi": "10.5812/ijpr-171440",
+      "journal_tier": 3,
+      "impact": 1.9,
       "section": "onko",
-      "score": 45.0,
+      "score": 35.0,
       "score_parts": {
-        "journal": 60,
-        "pubtype": -15,
+        "journal": 35,
+        "pubtype": 0,
         "recency": 0.0
       },
       "tier": 3,
       "abstract_tr": ""
     },
     {
-      "pmid": "43099965",
-      "title": "Precision dosing of 5-fluorouracil in patients with partial DPD deficiency: A case series integrating genotyping, phenotyping and therapeutic drug monitoring.",
-      "abstract": "Dose selection of 5-fluorouracil (5-FU) is challenging in patients with partial dihydropyrimidine dehydrogenase (DPD) deficiency because of high inter-patient variability in exposure and tolerability. We explored the potential of therapeutic drug monitoring (TDM) in 5-FU dose optimisation in three patients with partial DPD deficiency determined by combined DPYD genotyping and DPD phenotyping. Upfront 5-FU dose reductions were primarily driven by DPD enzyme activity (reference mean 9.9 nmol/mg/h). 5-FU dose was escalated based on tolerability and TDM, targeting an AUC0-46h of 20-30 mg*h/L. Patient 1, heterozygous for c.496A>G and c.2194G>A and DPD activity of 3.9 nmol/mg/h, initiated FOLFIRINOX with a 50% 5-FU dose. Dose was increased to 75%, resulting in an AUC0-46h of 13.8 mg*h/L; further escalation was not pursued due to concerns for severe neutropenia. Patient 2, heterozygous for c.1905+1G>A and DPD activity of 2.4 nmol/mg/h, started FOLFOXIRI on a 25% 5-FU dose, resulting in an AUC0-46h of 6.4 mg*h/L. Dose was gradually escalated to 85%, achieving an AUC0-46h of 22.4 mg*h/L at Cycle 6. Patient 3 had a DPD activity of 2.2 nmol/mg/h without any DPYD variants. FOLFOXIRI-B treatment with a 33% 5-FU dose resulted in an AUC0-46h of 6 mg*h/L. Dose was escalated to 74% to achieve an AUC0-46h of 24 mg*h/L at Cycle 7. All three patients achieved partial response. These cases show that phenotype-guided 5-FU starting doses may lead to subtherapeutic exposure, while TDM is useful for guiding safe dose escalation and increase exposure towards the target range in patients with partial DPD deficiency.",
-      "journal": "Br J Clin Pharmacol",
-      "date": "2026-11-26",
+      "pmid": "43106734",
+      "title": "A Hybrid Physics-Informed Machine Learning Model for Predicting Liposome Characteristics and Guiding Formulation Optimization.",
+      "abstract": "OBJECTIVE: This study aimed to develop a hybrid artificial intelligence (AI) framework integrating literature mining, machine learning, and physics-informed pharmaceutical knowledge to accelerate liposomal formulation development. SIGNIFICANCE: Liposomal formulation optimization is challenging due to interactions among lipid composition, manufacturing parameters, and physicochemical properties. This framework transforms scientific literature into structured knowledge for data-driven formulation screening. Methods: A dataset of 2,058 experimentally validated liposomal formulations was curated from more than 10,000 PubMed Central Open Access publications using automated extraction, standardization, quality control, and K-Nearest Neighbors (KNN)-based imputation. Physics-informed descriptors were integrated with formulation and process variables to train Extreme Gradient Boosting (XGBoost) models for predicting particle size, encapsulation efficiency (EE), and polydispersity index (PDI). A Stability Intelligence Engine assessed aggregation, leakage, and oxidation risks. RESULTS: The particle size model demonstrated strong predictive performance within the held-out test dataset, achieving an R2 of 0.974, an MAE of 16.6449 nm, and an RMSE of 30.8769 nm. However, this performance should be interpreted cautiously because extrusion pore size showed a perfect correlation with particle size in the curated dataset, potentially affecting the apparent predictive accuracy. The EE model achieved an R2 of 0.5161, MAE of 20.86 percentage points, and RMSE of 25.41 percentage points. The PDI model yielded an R2 of 0.3813, MAE of 0.1418, and RMSE of 0.1967. CONCLUSIONS: This framework demonstrates promising particle size prediction and supports data-driven liposomal formulation screening. Further model refinement and experimental validation are needed to improve predictive reliability.",
+      "journal": "Drug Dev Ind Pharm",
+      "date": "2026-11-28",
       "authors": [
-        "Peeters SLJ",
-        "El Bouhali L",
-        "Smits JC",
-        "Shehata NKM",
-        "Maring JG",
-        "Moes DAR",
-        "Wilmink JW",
-        "Versteeg KS",
-        "van Kuilenburg ABP",
-        "Deenen MJ",
-        "Bet PM"
+        "Ham Sembiring M",
+        "Sumaryono B",
+        "Arsyadi A"
       ],
       "pubtypes": [
-        "Case Reports",
         "Journal Article"
       ],
-      "doi": "10.1002/bcp.70946",
+      "doi": "10.1080/03639045.2026.2771938",
+      "journal_tier": 3,
+      "impact": 2.9,
+      "section": "kardiyometabolik",
+      "score": 35.0,
+      "score_parts": {
+        "journal": 35,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43106722",
+      "title": "Editorial: Update on drug regulatory sciences.",
+      "abstract": "",
+      "journal": "Br J Clin Pharmacol",
+      "date": "2026-11-28",
+      "authors": [
+        "Kalisch Ellett LM",
+        "Mintzes B",
+        "Tan E"
+      ],
+      "pubtypes": [
+        "Editorial"
+      ],
+      "doi": "10.1002/bcp.70947",
       "journal_tier": 2,
       "impact": 3.5,
-      "section": "klinik",
-      "score": 45.0,
+      "section": "diger",
+      "score": 35.0,
       "score_parts": {
         "journal": 60,
-        "pubtype": -15,
+        "pubtype": -25,
         "recency": 0.0
       },
       "tier": 3,
@@ -2858,119 +2307,26 @@
       "abstract_tr": ""
     },
     {
-      "pmid": "43102674",
-      "title": "DRD2-SSTR2 signaling crosstalk promotes apoptosis and suppresses tumor-like phenotypes in prolactinoma cells.",
-      "abstract": "BACKGROUND: Prolactinomas represent the most frequent type of functional pituitary tumors, and although treatment with dopamine agonists is the initial step, partial response still represents an obstacle. Since both DRD2 and SSTR2 utilize similar mechanisms for signaling (via G proteins), simultaneous activation of these two receptors can lead to an improved antitumoral effect. OBJECTIVE: To investigate whether co-activation of DRD2 and SSTR2 suppresses proliferative, invasive, secretory, metabolic, and survival phenotypes in MMQ prolactinoma cells. METHODS: MMQ cells treated with vehicle, DRD2 agonist, SSTR2 agonist, or DRD2 + SSTR2 combination were evaluated for cell proliferation, colony formation, anchorage-independent growth, migration, invasion, apoptosis, cell cycle distribution, prolactin secretion, reactive oxygen species (ROS) levels, lactate production, adhesion marker expression, senescence, DNA damage and/or biochemistry, and subsequent signal transduction using MTT, EdU, colony formation, soft agar, wound healing, Transwell/Matrigel, Annexin V/PI, caspase-3/7, JC-1, flow-cytometric analysis of intracellular cytochrome c-associated fluorescence, MitoSOX-based mitochondrial ROS measurement, pan-caspase inhibitor rescue, flow cytometry, ELISA, DCFDA, colorimetric assays, immunofluorescence, SA-β-gal staining, γ-H2AX analysis, and/or western blots. RESULTS: DRD2 or SSTR2 agonist treatment alone moderately reduced proliferation, clonogenicity, migration, invasion, prolactin secretion, ROS accumulation, lactate production, and integrin expression. Combination treatment produced the strongest suppression of these phenotypes and markedly enhanced G0/G1 accumulation, senescence-associated responses, γ-H2AX accumulation, mitochondrial depolarization, altered intracellular cytochrome c-associated fluorescence, caspase-3/7 activation, and apoptosis. MitoSOX analysis demonstrated reduced steady-state mitochondrial superoxide-associated fluorescence, which was interpreted as an associated change in mitochondrial redox status rather than as an upstream mechanism of cytochrome c-associated apoptotic signaling. Pan-caspase inhibition substantially attenuated treatment-associated apoptosis and caspase-3/7 activity. Mechanistically, co-activation most strongly inhibited ERK, AKT, and STAT3 phosphorylation and reduced the Bcl-2/Bax ratio. CONCLUSION: Combined DRD2 and SSTR2 activation produced greater suppression of prolactinoma cell growth and function than either agonist alone while promoting cell-cycle arrest, DNA damage, senescence, and apoptosis, supporting further investigation of dual receptor targeting as a potential anti-prolactinoma strategy.",
-      "journal": "Daru",
-      "date": "2026-11-27",
+      "pmid": "43106074",
+      "title": "Concomitant lithium treatment and misuse of glucagon-like peptide-1-based therapies.",
+      "abstract": "",
+      "journal": "Br J Clin Pharmacol",
+      "date": "2026-11-28",
       "authors": [
-        "Wang L",
-        "Zhang H"
+        "Cotrik E",
+        "Silva AGD"
       ],
       "pubtypes": [
-        "Journal Article"
+        "Letter"
       ],
-      "doi": "10.1007/s40199-026-00698-8",
-      "journal_tier": 3,
-      "impact": 2.5,
-      "section": "noro",
-      "score": 35.0,
+      "doi": "10.1002/bcp.70953",
+      "journal_tier": 2,
+      "impact": 3.5,
+      "section": "diger",
+      "score": 30.0,
       "score_parts": {
-        "journal": 35,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43099891",
-      "title": "Evaluation of the M444/Solanidine Metabolic Ratio for CYP2D6 Activity Assessment: Comparison With Dextromethorphan Phenotyping.",
-      "abstract": "BACKGROUND: Interindividual variability in drug response is largely influenced by CYP2D6, which determines the metabolism of 20% of marketed drugs. CYP2D6 is currently assessed by genotyping or drug phenotyping, through costly and specialized methods. Solanidine, a potato-derived alkaloid metabolized by CYP2D6 into several metabolites, including M444, is a promising endogenous biomarker reflecting real-time CYP2D6 activity, capturing both genetic and environmental factors. OBJECTIVES: The objective of this study is to evaluate whether the plasma solanidine metabolic ratio (M444/solanidine) can serve as a surrogate marker of CYP2D6 activity by comparison with the reference dextromethorphan metabolic ratio. METHODS: In this retrospective study, solanidine and M444 were semiquantified by LC-MS/MS in 69 patients previously phenotyped to optimize analgesic or psychotropic therapy. RESULTS: Eleven patients were excluded because solanidine and M444 were below the limit of detection, leaving 58 patients to analysis. The solanidine metabolic ratio strongly correlated with the dextromethorphan metabolic ratio (dextrorphan/dextromethorphan) (r = 0.67; p < 0.0001). It differed across CYP2D6 phenotype groups (p < 0.0001) and discriminated poor metabolizers (PM) from other phenotypes. Receiver operating characteristic (ROC) analysis for the identification of CYP2D6 PM yielded an area under the curve of 0.992, with an optimal metabolic ratio cut-off of 0.04 (Youden index: 0.98), corresponding to 100% sensitivity and 97.9% specificity. CONCLUSION: Although validation in larger studies, particularly under controlled potato intake, is needed, this study provides the first evidence in French patients that the solanidine metabolic ratio is a promising biomarker for identifying CYP2D6 PM and could support large-scale, cost-effective phenotyping for personalized medicine.",
-      "journal": "Fundam Clin Pharmacol",
-      "date": "2027-01",
-      "authors": [
-        "Montmeat D",
-        "Nakib S",
-        "Declèves X",
-        "Delage C",
-        "Labat L",
-        "Bloch V",
-        "Perrot S",
-        "Puszkiel A",
-        "Trouvin AP",
-        "Borderie D"
-      ],
-      "pubtypes": [
-        "Journal Article",
-        "Comparative Study"
-      ],
-      "doi": "10.1111/fcp.70119",
-      "journal_tier": 3,
-      "impact": 2.4,
-      "section": "noro",
-      "score": 35.0,
-      "score_parts": {
-        "journal": 35,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43099770",
-      "title": "Effects of Ganaxolone on Anxiety-Like Behaviors in Single Prolonged Stress-Exposed Mice.",
-      "abstract": "BACKGROUND: Current post-traumatic stress disorder treatments, primarily selective serotonin reuptake inhibitors, show suboptimal efficacy. Ganaxolone, a synthetic neurosteroid and positive allosteric modulator of GABAA receptors, may offer a novel therapeutic approach by enhancing both synaptic and extrasynaptic GABAergic inhibition. OBJECTIVES: This study investigated the effects of ganaxolone on anxiety-like behaviors and late post-stress corticolimbic allopregnanolone and corticosterone levels in a mouse model of single prolonged stress. METHODS: Male BALB/c mice underwent single prolonged stress. After a 14-day incubation period, ganaxolone (3.75, 7.5, or 15 mg/kg, i.p.) or vehicle was administered daily for five consecutive days (Days 15-19). The rotarod, open field, elevated plus maze, forced swim, and social interaction tests were performed. Allopregnanolone and corticosterone levels in the prefrontal cortex and amygdala were assessed using ELISA. RESULTS: Single prolonged stress induced a distinct anxiety-like phenotype in open field and elevated plus maze tests. Ganaxolone treatment significantly attenuated anxiety-like behaviors. Ganaxolone at 7.5 mg/kg significantly increased open field center time, while all three ganaxolone doses significantly increased elevated plus maze open-arm time. No statistically significant differences were observed in locomotor activity, social interaction, forced swim test immobility, or corticolimbic allopregnanolone and corticosterone levels. CONCLUSION: Ganaxolone showed anxiolytic-like effects in single prolonged stress-exposed mice, particularly in the elevated plus maze. These findings suggest that ganaxolone may be further investigated as a potential non-benzodiazepine treatment approach for anxiety-dominant symptoms in post-traumatic stress disorder.",
-      "journal": "Fundam Clin Pharmacol",
-      "date": "2027-01",
-      "authors": [
-        "Bal K",
-        "Avkıran M",
-        "Topuz RD"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1111/fcp.70124",
-      "journal_tier": 3,
-      "impact": 2.4,
-      "section": "noro",
-      "score": 35.0,
-      "score_parts": {
-        "journal": 35,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43098983",
-      "title": "Alemtuzumab Attenuates Lung Function Decline in Lung Transplant Recipients With Chronic Lung Allograft Dysfunction.",
-      "abstract": "PURPOSE: Describe outcomes following alemtuzumab treatment for chronic lung allograft dysfunction (CLAD). METHODS: Data on all lung transplant recipients (LTRs) at a single-center who received alemtuzumab for CLAD from December 4, 2008, to April 25, 2025 were reviewed, including stage of CLAD at time of alemtuzumab, forced expiratory volume in 1 s (FEV1) trend, time to death or re-transplant, infections, risk factors, and immunosuppression regimens. Descriptive statistics were used to assess baseline characteristics and outcomes. RESULTS: Thirty-seven alemtuzumab administrations were analyzed among 32 LTRs with CLAD with a median follow-up of 365 days. 81% of CLAD were bronchiolitis obliterans syndrome (BOS) phenotype. LTRs with CLAD Stage 4 at alemtuzumab treatment had significantly worse survival compared to other stages. Slope of FEV1 decline was significantly reduced post- compared with pre-alemtuzumab (-7.5 mL/day vs. -2.0 mL/day, respectively, p = 0.0014). Serious infections were uncommon. 6/32 LTRs had fungal infections, 3/32 developed cytomegalovirus (CMV) necessitating treatment, and 2/32 had bacteremia. Infection was identified as the primary cause of death in 3/32 LTRs, although absolute lymphocyte count (ALC) recovered in all cases. Immunosuppression was similar pre- and post-alemtuzumab, and average time to ALC recovery was 432 days. Six LTRs experienced a rapid decline in FEV1, and alemtuzumab attenuated further decline in this subset. CONCLUSION: Treatment of CLAD with alemtuzumab was associated with significant FEV1 stabilization, particularly in earlier stage CLAD, with minimal infectious complications.",
-      "journal": "Pharmacotherapy",
-      "date": "2026-12",
-      "authors": [
-        "Shabanowitz S",
-        "Rikard R",
-        "Lobo LJ",
-        "Maruyama R",
-        "Marcotte A",
-        "Coakley R",
-        "Doligalski C"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1002/phar.70223",
-      "journal_tier": 3,
-      "impact": 3.0,
-      "section": "immuno",
-      "score": 35.0,
-      "score_parts": {
-        "journal": 35,
-        "pubtype": 0,
+        "journal": 60,
+        "pubtype": -30,
         "recency": 0.0
       },
       "tier": 3,
@@ -3070,11 +2426,11 @@
       "journal_tier": 2,
       "impact": 6.5,
       "section": "kardiyometabolik",
-      "score": -38.0,
+      "score": -40.0,
       "score_parts": {
         "journal": 60,
         "pubtype": -100,
-        "recency": 2.0
+        "recency": 0.0
       },
       "tier": 3,
       "abstract_tr": ""
@@ -3101,11 +2457,11 @@
       "journal_tier": 2,
       "impact": 6.5,
       "section": "antimikrobiyal",
-      "score": -38.0,
+      "score": -40.0,
       "score_parts": {
         "journal": 60,
         "pubtype": -100,
-        "recency": 2.0
+        "recency": 0.0
       },
       "tier": 3,
       "abstract_tr": ""
