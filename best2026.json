@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T06:44:29+00:00",
+  "updated": "2026-12-04T14:34:27+00:00",
   "year": 2026,
   "count": 60,
   "criteria": "Etki faktörü (sonra etki skoru) sıralı",
@@ -1386,6 +1386,60 @@
       "abstract_tr": ""
     },
     {
+      "pmid": "43132888",
+      "title": "Splice-switching ASO supports synapses in ALS and dementia.",
+      "abstract": "",
+      "journal": "Nat Rev Drug Discov",
+      "date": "2026-12-03",
+      "authors": [
+        "Kingwell K"
+      ],
+      "pubtypes": [
+        "News"
+      ],
+      "doi": "10.1038/d41573-026-00192-5",
+      "journal_tier": 1,
+      "impact": 60.8,
+      "section": "noro",
+      "score": 100.0,
+      "score_parts": {
+        "journal": 100,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 2,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43132887",
+      "title": "The changing HIV treatment landscape.",
+      "abstract": "",
+      "journal": "Nat Rev Drug Discov",
+      "date": "2026-12-03",
+      "authors": [
+        "Bowe ZG",
+        "Renner SW",
+        "Soni A",
+        "Shanmugam S",
+        "Gubernick SI"
+      ],
+      "pubtypes": [
+        "News"
+      ],
+      "doi": "10.1038/d41573-026-00182-7",
+      "journal_tier": 1,
+      "impact": 60.8,
+      "section": "diger",
+      "score": 100.0,
+      "score_parts": {
+        "journal": 100,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 2,
+      "abstract_tr": ""
+    },
+    {
       "pmid": "42768084",
       "title": "Two trials or not two trials? That should not be the question.",
       "abstract": "",
@@ -1570,63 +1624,6 @@
       "journal_tier": 1,
       "impact": 19.3,
       "section": "klinik",
-      "score": 110.0,
-      "score_parts": {
-        "journal": 100,
-        "pubtype": 10,
-        "recency": 0.0
-      },
-      "tier": 1,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "42772203",
-      "title": "Kv7 channels as pharmacological targets for central nervous system diseases.",
-      "abstract": "Neuronal Kv7 (also known as KCNQ) voltage-gated potassium channels are key regulators of membrane excitability, primarily through their contribution to the M-current, a slowly activating and noninactivating potassium conductance that stabilizes the resting membrane potential and limits repetitive firing. Given the central role of the M-current in regulating critical central nervous system functions, it is not surprising that Kv7 channel dysfunction contributes to the onset and progression of a wide range of neuropsychiatric disorders, and that Kv7 channels are primary targets for pharmacological intervention in all these conditions. In this review, we provide a comprehensive overview of the physiological roles of neuronal Kv7 subunits (Kv7.2-Kv7.5) with particular emphasis on their expression patterns during development and across distinct neuronal populations. We also discuss the complex regulatory mechanisms governing Kv7 channel expression, trafficking, and function, including modulation by intracellular signaling pathways and interacting proteins. Particular attention is devoted to the involvement of Kv7 channel dysfunction in epileptic encephalopathies, pain syndromes, and neuropsychiatric conditions, as well as neurodegenerative disorders such as Alzheimer and Parkinson disease, where altered neuronal excitability is a common pathogenic hallmark. Furthermore, we examine the evolving pharmacological landscape of Kv7 channel modulators, from first-generation openers such as retigabine to next-generation agents, repurposed drugs, natural products, and Kv7 modulators currently in clinical development, highlighting both their therapeutic promise and existing challenges. Collectively, available evidence identifies Kv7 channels as versatile and highly attractive pharmacological targets for the treatment of central nervous system disorders characterized by maladaptive changes in neuronal excitability. SIGNIFICANCE STATEMENT: Kv7 channels are central regulators of neuronal excitability and are increasingly recognized as key therapeutic targets in multiple central nervous system disorders. Advancing our understanding of their pathophysiological role may enable the development of more selective and effective treatments for diseases driven by maladaptive changes in neuronal excitability.",
-      "journal": "Pharmacol Rev",
-      "date": "2026-07-20",
-      "authors": [
-        "Miceli F",
-        "Soldovieri MV",
-        "Barrese V",
-        "Taglialatela M"
-      ],
-      "pubtypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "doi": "10.1016/j.pharmr.2026.100153",
-      "journal_tier": 1,
-      "impact": 19.3,
-      "section": "noro",
-      "score": 110.0,
-      "score_parts": {
-        "journal": 100,
-        "pubtype": 10,
-        "recency": 0.0
-      },
-      "tier": 1,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "42785153",
-      "title": "The promise of biased ligands in therapeutics.",
-      "abstract": "Discovered 40 years ago but underappreciated for decades, the paradigm of biased agonism has now become standard in G protein-coupled receptor (GPCR) pharmacology and drug discovery. Biased agonism refers to the phenomenon in which different agonists binding to the same receptor result in differential activation of signaling pathways downstream of the receptor. Biased agonists may have distinct physiological effects from the endogenous agonist or antagonists of a receptor, leading to unique pharmacological profiles that could serve as more effective drugs. This phenomenon is in part due to the stabilization of different ensembles of agonist:GPCR complexes leading to distinct transducer coupling. The delay in the appreciation of biased agonism likely reflects our prior inability to monitor different transducers and signaling pathways downstream of the receptor, as well as a lack of chemical diversity among tested agonists. Now, with a wealth of agonist:receptor:transducer structures, biased agonism is not the exception to GPCR pharmacology, but the rule. GPCR-biased signaling is encoded throughout a diversity of chemical space, from structurally distinct orthosteric agonists as well as allosteric modulators, which can engage receptors in distinct binding modes. Here, we review our current understanding of biased agonism, from pharmacological, mechanistic, and structural perspectives, and the current and potential impact of biased agonism on the development of new therapeutics. SIGNIFICANCE STATEMENT: Biased agonism has become a foundational paradigm in G protein-coupled receptor pharmacology that is fundamentally reshaping modern drug discovery by leveraging structural insights to selectively target distinct signaling pathways downstream of receptors. We review our current understanding of the structural mechanisms, pharmacology, and physiology of biased agonism, providing insights into how researchers can exploit this phenomenon to develop precise therapeutics with optimized pharmacological profiles.",
-      "journal": "Pharmacol Rev",
-      "date": "2026-09-04",
-      "authors": [
-        "Eiger DS",
-        "Smith JS",
-        "Rajagopal S"
-      ],
-      "pubtypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "doi": "10.1016/j.pharmr.2026.100160",
-      "journal_tier": 1,
-      "impact": 19.3,
-      "section": "diger",
       "score": 110.0,
       "score_parts": {
         "journal": 100,
