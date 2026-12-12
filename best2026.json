@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T23:07:25+00:00",
+  "updated": "2026-12-12T21:52:49+00:00",
   "year": 2026,
   "count": 60,
   "criteria": "Etki faktörü (sonra etki skoru) sıralı",
@@ -1440,6 +1440,81 @@
       "abstract_tr": ""
     },
     {
+      "pmid": "43173284",
+      "title": "Upcoming FDA approval decisions in Q1 2027.",
+      "abstract": "",
+      "journal": "Nat Rev Drug Discov",
+      "date": "2026-12-11",
+      "authors": [
+        "Kota S"
+      ],
+      "pubtypes": [
+        "News"
+      ],
+      "doi": "10.1038/d41573-026-00194-3",
+      "journal_tier": 1,
+      "impact": 60.8,
+      "section": "diger",
+      "score": 100.0,
+      "score_parts": {
+        "journal": 100,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 2,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43173283",
+      "title": "Top product forecasts for 2027.",
+      "abstract": "",
+      "journal": "Nat Rev Drug Discov",
+      "date": "2026-12-11",
+      "authors": [
+        "Verdin P"
+      ],
+      "pubtypes": [
+        "News"
+      ],
+      "doi": "10.1038/d41573-026-00193-4",
+      "journal_tier": 1,
+      "impact": 60.8,
+      "section": "diger",
+      "score": 100.0,
+      "score_parts": {
+        "journal": 100,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 2,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43173282",
+      "title": "25 years of pharmaceutical revenues: growth trends and leading products.",
+      "abstract": "",
+      "journal": "Nat Rev Drug Discov",
+      "date": "2026-12-11",
+      "authors": [
+        "Verdin P"
+      ],
+      "pubtypes": [
+        "News"
+      ],
+      "doi": "10.1038/d41573-026-00196-1",
+      "journal_tier": 1,
+      "impact": 60.8,
+      "section": "diger",
+      "score": 100.0,
+      "score_parts": {
+        "journal": 100,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 2,
+      "abstract_tr": ""
+    },
+    {
       "pmid": "42768084",
       "title": "Two trials or not two trials? That should not be the question.",
       "abstract": "",
@@ -1542,102 +1617,6 @@
       },
       "tier": 3,
       "abstract_tr": ""
-    },
-    {
-      "pmid": "43167357",
-      "title": "Navigating the NAMs roadmap: balancing innovation and patient safety in biotherapeutic development.",
-      "abstract": "",
-      "journal": "Nat Rev Drug Discov",
-      "date": "2026-12-10",
-      "authors": [
-        "Graham J",
-        "Gaskill BN",
-        "Orsted K",
-        "Annamalai D",
-        "Matthews K",
-        "Ryan PC",
-        "LaBranche TP",
-        "Kopec AK",
-        "Hewitt P",
-        "David R",
-        "Homan KA"
-      ],
-      "pubtypes": [
-        "Letter"
-      ],
-      "doi": "10.1038/s41573-026-01573-6",
-      "journal_tier": 1,
-      "impact": 60.8,
-      "section": "diger",
-      "score": 70.0,
-      "score_parts": {
-        "journal": 100,
-        "pubtype": -30,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "42727408",
-      "title": "Application of human liver cell models in drug development and toxicity studies: The role of membrane transporters.",
-      "abstract": "The critical involvement of hepatic transporters in both physiological and pathological processes, including metabolic diseases, drug metabolism, and toxicity, represents a key issue in pharmacology. The expression and localization of transporters involved in hepatic functions are especially important in new drug development and toxicology studies. Because of major species differences in transporter expression, localization, and substrate recognition, the value of animal experiments is limited in this regard, and human liver cell preparations are already available to allow relevant in vitro studies. Currently, the gold standard for in vitro studies is the primary human liver cell preparation. However, the interindividual heterogeneity, low reproducibility, and high price of such preparations are prohibiting their widespread use. Hepatocytes derived from liver tumors are widely used in toxicology studies, but each of these cell lines has specific advantages and shortcomings. Stem cell-based liver cell preparations, especially spheroids and organoids derived from human induced pluripotent stem cells, may serve as a new toolbox for studying a variety of membrane transporters and complex metabolic interactions in human hepatocytes. These advanced preparations, although currently somewhat premature, should provide an excellent basis for comprehensive in vitro functional assays. The present paper provides a comparative review of our current understanding of the pharmacological relevance of hepatic transporters, their interactions with the key players of general drug metabolism, their complex regulation, as well as the recent methodologies to apply human-relevant in vitro systems in drug development and toxicology studies. SIGNIFICANCE STATEMENT: This review addresses the critical need for advanced human liver models in drug development, moving away from animal testing and inadequate tumor-derived cells. By evaluating emerging stem cell-derived 2D and 3D cultures, it highlights the often-overlooked role of membrane transporters-crucial for understanding how drugs enter and exit cells. This work provides a roadmap for creating physiologically accurate models to better predict drug safety, efficacy, and toxicity in humans.",
-      "journal": "Pharmacol Rev",
-      "date": "2026-08-17",
-      "authors": [
-        "Szabó E",
-        "Telbisz Á",
-        "Erdei Z",
-        "Farkas KG",
-        "Homolya L",
-        "Sarkadi B",
-        "Apáti Á"
-      ],
-      "pubtypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "doi": "10.1016/j.pharmr.2026.100157",
-      "journal_tier": 1,
-      "impact": 19.3,
-      "section": "onko",
-      "score": 110.0,
-      "score_parts": {
-        "journal": 100,
-        "pubtype": 10,
-        "recency": 0.0
-      },
-      "tier": 1,
-      "abstract_tr": "Hepatik taşıyıcıların metabolik hastalıklar, ilaç metabolizması ve toksisite dahil olmak üzere hem fizyolojik hem de patolojik süreçlere kritik katılımı, farmakolojide önemli bir konuyu temsil etmektedir. Karaciğer fonksiyonlarında rol oynayan taşıyıcıların ekspresyonu ve lokalizasyonu özellikle yeni ilaç geliştirme ve toksikoloji çalışmalarında önemlidir. Taşıyıcı ekspresyonu, lokalizasyonu ve substrat tanımadaki büyük tür farklılıkları nedeniyle hayvan deneylerinin değeri bu açıdan sınırlıdır ve ilgili in vitro çalışmalara olanak sağlayacak insan karaciğer hücresi preparatları halihazırda mevcuttur. Şu anda in vitro çalışmalar için altın standart, birincil insan karaciğer hücresi preparatıdır. Ancak bu preparatların bireyler arası heterojenliği, tekrarlanabilirliğinin düşük olması ve yüksek fiyatı bunların yaygın kullanımını engellemektedir. Karaciğer tümörlerinden türetilen hepatositler toksikoloji çalışmalarında yaygın olarak kullanılmaktadır ancak bu hücre dizilerinin her birinin kendine özgü avantajları ve eksiklikleri vardır. Kök hücre bazlı karaciğer hücresi preparatları, özellikle insan kaynaklı pluripotent kök hücrelerden türetilen sferoidler ve organoidler, insan hepatositlerindeki çeşitli membran taşıyıcıları ve karmaşık metabolik etkileşimleri incelemek için yeni bir araç kutusu olarak hizmet edebilir. Bu gelişmiş preparatlar, şu anda biraz erken olmasına rağmen, kapsamlı in vitro fonksiyonel analizler için mükemmel bir temel oluşturmalıdır. Bu makale, hepatik taşıyıcıların farmakolojik önemi, bunların genel ilaç metabolizmasının kilit oyuncuları ile etkileşimleri, karmaşık düzenlemeleri ve ilaç geliştirme ve toksikoloji çalışmalarında insanla ilgili in vitro sistemlerin uygulanmasına yönelik son metodolojiler hakkındaki mevcut anlayışımızın karşılaştırmalı bir incelemesini sunmaktadır. ÖNEM BEYANI: Bu inceleme, hayvan testlerinden ve yetersiz tümör kaynaklı hücrelerden uzaklaşarak, ilaç geliştirmede gelişmiş insan karaciğer modellerine olan kritik ihtiyacı ele almaktadır. Ortaya çıkan kök hücre türevi 2D ve 3D kültürleri değerlendirerek, ilaçların hücrelere nasıl girip çıktığını anlamak için hayati önem taşıyan, membran taşıyıcılarının sıklıkla gözden kaçırılan rolünü vurguluyor. Bu çalışma, insanlarda ilaç güvenliğini, etkinliğini ve toksisitesini daha iyi tahmin etmek için fizyolojik olarak doğru modeller oluşturmaya yönelik bir yol haritası sunmaktadır."
-    },
-    {
-      "pmid": "42727407",
-      "title": "The skeletal connectome: From molecular circuitry to systemic network medicine.",
-      "abstract": "Although classically viewed as a mechanical scaffold, the skeleton is increasingly recognized as a dynamic endocrine and sensory hub that integrates systemic biophysical and biochemical cues. In this review, we rethink skeletal physiology by proposing the 'skeletal connectome,' a network medicine framework that links circuit-level remodeling programs to multiorgan homeostasis. Structurally, we first distill the cellular logic of bone remodeling, emphasizing how osteoblasts, osteoclasts, and osteocytes act as plastic network nodes whose state transitions are constrained by topology, compartmentalization, and metabolic/biophysical gating. We subsequently map macroscopic connectome architecture, detailing bidirectional axes coupling bone to the immune, metabolic, neural, and muscular systems. Within this framework, we systematically re-evaluate diverse skeletal disorders, spanning mechanometabolic degeneration, autoimmune disease, endocrine-metabolic fragility, and bone metastasis. We conceptualize these conditions as resulting from specific disruptions in systemic communication networks. From a translational perspective, this connectome paradigm guides the evaluation of precision therapeutics, such as targeted protein degradation and mRNA-based drugs, designed to rewire dysfunctional circuits. Finally, we discuss emerging concepts like digital skeletal twins and in silico clinical trials, highlighting their promising conceptual/translational status-rather than as established clinical tools-to eventually complement real-world evidence in future personalized regimen design. SIGNIFICANCE STATEMENT: This review proposes the 'skeletal connectome' framework, redefining bone as a dynamic sensory and endocrine hub that integrates mechanical, metabolic, and immune circuits to sustain systemic homeostasis. By mapping diverse pathologies as characteristic network failure modes rather than isolated defects, this study outlines a translational roadmap for rewiring dysfunctional circuitry through precision perturbations-including mRNA therapeutics and targeted protein degradation-guided by digital skeletal twins.",
-      "journal": "Pharmacol Rev",
-      "date": "2026-07-31",
-      "authors": [
-        "Liu W",
-        "Liu D",
-        "Liu Q",
-        "Sun Y"
-      ],
-      "pubtypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "doi": "10.1016/j.pharmr.2026.100154",
-      "journal_tier": 1,
-      "impact": 19.3,
-      "section": "immuno",
-      "score": 110.0,
-      "score_parts": {
-        "journal": 100,
-        "pubtype": 10,
-        "recency": 0.0
-      },
-      "tier": 1,
-      "abstract_tr": "Klasik olarak mekanik bir iskele olarak görülmesine rağmen, iskelet, sistemik biyofiziksel ve biyokimyasal ipuçlarını bütünleştiren dinamik bir endokrin ve duyusal merkez olarak giderek daha fazla tanınmaktadır. Bu derlemede, devre seviyesinde yeniden modelleme programlarını çoklu organ homeostazisine bağlayan bir ağ tıbbı çerçevesi olan 'iskelet konnektomunu' önererek iskelet fizyolojisini yeniden düşünüyoruz. Yapısal olarak, öncelikle kemiğin yeniden şekillenmesinin hücresel mantığını inceleyerek osteoblastların, osteoklastların ve osteositlerin, durum geçişleri topoloji, bölümlendirme ve metabolik/biyofiziksel geçitleme ile sınırlanan plastik ağ düğümleri olarak nasıl hareket ettiklerini vurguluyoruz. Daha sonra, kemiği bağışıklık, metabolik, sinir ve kas sistemlerine bağlayan çift yönlü eksenleri detaylandırarak makroskobik konnektom mimarisini haritalandırıyoruz. Bu çerçevede, mekanometabolik dejenerasyon, otoimmün hastalık, endokrin-metabolik kırılganlık ve kemik metastazını kapsayan çeşitli iskelet bozukluklarını sistematik olarak yeniden değerlendiriyoruz. Bu koşulları, sistemik iletişim ağlarındaki belirli kesintilerin sonucu olarak kavramsallaştırıyoruz. Translasyonel bir perspektiften bakıldığında, bu konnektom paradigması, işlevsiz devreleri yeniden yapılandırmak için tasarlanmış, hedeflenen protein yıkımı ve mRNA bazlı ilaçlar gibi hassas terapötiklerin değerlendirilmesine rehberlik eder. Son olarak, gelecekteki kişiselleştirilmiş rejim tasarımında gerçek dünya kanıtlarını tamamlayacak şekilde, yerleşik klinik araçlardan ziyade, umut verici kavramsal/çevirisel durumlarını vurgulayarak, dijital iskelet ikizleri ve in silico klinik çalışmaları gibi yeni ortaya çıkan kavramları tartışıyoruz. ÖNEM BEYANI: Bu derleme, sistemik homeostazı sürdürmek için mekanik, metabolik ve bağışıklık devrelerini bütünleştiren dinamik bir duyusal ve endokrin merkez olarak kemiği yeniden tanımlayan 'iskelet konnektom' çerçevesini önermektedir. Çeşitli patolojileri izole kusurlar yerine karakteristik ağ arıza modları olarak haritalandıran bu çalışma, mRNA terapötikleri ve dijital iskelet ikizleri tarafından yönlendirilen hedeflenen protein bozunması dahil olmak üzere hassas bozulmalar yoluyla işlevsiz devrelerin yeniden kablolanması için çevirisel bir yol haritasının ana hatlarını çiziyor."
     }
   ]
 }
