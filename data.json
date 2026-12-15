@@ -1,11 +1,40 @@
 {
-  "updated": "2026-12-13T21:10:01+00:00",
+  "updated": "2026-12-15T01:07:52+00:00",
   "window_days": 1,
   "datetype": "edat",
-  "count": 71,
-  "tier1_count": 4,
+  "count": 91,
+  "tier1_count": 5,
   "source": "PubMed (NCBI E-utilities)",
   "articles": [
+    {
+      "pmid": "43181321",
+      "title": "Nanocarriers target and regulate metabolism for tumor therapy.",
+      "abstract": "Tumor metabolic reprogramming is a key basis for cancer cells to sustain rapid proliferation, adapt to stressful microenvironments, and develop therapeutic resistance. Targeting tumor metabolism represents an important strategy for precision cancer therapy. However, conventional small-molecule metabolic inhibitors are often limited by poor bioavailability, systemic toxicity, and metabolic compensation. Nanocarriers, owing to their advantages in targeted delivery, controlled release, and multifunctional integration, can improve the delivery of metabolic modulators, although tumor accumulation alone does not establish metabolic selectivity. This review outlines the major metabolic characteristics of cancer cells, as well as metabolic crosstalk and plasticity within the tumor microenvironment (TME). Building on this basis, it further summarizes recent advances in nanocarriers targeting glycolysis, amino acid metabolism, lipid metabolism, nucleotide metabolism, mitochondrial metabolism, and metal ion metabolism. In addition, the review focuses on compensatory interactions among distinct metabolic axes, the coupling between metabolic intervention and the tumor immune microenvironment, and the synergistic potential of multi-target metabolic regulation with therapeutic modalities such as chemotherapy, photodynamic therapy, sonodynamic therapy, radiotherapy, and immunotherapy, etc. Finally, the review discusses the challenges and future directions in nanocarrier-mediated tumor metabolic reprogramming, particularly regarding the identification of metabolic heterogeneity, precision delivery, safety evaluation, and clinical translation.",
+      "journal": "J Control Release",
+      "date": "2026-12-13",
+      "authors": [
+        "Liu J",
+        "Diloknawarit B",
+        "Lin F",
+        "Mi P"
+      ],
+      "pubtypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "doi": "10.1016/j.jconrel.2026.115634",
+      "journal_tier": 1,
+      "impact": 10.5,
+      "section": "kardiyometabolik",
+      "score": 110.0,
+      "score_parts": {
+        "journal": 100,
+        "pubtype": 10,
+        "recency": 0.0
+      },
+      "tier": 1,
+      "abstract_tr": ""
+    },
     {
       "pmid": "43180161",
       "title": "Whole-body imaging of immunotherapy dynamics and lesion heterogeneity in non-small cell lung cancer.",
@@ -121,6 +150,178 @@
         "recency": 0.0
       },
       "tier": 1,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43184696",
+      "title": "Perfluorooctanoic acid (PFOA) induces cytotoxicity in HepG2 hepatoma cells by altering detoxifying/repairing systems.",
+      "abstract": "Perfluorooctanoic acid (PFOA) is a prominent member of PFAS family widely used in industry. PFOA has been reported to cause toxic effects especially in the liver, one of its primary target organs, contributing to oxidative stress, metabolic alterations, and hepatocellular injury, however the adverse health outcomes remain poorly understood. In the present study, PFOA exposure was evaluated in hepatic model. HepG2 cells were exposed to increasing concentration of PFOA (10, 25 and 50 μM) and its effects on cytotoxicity, oxidative stress, mitochondrial dysfunction, lipid peroxidation, and DNA damage response (DDR) were evaluated. At environmentally relevant concentrations, starting from 25 μM, PFOA induced cytotoxicity in a concentration-dependent manner, involving ROS increase as consequence of mitochondrial dysfunction. Moreover, PFOA-induced oxidative stress leads to lipid peroxidation and DNA damage through disruption of detoxifying and DNA repair systems. The high levels of Malondialdehyde (MDA) led to a reduction of both Glutathione Peroxidase-4 (GPX4) transcript and protein levels. In addition, oxidative DNA damage was associated with lower expression of Poli ADP-ribose polymerase-1 (PARP-1) and X-ray repair cross-complementing protein 1 (XRCC1), two factors involved in the base-excision repair (BER) system. Our study suggests that at low concentrations PFOA induces cytotoxicity by disrupting cellular detoxification and DNA repair mechanisms, particularly the base excision repair (BER) pathway. The resulting defective repair response may lead to the persistence of oxidative DNA damage, highlighting a previously underappreciated mechanism of PFOA-induced hepatotoxicity that could be relevant to the development of hepatic diseases.",
+      "journal": "Arch Toxicol",
+      "date": "2026-12-14",
+      "authors": [
+        "Carbonari D",
+        "Giommi C",
+        "Maradonna F",
+        "Marcheggiani F",
+        "Luccarini A",
+        "Mengarelli F",
+        "Orlando P",
+        "Papacchini M",
+        "Carnevali O"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1007/s00204-026-04638-y",
+      "journal_tier": 1,
+      "impact": 6.1,
+      "section": "kardiyometabolik",
+      "score": 100.0,
+      "score_parts": {
+        "journal": 100,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 2,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43182994",
+      "title": "The Role of Experience in Initial EU Regulatory Dossier Assessments of Innovative Oncology Medicines.",
+      "abstract": "In the European Union, innovative oncology medicines are evaluated through the European Medicines Agency's centralized procedure. National competent authorities (NCAs) provide assessment teams that evaluate dossiers and identify issues requiring clarification. However, variations in assessment practices across NCAs and their determinants have not been systematically characterized. This study examined oncology new active substance applications (2015-2024) aggregated by rapporteur NCA. Issues raised during initial dossier assessment were categorized into quality, nonclinical, and clinical domains. Inter-NCA variation and its correlation with procedural experience (number of rapporteurships) were examined. Across NCAs, the mean number of issues raised ranged from 73 to 227 (3.1-fold difference). Significant differences were observed in clinical and quality issues, while nonclinical differences were less pronounced. Subdomain analyses revealed the greatest heterogeneity in clinical efficacy and pharmacokinetic/pharmacodynamic issues and in drug substance issues. The number of clinical issues raised showed a strong nonlinear association with procedural experience, with the largest reductions occurring from very limited to moderate experience, consistent with a learning effect. Although the rapporteur review is embedded in a structured multiagency framework that ensures all relevant scientific and regulatory aspects are systematically considered, the observed variation in the number of issues raised may indicate opportunities to optimize communication of key concerns during evaluation, where clearer prioritization and articulation may facilitate more efficient issue resolution while maintaining assessment robustness. The observed experience effect highlights the importance of targeted capacity building, knowledge sharing, and experience development across the European regulatory network to further optimize evaluation efficiency.",
+      "journal": "Clin Pharmacol Ther",
+      "date": "2026-12-14",
+      "authors": [
+        "Pabsch T",
+        "Pignatti F",
+        "Day F",
+        "Sepodes B",
+        "Enzmann H"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/cpt.70596",
+      "journal_tier": 1,
+      "impact": 6.3,
+      "section": "klinik",
+      "score": 100.0,
+      "score_parts": {
+        "journal": 100,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 2,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43181322",
+      "title": "Hyaluronic acid-functionalized redox-responsive miR-26a-5p nanoplatform potentiates anti-PD-L1 therapy via PTGS2/COX-2 suppression in HBV-related HCC.",
+      "abstract": "Hepatitis B virus (HBV) X protein (HBx) is a key driver of hepatocellular carcinoma (HCC) progression. Restoring tumor-suppressive microRNAs offers a potential strategy to counteract HBx-associated malignancy, but their therapeutic application is constrained by poor stability, inefficient cellular uptake, rapid clearance, and inadequate tumor specificity. Here, integrated bioinformatic analyses and validation in clinical specimens revealed marked downregulation of miR-26a-5p in HBV-related HCC. Restoring miR-26a-5p suppressed the proliferation, migration, invasion, and epithelial-mesenchymal transition (EMT) in HBx-expressing HCC cells by directly targeting PTGS2 and suppressing COX-2 signaling. To enable systemic delivery, we developed a disulfide-bridged, hyaluronic acid-functionalized mesoporous silica nanoplatform (miR-26a-5p@MSN-HA) for CD44-mediated tumor targeting and glutathione- and pH-responsive intracellular release. The nanoplatform exhibited favorable stability, enhanced cellular uptake, and increased hepatic miR-26a-5p delivery, and inhibited the growth of HBV-related HCC patient-derived organoids (PDOs) and tumors in subcutaneous and orthotopic xenograft models. In an immunocompetent HBx-transgenic orthotopic model, it remodeled the immunosuppressive tumor microenvironment, attenuating CD8+ T-cell exhaustion and shifting tumor-associated macrophages toward an M1-like phenotype. Combination with anti-PD-L1 further enhanced therapeutic efficacy by increasing CD8+ T-cell infiltration and antitumor cytokine production while reducing regulatory T-cell accumulation and PGE₂-mediated immunosuppression. These findings establish the miR-26a-5p/PTGS2 axis as a therapeutic vulnerability and provide a tumor-targeted strategy that integrates oncogenic pathway inhibition with immune reprogramming for HBV-related HCC.",
+      "journal": "J Control Release",
+      "date": "2026-12-13",
+      "authors": [
+        "Du ZB",
+        "He J",
+        "He XX",
+        "Ma XY",
+        "Lu Y",
+        "Li X",
+        "Zheng HY",
+        "Chen XX",
+        "Li WG",
+        "Lin ZN",
+        "Lin YC"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.jconrel.2026.115632",
+      "journal_tier": 1,
+      "impact": 10.5,
+      "section": "onko",
+      "score": 100.0,
+      "score_parts": {
+        "journal": 100,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 2,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43181297",
+      "title": "Plitidepsin/Aplidin® resistance is associated with defective cardiolipin remodeling in human cervical cancer cells.",
+      "abstract": "Lipid metabolic rewiring is increasingly linked to therapy resistance, yet the contribution of mitochondrial cardiolipins (CL) remains unclear. Because CL support mitochondrial structure, respiration, and regulated cell death, we investigated whether defects in CL metabolism underlie acquired resistance to plitidepsin (Aplidin®, APL) in cervical cancer. Using APL-resistant HeLa cells (APLR), we found pronounced baseline alterations in CL content and acyl composition and a complete failure to remodel CL upon APL exposure. Functionally, APLR cells showed a marked defect in mitochondrial apoptosis, failing to induce ROS, lose ΔΨm, activate caspases, or recruit Bid/Bax after treatment. Seahorse analyses revealed reduced basal respiration and no metabolic response to APL, in contrast to the clear respiratory decline observed in WT cells. Lipidomics confirmed extensive and coordinated APL-induced remodeling of CL and broader phospholipid profiles in WT cells, involving changes in CL molecular composition, accumulation of remodeling intermediates, and alterations in plasmalogen and lysophospholipid pools, whereas APLR cells remained refractory. APL modulated cardiolipin synthase 1 (CRLS1), phospholipase A2 group VI (PLA2G6, also known as iPLA2β), and tafazzin (TAZ) expression in WT cells, while CRLS1 knockdown altered CL homeostasis and enhanced APL sensitivity in APLR cells. In vivo, APL inhibited WT tumor growth and induced CL remodeling, while APLR xenografts remained unresponsive. Overall, these data identify defective CL remodeling as a hallmark of APL resistance and highlight mitochondrial CL metabolism as a promising therapeutic vulnerability for overcoming resistance.",
+      "journal": "Pharmacol Res",
+      "date": "2026-12-13",
+      "authors": [
+        "Mathey A",
+        "Mialhe A",
+        "Barbotte M",
+        "Sghaier R",
+        "de Barros JP",
+        "Mlamla Z",
+        "Hermetet F",
+        "Ghiringhelli F",
+        "Aires V",
+        "Delmas D"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.phrs.2026.109832",
+      "journal_tier": 1,
+      "impact": 9.1,
+      "section": "kardiyometabolik",
+      "score": 100.0,
+      "score_parts": {
+        "journal": 100,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 2,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43181296",
+      "title": "Frutinone A inhibits lung tumor growth via the PTGIS/p53 signaling pathway.",
+      "abstract": "Non-small cell lung cancer (NSCLC) remains a leading cause of cancer-related mortality, with drug resistance and low response rates limiting current immunotherapies. Prostaglandin I2 synthase (PTGIS) is downregulated in lung adenocarcinoma and associated with poor prognosis, yet no PTGIS-targeted agents exist. Here, we identify Frutinone A (FA), a natural chromonocoumarin compound nominated through Traditional Chinese Medicine Systems Pharmacology (TCMSP)-based screening of ginseng constituents, as a PTGIS-interacting agent with anti-NSCLC activity. Molecular docking and dynamics simulations revealed stable FA-PTGIS binding, confirmed by surface plasmon resonance (KD = 0.24μM). In vitro and in vivo, FA upregulated PTGIS expression, enhanced p53 phosphorylation, and triggered Bax/Bcl-2/Caspase-3-mediated apoptosis while suppressing MMP2-driven migration and invasion. PTGIS knockdown partially abrogated these effects, and FA rescued PTGIS expression and p53 phosphorylation in PTGIS-knockdown cells. Conversely, p53 knockdown demonstrated that FA upregulates PTGIS independently of p53, while its downstream pro-apoptotic and anti-invasive effects are p53-dependent. Consistently, FA sensitivity tracked with p53 functional status across cell lines (IC50: 42μM in p53 wild-type A549, 268μM in p53-mutant H1975, and 785μM in p53-null H1299 cells). Transcriptomic and flow cytometric analyses further showed that FA remodels the tumor immune microenvironment by increasing CD8⁺ T cell, natural killer (NK) cell, and M1 macrophage infiltration, reducing regulatory T cells and CD8⁺ T cell exhaustion markers (PD-1, Tim-3), and upregulating GITR and CD107a. Collectively, FA exerts dual anti-NSCLC effects: PTGIS/p53-mediated tumor suppression and immune microenvironment modulation, establishing PTGIS as a targetable candidate and FA as a promising lead compound for PTGIS-directed strategies in NSCLC.",
+      "journal": "Pharmacol Res",
+      "date": "2026-12-13",
+      "authors": [
+        "Zhou N",
+        "Li S",
+        "Jiang M",
+        "Huang B",
+        "He J",
+        "Liang T",
+        "Zhang C",
+        "Chen Y",
+        "Bao W",
+        "Lian L",
+        "Gan L",
+        "Zhao J",
+        "He L",
+        "Fang C",
+        "Liu T",
+        "Pan H",
+        "Li R"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.phrs.2026.109833",
+      "journal_tier": 1,
+      "impact": 9.1,
+      "section": "onko",
+      "score": 100.0,
+      "score_parts": {
+        "journal": 100,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 2,
       "abstract_tr": ""
     },
     {
@@ -431,78 +632,64 @@
       "abstract_tr": ""
     },
     {
-      "pmid": "43173284",
-      "title": "Upcoming FDA approval decisions in Q1 2027.",
-      "abstract": "",
-      "journal": "Nat Rev Drug Discov",
-      "date": "2026-12-11",
+      "pmid": "43182136",
+      "title": "Can optimized beta-lactam dosing prevent gram-negative antimicrobial resistance in critically ill patients?",
+      "abstract": "INTRODUCTION: Beta-lactam antimicrobial resistance (AMR) increases morbidity and mortality in critically ill patients. Standard fixed dosing often fails to achieve AMR-suppressive exposures. Model‑informed precision dosing (MIPD) generates individualized dose recommendations using pharmacokinetic models, patient co-variates and therapeutic drug monitoring (TDM). MIPD may optimize beta‑lactam exposure to suppress AMR-emergence. AREAS COVERED: This narrative review summarizes beta-lactam antimicrobial pharmacokinetic/pharmacodynamic (PK/PD) targets to reduce AMR-emergence and evaluates the evidence underpinning MIPD to achieve these targets in critically ill patients. PubMed and Embase databases were searched for relevant English-language studies from 1980 to 2025. In vitro PK/PD studies consistently show that AMR-suppression requires higher beta-lactam exposures than those associated with clinical cure. MIPD may decrease the probability of AMR-emergence by achieving PK/PD targets associated with AMR-suppression and limiting toxic exposures, although clinical evidence remains limited. EXPERT OPINION: Standard fixed dosing methods may result in subtherapeutic or potentially toxic exposures. Although beta-lactam MIPD may be associated with an increased likelihood of clinical cure, evidence supporting MIPD to achieve AMR-suppressive exposures is limited. Clinical evidence is constrained by the availability of patient, pathogen and beta-lactam specific PK/PD targets, alongside small sample sizes.",
+      "journal": "Expert Opin Drug Metab Toxicol",
+      "date": "2026-12-13",
       "authors": [
-        "Kota S"
+        "Oakley R",
+        "Ulldemolins M",
+        "Soriano A",
+        "Williams P",
+        "Sime FB",
+        "Roberts JA",
+        "Lipman J",
+        "Heffernan A"
       ],
       "pubtypes": [
-        "News"
+        "Journal Article",
+        "Review"
       ],
-      "doi": "10.1038/d41573-026-00194-3",
-      "journal_tier": 1,
-      "impact": 60.8,
-      "section": "diger",
-      "score": 100.0,
+      "doi": "10.1080/17425255.2026.2766271",
+      "journal_tier": 2,
+      "impact": 4.0,
+      "section": "klinik",
+      "score": 70.0,
       "score_parts": {
-        "journal": 100,
-        "pubtype": 0,
+        "journal": 60,
+        "pubtype": 10,
         "recency": 0.0
       },
-      "tier": 2,
+      "tier": 3,
       "abstract_tr": ""
     },
     {
-      "pmid": "43173283",
-      "title": "Top product forecasts for 2027.",
-      "abstract": "",
-      "journal": "Nat Rev Drug Discov",
-      "date": "2026-12-11",
+      "pmid": "43182107",
+      "title": "Drug-drug interactions between systemic cancer therapies and antiretrovirals in people with HIV and cancer.",
+      "abstract": "People with HIV face a greater burden of cancer compared with the general population, with cancer now being a leading cause of death in this population. Cancer treatment in people with HIV is complicated by complex polypharmacy regimens, raising concern for drug-drug interactions (DDIs) affecting the efficacy or safety of cancer therapies, antiretroviral therapy (ART) or both. With the landscape of cancer treatment and ART evolving, DDIs are complex and changing among this population. Use of raltegravir or second-generation integrase inhibitors (INSTIs) generally minimizes DDIs among people with HIV and cancer, though significant interactions may still exist with some tyrosine kinase inhibitors (TKIs), hormonal agents and oxaliplatin, either leading to decreased efficacy of ART or potentially affecting efficacy of cancer treatment. Newer antiretrovirals including lenacapavir, islatravir and fostemsavir have unique DDI profiles. Lenacapavir is a moderate CYP3A4 inhibitor with a long half-life, which may increase the toxicity of several cytotoxic chemotherapies and TKIs. Islatravir may compete with antimetabolites for intracellular phosphorylation, affecting the efficacy of either option. Fostemsavir generally has a low DDI potential but may increase the concentrations of some TKIs and methotrexate through transporter inhibition. Boosted ART and enzyme-inducing non-nucleoside reverse transcriptase inhibitors should generally be avoided during cancer therapy due to the potential to affect efficacy or safety of cancer therapies or supportive care. We propose a framework for management of DDIs in people with HIV with cancer, which can be used by oncologists and HIV specialists to optimize care for this population.",
+      "journal": "Br J Clin Pharmacol",
+      "date": "2026-12-13",
       "authors": [
-        "Verdin P"
+        "Senneker T",
+        "Ready E",
+        "Ibrahim K"
       ],
       "pubtypes": [
-        "News"
+        "Journal Article",
+        "Review"
       ],
-      "doi": "10.1038/d41573-026-00193-4",
-      "journal_tier": 1,
-      "impact": 60.8,
-      "section": "diger",
-      "score": 100.0,
+      "doi": "10.1002/bcp.70951",
+      "journal_tier": 2,
+      "impact": 3.5,
+      "section": "klinik",
+      "score": 70.0,
       "score_parts": {
-        "journal": 100,
-        "pubtype": 0,
+        "journal": 60,
+        "pubtype": 10,
         "recency": 0.0
       },
-      "tier": 2,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43173282",
-      "title": "25 years of pharmaceutical revenues: growth trends and leading products.",
-      "abstract": "",
-      "journal": "Nat Rev Drug Discov",
-      "date": "2026-12-11",
-      "authors": [
-        "Verdin P"
-      ],
-      "pubtypes": [
-        "News"
-      ],
-      "doi": "10.1038/d41573-026-00196-1",
-      "journal_tier": 1,
-      "impact": 60.8,
-      "section": "diger",
-      "score": 100.0,
-      "score_parts": {
-        "journal": 100,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 2,
+      "tier": 3,
       "abstract_tr": ""
     },
     {
@@ -744,6 +931,286 @@
       "score_parts": {
         "journal": 60,
         "pubtype": 10,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43181587",
+      "title": "Pharmacological blockade of serotonin receptors modulated gallic acid-associated improvements in social and locomotor behavior in a Drosophila model of fragile X syndrome.",
+      "abstract": "Fragile X syndrome (FXS) is the leading monogenic cause of autism spectrum disorder and intellectual disability, resulting from a full mutation of the FMR1 gene. Core behavioral deficits include impaired social interaction (SI) and anxiety, potentially linked to disrupted serotonergic signaling. As no approved pharmacotherapy exists for FXS, gallic acid (GA), a natural polyphenol, is a promising candidate due to its neurobehavioral effects. The aim of this study is to examine the effects of GA on SI/locomotor behavior in the Drosophila FXS model and investigate the involvement of serotonin. Flies were treated with GA (100-500 µM), and SI was assessed using Social Network Analysis. Since only 100 µM GA improved SI, this concentration was further assessed by mathematical analysis of walking during SI, climbing, and grooming. To investigate serotonergic involvement, the serotonin receptor antagonist WAY-100635 was co-administered with 100 µM GA. Molecular docking predicted interactions between GA and Drosophila serotonin receptor subtypes. GA (100 µM) restored SI parameters to wild-type levels, increased walking speed, and reduced excessive grooming without affecting climbing. These effects were not maintained during WAY-100635 co-treatment, while docking identified d5HT2B, d5HT2A, and d5HT1A as the most likely targets. These findings support serotonergic signaling as a mechanism underlying GA's therapeutic potential in FXS.",
+      "journal": "Naunyn Schmiedebergs Arch Pharmacol",
+      "date": "2026-12-14",
+      "authors": [
+        "Milojevic S",
+        "Stojkovic M",
+        "Mitovic N",
+        "Makevic V",
+        "Kalauzi A",
+        "Jovanovic N",
+        "Nedeljkovic M",
+        "Tosti T",
+        "Protic D"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1007/s00210-026-06202-y",
+      "journal_tier": 2,
+      "impact": 3.2,
+      "section": "noro",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43181586",
+      "title": "Major serious and death outcomes across potential immune-related toxicity phenotypes in cervical cancer reports involving pembrolizumab: a FAERS pharmacovigilance study.",
+      "abstract": "Pharmacovigilance data on outcome profiles of potential immune-related toxicities associated with pembrolizumab in cervical cancer remain scarce. This study aimed to characterize report-level major serious and death outcomes across potential immune-related toxicity phenotypes in cervical cancer reports involving pembrolizumab using the FDA Adverse Event Reporting System (FAERS). We retrospectively analyzed FAERS data from 2018Q1 to 2026Q1, including active deduplicated cervical cancer reports listing pembrolizumab as the primary suspect drug. Potential immune-related toxicities were classified into 11 organ-specific phenotypes using a broader primary definition and a nested core/high-specificity definition. Major serious outcomes comprised recorded death, hospitalization, life-threatening outcome, or disability. Associations were evaluated using Fisher's exact tests and mutually phenotype-adjusted Firth logistic regression with false discovery rate correction. Among 1344 included reports, 380 (28.3%) contained at least one primary potential immune-related toxicity phenotype. Endocrine (8.7%) and gastrointestinal (6.9%) phenotypes were most frequently reported. Hematologic (OR 5.62, 95% CI 1.93-16.39), cardiac (OR 5.35, 95% CI 1.83-15.68), neurologic (OR 3.91, 95% CI 1.58-9.66), and pulmonary (OR 2.92, 95% CI 1.29-6.59) phenotypes were associated with increased odds of recorded major serious outcomes in the primary analysis. The pulmonary phenotype was the only one consistently associated with increased odds of a recorded death outcome across primary and sensitivity analyses (primary OR 4.04, 95% CI 1.95-8.38), whereas associations with major serious outcomes varied across sensitivity analyses. Potential immune-related toxicity phenotypes demonstrated heterogeneous report-level outcome profiles. Hematologic, cardiac, pulmonary, and neurologic phenotypes showed prominent associations with major serious outcomes, although statistical significance varied across analyses. The association between pulmonary phenotype and recorded death outcomes was the most consistent finding across analytical approaches. As these findings derive from spontaneous reports, they reflect report-level associations and do not establish toxicity incidence or causality.",
+      "journal": "Naunyn Schmiedebergs Arch Pharmacol",
+      "date": "2026-12-14",
+      "authors": [
+        "Łupkowski R",
+        "Górniak K",
+        "Püsküllüoğlu M",
+        "Pacholczak-Madej R"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1007/s00210-026-06188-7",
+      "journal_tier": 2,
+      "impact": 3.2,
+      "section": "klinik",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43181546",
+      "title": "Whole brain cellular activation after Mu and NOP receptor agonism: shared regional targets with divergent network consequences.",
+      "abstract": "RATIONALE: Mu and nociceptin/orphanin FQ peptide (NOP) receptors are both Gi/o-coupled and inhibitory, yet opioid agonists increase neuronal activation across the brain. How this occurs, and whether it differs between naive and dependent animals or between receptor subtypes, is unresolved. OBJECTIVES: To map and directly compare whole-brain cellular activation after acute mu agonist treatment, in opioid-dependent animals and after NOP receptor agonism. METHODS: TRAP2/Ai9 reporter mice received acute morphine (10 mg/kg), an escalating twice-daily morphine regimen producing dependence, or the NOP agonist Ro 64-6198 (0.6 mg/kg). Brains were cleared and imaged intact by light-sheet microscopy; tdTomato-positive cells were quantified across 198 grey-matter regions registered to the Allen CCFv3, and interregional co-activation networks constructed. RESULTS: All treatments shifted activation upward relative to vehicle, significantly so for morphine in males; acute morphine engaged the most regions, all increased. Sex differences were confined to magnitude: the whole-brain increase was significant in males but not females, and no region showed a condition × sex interaction after correction. Ro 64-6198 produced a substantially weaker profile, smaller in magnitude rather than anatomically restricted, with no region surviving correction. Fewer regions were activated in dependent animals than after acute morphine, with no region distinguishing the two. Dependence substantially altered interregional co-activation and changed hub composition, while global network organization showed no detected change. CONCLUSIONS: Mu and NOP agonism are distinguished by response magnitude and network role rather than by regional identity; dependence likewise acts principally on the coordination of activity rather than on which regions are recruited.",
+      "journal": "Psychopharmacology (Berl)",
+      "date": "2026-12-14",
+      "authors": [
+        "Martinez M",
+        "Ozawa A",
+        "Van Zant D",
+        "Thornberry J",
+        "Toll L"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1007/s00213-026-07227-0",
+      "journal_tier": 2,
+      "impact": 3.5,
+      "section": "noro",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43181349",
+      "title": "Surface chemistry shapes the therapeutic performance of Bortezomib-Loaded PLGA nanoparticles in multiple myeloma.",
+      "abstract": "Bortezomib (BTZ) is a cornerstone therapy for multiple myeloma (MM). However, its clinical efficacy is limited by poor stability, systemic toxicity, and acquired drug resistance. Poly(lactic-co-glycolic acid) nanoparticles (PLGA NPs) offer a promising platform to improve BTZ delivery, yet the role of NP surface chemistry on the therapeutic performance remains insufficiently understood. In this study, we investigate BTZ-loaded PLGA NPs with three distinct surface chemistries: unmodified (PLGA NPs), poly(ethylene glycol) (PEG)-modified (PEG-PLGA), and poly(2-methyl-2-oxazoline) (PMOXA)-modified (PMOXA-PLGA) NPs. The NPs are produced by microfluidic nanoprecipitation and compared in terms of physicochemical properties, BTZ encapsulation, pH-dependent drug release, and biological activity in RPMI-8226 multiple myeloma cells and HS-5 bone marrow stromal cells. Highly monodisperse NPs are obtained with diameters below 200 nm and narrow size distributions. The different surface modifications markedly affect formulation performance. Unmodified PLGA NPs exhibit the highest encapsulation efficiency, whereas PEG-PLGA NPs show the most rapid BTZ release under acidic conditions. At equivalent BTZ concentrations, all BTZ-loaded formulations enhance anti-myeloma activity relative to free BTZ, producing 1.8- to 3.1-fold improvements in apparent potency. Unlike free BTZ, the BTZ-loaded formulations largely preserve HS-5 stromal cell viability over the concentration range tested. Among the investigated formulations, PMOXA-PLGA:BTZ and PEG-PLGA:BTZ NPs lead comparable IC50 values, whereas PEG-PLGA:BTZ produces the greatest reduction in the viable MM cell fraction and the highest proportion of dead cells. These findings reveal that high drug loading does not necessarily translate into superior biological activity. Instead, surface-dependent trade-offs among drug retention, required nanocarrier dose, release kinetics, and cellular response collectively shape the therapeutic performance. Overall, this study proposes surface chemistry as a critical design parameter for BTZ-loaded PLGA nanocarriers and provides a framework for balancing formulation and biological properties in the development of polymeric nanomedicines for MM.",
+      "journal": "Eur J Pharm Biopharm",
+      "date": "2026-12-13",
+      "authors": [
+        "Kozalak G",
+        "Çelik İ",
+        "Nikoletić A",
+        "Koşar A",
+        "Tagit O"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.ejpb.2026.115322",
+      "journal_tier": 2,
+      "impact": 4.5,
+      "section": "toksikoloji",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43181318",
+      "title": "Honokiol inhibits vasculogenic mimicry in head and neck squamous cell carcinoma via targeting the DKK1-mediated PI3K/Akt signaling pathway.",
+      "abstract": "Head and neck squamous cell carcinoma (HNSCC) is a highly aggressive malignancy with limited therapeutic options and a poor prognosis. Vasculogenic mimicry (VM), an endothelial-independent vascularization mechanism, has emerged as a critical contributor to treatment failure and progression. We found that honokiol (HNK), a natural compound from Magnolia officinalis, suppresses VM formation in HNSCC cells in vitro and in vivo, and that HNSCC possesses VM with Dickkopf-1 (DKK1) as a key regulator. Transcriptome sequencing identified 3,589 differentially expressed genes, with angiogenesis as the top enriched process and phosphoinositide 3-kinase (PI3K)/protein kinase B (Akt) as the enriched pathway. HNK inhibits PI3K/Akt phosphorylation and downregulates VM-related proteins including vascular endothelial cadherin, TWIST1, and ZEB1. A cellular thermal shift assay demonstrated a potential interaction, as reflected by a ligand-induced increase in DKK1 thermostability. Molecular docking predicted binding of HNK to the cysteine-rich domain 2 of DKK1. Knockdown of DKK1 phenocopied HNK effects, while overexpression reversed them. In a murine xenograft model, HNK significantly reduced tumor growth and VM formation without observable toxicity. Clinical samples showed high DKK1 expression in HNSCC tumors; VM-positive cases had higher scores of DKK1 and VM effectors, which correlated with advanced tumor/node stage, higher grade, and poor survival. Collectively, HNK blocks VM by targeting DKK1 and suppressing PI3K/Akt, offering a therapeutic strategy for HNSCC.",
+      "journal": "Biochem Pharmacol",
+      "date": "2026-12-13",
+      "authors": [
+        "Liu H",
+        "Ding X",
+        "Wang T",
+        "Zhang Y",
+        "Liao W",
+        "Lv X",
+        "Huang Y",
+        "Yu Y",
+        "Sun W",
+        "Wang P",
+        "Zhang Y",
+        "Song C",
+        "Tang Y"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.bcp.2026.118739",
+      "journal_tier": 2,
+      "impact": 5.3,
+      "section": "kardiyometabolik",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43181302",
+      "title": "Interactions of cyclic and linear siloxanes with the ex vivo human stratum corneum: part 1. From lipid molecular organization to skin barrier remodeling.",
+      "abstract": "Cyclic and linear siloxanes are widely used in topical pharmaceutical and cosmetic formulations, yet their distribution within the human stratum corneum (SC) and interactions with SC lipids remain insufficiently characterized. This study investigated cyclic (D4, D5, and D6) and linear (L3, L10, and PDMS 10 cSt) siloxanes in an ex vivo human SC model using attenuated total reflection Fourier-transform infrared (ATR-FTIR) spectroscopy combined with sequential tape stripping (TS4, TS10, and TS19), fluorescence microscopy (FM), and scanning electron microscopy (SEM). Characteristic siloxane-associated spectral features were detected at successive SC sampling levels, including TS19 for the higher-molecular-mass linear siloxanes L10 (754 Da) and PDMS 10 cSt (approximately 1263 Da). Differences in CH2 stretching-band positions and scissoring-band profiles were consistent with possible alterations in lipid hydrocarbon-chain conformational organization and lateral packing. Donor-matched Friedman tests identified significant overall differences in fitted CH2 stretching-band positions among experimental conditions at TS10 and TS19, but not at TS4, after Holm correction. However, no individual siloxane-versus-control comparison remained statistically significant after multiple-testing correction. Complementary FM and SEM observations revealed localized differences in SC surface morphology and spatially heterogeneous fluorescent-marker distribution. Together, these findings provide complementary spectroscopic and microscopic evidence of heterogeneous siloxane-associated changes within the SC. The detection of higher-molecular-mass siloxane-associated spectral features at TS19 suggests that molecular mass alone does not fully explain their observed distribution across successive SC sampling levels. Further quantitative and functional studies are required to establish the underlying mechanisms and consequences for skin barrier properties.",
+      "journal": "Int J Pharm",
+      "date": "2026-12-13",
+      "authors": [
+        "Mojsiewicz-Pieńkowska K",
+        "Bazar D",
+        "Mikolaszek B",
+        "Kaliszan M"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.ijpharm.2026.127781",
+      "journal_tier": 2,
+      "impact": 5.3,
+      "section": "kardiyometabolik",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43181301",
+      "title": "DruGUMS: Chewable 3D-printed dosage forms for pediatric precision medicine.",
+      "abstract": "Pediatric therapy is challenged by poor acceptability of conventional oral dosage forms, swallowing difficulties, and the need for individualized dosing. In this study, DruGUMS (drug-loaded nanostructured lipid carrier-based 3D-printed gums) were developed by incorporating nanostructured lipid carriers (NLCs) into polymeric inks for semi-solid extrusion 3D printing, providing a customizable platform for personalized pediatric drug delivery. Pimavanserin (PIMA) and cloxiquine (CLX), two repurposed compounds studied for their potential application in brain cancer therapy, were incorporated into NLCs to address formulation challenges associated with their limited aqueous solubility and facilitate their incorporation into hydrophilic printable matrices. Dual-drug-loaded NLCs were prepared by hot high-pressure homogenization and incorporated into gelatin-based composite inks containing xanthan gum, hydroxypropyl methylcellulose, sodium alginate, chitosan, or Solagum™ AX. The optimized loaded NLCs exhibited particle sizes of 51.8 ± 4.7 nm and a drug content of approximately 2.21% for each incorporated drug. All formulations displayed shear-thinning behavior suitable for extrusion-based 3D printing and enabled the fabrication of chewable dosage forms with customizable dimensions. Drug incorporation into the printed formulations was confirmed, with PIMA and CLX contents ranging from approximately 128 to 165 µg/g and 150 to 198 µg/g, respectively. All formulations displayed shear-thinning behavior suitable for extrusion-based 3D printing, enabling the fabrication of chewable gummies with customizable dimensions. Polymer composition strongly influenced printability, texture, and drug-release behavior. Xanthan gum exhibited the most reproducible printing performance, whereas sodium alginate and chitosan provided the best overall balance between printability, texture, and pharmaceutical performance. Chitosan-based gums promoted rapid drug release under simulated gastric conditions (∼80% to 100%). Meanwhile, sodium alginate-based formulations provided a more sustained release profile, reaching cumulative releases of approximately 93% and 98%. Overall, the results demonstrate that combining NLC technology with semi-solid extrusion 3D printing enables the production of personalized pediatric gums with tunable drug-release profiles. This platform represents a versatile proof-of-concept for improving dose personalization, acceptability, and oral drug delivery in pediatric pharmacotherapy.",
+      "journal": "Int J Pharm",
+      "date": "2026-12-13",
+      "authors": [
+        "Mendes M",
+        "Perrone T",
+        "Branco F",
+        "Rocha R",
+        "Marques B",
+        "Albertini B",
+        "Pais A",
+        "Vitorino C"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.ijpharm.2026.127775",
+      "journal_tier": 2,
+      "impact": 5.3,
+      "section": "kardiyometabolik",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43181295",
+      "title": "Impact of geographical origin on anti-pulmonary fibrotic efficiency of Physalis Calyx seu Fructus and identification of its active partitions and constituents.",
+      "abstract": "ETHNOPHARMACOLOGICAL RELEVANCE: Physalis Calyx seu Fructus (PCF) is traditionally used for respiratory complaints and has reported antifibrotic potential. AIM OF THE STUDY: To compare PCF from different origins and identify antifibrotic fractions and candidate constituents from an aqueous extract. MATERIALS AND METHODS: Fifteen batches from five Chinese provinces underwent HPLC-ELSD fingerprinting, chemometric analysis, nitric oxide (NO) inhibition and quinone reductase (QR) induction assays. Heilongjiang sample S2 was extracted with water and fractionated using D101 resin. The 60% ethanol eluate (W60) was evaluated in TGF-β1-stimulated NIH/3T3 cells and bleomycin-induced pulmonary fibrosis mice. Fifteen compounds were isolated and characterized by NMR and MS. Network pharmacology and molecular docking guided compound selection for cellular assays. RESULTS: Fingerprint similarities ranged from 66.4% to 98.5%, indicating geographical variation. Heilongjiang samples showed relatively consistent profiles and favorable bioactivities. W60 reduced NO production to 21.8% of the LPS-treated level at 100 μg/mL and increased QR activity 3.3-fold at 50 μg/mL. In mice, W60 at 60 and 120 mg/kg significantly reduced the lung coefficient and alleviated collagen deposition and histopathological injury. Seven selected compounds-4,7-didehydro-neophysalin B, chrysoeriol 7-O-glucoside, luteolin 7-O-glucoside, isophysalin P, physalin W, physalin D, and physalin X-reduced CCK-8 signals and collagen I immunofluorescence in TGF-β1-stimulated NIH/3T3 cells. CONCLUSIONS: By combining multi-origin quality evaluation with bioactivity-guided fractionation of an aqueous extract, this study complements previous work on the 75% ethanol extract of PCF. W60 showed antifibrotic effects in cellular and animal models, while seven isolated constituents showed activity in cellular assays and merit further investigation.",
+      "journal": "J Ethnopharmacol",
+      "date": "2026-12-13",
+      "authors": [
+        "Li YR",
+        "Zhou X",
+        "Yin J",
+        "Gu HR",
+        "Li PP",
+        "Hu QW",
+        "Xu ZP",
+        "Shen T"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.jep.2026.122783",
+      "journal_tier": 2,
+      "impact": 5.4,
+      "section": "immuno",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43181287",
+      "title": "Astragaloside IV alleviates hypoxic pulmonary vascular remodeling by downregulating the amino acid sensor CASTOR1/2 to inhibit mTORC1/Notch3 pathway activation.",
+      "abstract": "Astragaloside IV (ASIV), a major active component of Astragalus membranaceus, has shown potential therapeutic effects against hypoxic pulmonary hypertension (HPH), but its underlying mechanisms remain unclear. We used a mouse model of HPH induced by monocrotaline injection followed by chronic hypoxia exposure, together with network pharmacology, non-targeted metabolomics, molecular docking, and experiments in human and mouse pulmonary artery smooth muscle cells (PASMCs), to investigate the underlying mechanisms. ASIV dose-dependently improved hemodynamic parameters and reduced vascular wall thickening and collagen deposition in HPH mice. Network pharmacology identified 110 common targets and implicated PI3K-Akt, HIF-1α, and downstream mTORC1 signaling. Non-targeted metabolomics revealed that ASIV reversed HPH-associated alterations in amino acid metabolism, particularly arginine metabolism. Molecular docking predicted a potential binding between ASIV and the arginine sensor CASTOR2, and ASIV reduced its protein expression. These changes were associated with reduced activation of the mTORC1/Notch3 signaling axis and reduced hypoxia-induced PASMC proliferation. The anti-proliferative effect of ASIV was attenuated by overexpression of either Notch3 or CASTOR1/2. Overall, ASIV alleviated hypoxic pulmonary vascular remodeling in association with reduced CASTOR1/2 expression and inhibition of the overactive mTORC1/Notch3 pathway, supporting a possible role for amino acid sensing in the effects of ASIV on HPH.",
+      "journal": "Toxicol Appl Pharmacol",
+      "date": "2026-12-13",
+      "authors": [
+        "Zhu H",
+        "Li G",
+        "Hu F",
+        "Wu L",
+        "Wu L",
+        "Jiang Y",
+        "Li C",
+        "Liu W"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.taap.2026.118146",
+      "journal_tier": 2,
+      "impact": 3.8,
+      "section": "kardiyometabolik",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
         "recency": 0.0
       },
       "tier": 3,
@@ -1927,6 +2394,40 @@
       "abstract_tr": ""
     },
     {
+      "pmid": "43184813",
+      "title": "Comparative efficacy of oral propranolol vs. other treatment modalities for infantile haemangiomas: a systematic review and meta-analysis.",
+      "abstract": "BACKGROUND: Infantile haemangiomas (IHs) are common benign vascular tumours of infancy requiring treatment. However, evidence comparing oral propranolol with other treatment options remains inconsistent. METHODS: PubMed, Embase, and Web of Science were systematically searched from inception to February 2026 for randomized controlled trials comparing oral propranolol with other interventions or combination therapies. The primary outcome was complete response, while time to complete response and safety outcomes were secondary endpoints. Random-effects meta-analyses were performed using R software (version 4.2) to calculate pooled odds ratios (ORs), mean differences (MDs), and 95% confidence intervals (CIs). RESULTS: Nineteen RCTs involving 1,760 patients were included. Oral propranolol significantly improved complete response rates versus other monotherapies (OR 2.51, 95% CI 1.31-4.83; p = 0.0057), particularly with treatment duration < 6 months. Combination therapies showed no additional benefit over propranolol alone. No significant differences were observed in time to complete response or haemangioma size reduction. Sleep disturbances were more frequent with propranolol, although overall safety remained favourable. CONCLUSION: Oral propranolol demonstrated superior efficacy with acceptable safety profile, except sleep disturbances, supporting its continued use as first-line therapy for IHs. Further large-scale, well-designed trials with standardized outcome measures and long-term follow-up are warranted.",
+      "journal": "Daru",
+      "date": "2026-12-14",
+      "authors": [
+        "Rachamanti R",
+        "Kandepadu Srinagesh AR",
+        "Pelluri R",
+        "Nalluri BN",
+        "Varukolu S",
+        "Sridevi B",
+        "Maddu NS",
+        "Mateti UV",
+        "Nagasubramanian VR"
+      ],
+      "pubtypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "doi": "10.1007/s40199-026-00700-3",
+      "journal_tier": 3,
+      "impact": 2.5,
+      "section": "kardiyometabolik",
+      "score": 45.0,
+      "score_parts": {
+        "journal": 35,
+        "pubtype": 10,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
       "pmid": "43179285",
       "title": "Lyophilization or vacuum-based drying? Stability, manufacturing maturity, and product quality perspectives in commercial botulinum neurotoxin type A products.",
       "abstract": "OBJECTIVE: Botulinum neurotoxin type A (BoNT-A) products are widely used biologic therapeutics in both aesthetic and therapeutic medicine. Although they share the same principal pharmacological mechanism, commercial products differ in manufacturing processes, neurotoxin complex composition, excipients, formulation design, storage conditions, and potency assays. This review examines whether drying strategy independently determines BoNT-A product performance. SIGNIFICANCE OF REVIEW: As BoNT-A is a structurally sensitive protein therapeutic, drying represents a key manufacturing operation for many powder-for-injection formulations. Lyophilization and vacuum-based drying differ in water removal mechanisms and the physicochemical stress profiles imposed on protein formulations. Lyophilization involves freezing-, ice-liquid interface-, freeze concentration-, and dehydration-related stresses, whereas vacuum-based drying may involve dehydration, solute concentration, viscosity changes, thermal exposure, and matrix-formation challenges. KEY FINDINGS: This review integrates perspectives on stability, formulation, and manufacturing to assess whether drying strategy determines BoNT-A product performance. Current evidence suggests that drying method is scientifically important; however, available data neither demonstrate nor exclude its independent effect on product performance. Marketed BoNT-A powders include products labeled as vacuum-dried (two of six) and lyophilized (four of six). Because drying methods vary alongside formulation and manufacturing factors, differences between products cannot be attributed to drying method alone. CONCLUSIONS: Publicly available product information indicates that commercial BoNT-A products are distinct biologic formulations developed using different manufacturing and quality-control strategies, and that they differ in formulation and manufacturing factors in addition to drying method. Available evidence neither demonstrates nor excludes an independent contribution of drying method to product performance.",
@@ -1986,6 +2487,128 @@
       "score_parts": {
         "journal": 60,
         "pubtype": -15,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43184814",
+      "title": "Guideline-directed medical therapy use in elderly patients with heart failure: A population-based study from Saudi Arabia.",
+      "abstract": "The elderly with heart failure (HF) are underrepresented in clinical trials of guideline-directed medical therapy (GDMT). Real-world implementation and optimization remain poorly defined, particularly in the Middle East. We conducted a retrospective cohort study of patients aged ≥65 years with HF treated between 2019 and 2023. Patients were stratified by HF phenotype. GDMT utilization, target-dose attainment, time to initiation, predictors of optimal GDMT ( ≥ 3 of 4 pillars), and associations with HF hospitalization and mortality were evaluated using multivariable and time-to-event analyses. Among 530 patients (median follow-up 2.2 years), GDMT use in HFrEF included beta-blockers (90.8%), renin-angiotensin system inhibitors (86.4%), MRAs (59.2%), and SGLT2i (67.1%), with 31.1% receiving four-pillar therapy. Target-dose attainment was low (12.1% for beta-blockers and 19.4% for ARNi), and only 4.7% of eligible patients with HFrEF achieved simultaneous target dosing of all indicated GDMT therapies. Most therapies were initiated during hospitalization (53-76%), whereas outpatient diagnoses were associated with delayed initiation (p < 0.05). In HFrEF, receipt of 3-4 GDMT pillars was associated with improved 5-year event-free survival (75% vs. 48%; p = 0.029) and a trend toward fewer hospitalizations. In the overall cohort, higher GDMT intensity was associated with improved survival (p = 0.014), whereas no significant associations were observed in HFpEF. GDMT optimization remains suboptimal in elderly HF patients, largely influenced by age and comorbidity burden. Greater GDMT intensity is associated with improved outcomes in HFrEF, highlighting the need for targeted strategies to enhance implementation in this high-risk population.",
+      "journal": "Saudi Pharm J",
+      "date": "2026-12-14",
+      "authors": [
+        "Alkhezi OS",
+        "Alahmed A",
+        "Almohareb SN",
+        "Alfehaid L"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1007/s44446-026-00118-7",
+      "journal_tier": 3,
+      "impact": 3.5,
+      "section": "kardiyometabolik",
+      "score": 35.0,
+      "score_parts": {
+        "journal": 35,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43181907",
+      "title": "Clinical and toxicological investigation of a fatal familial poisoning incident associated with Datura stramonium: plant identification, tropane alkaloid quantification and exploratory computational analysis.",
+      "abstract": "BACKGROUND: Datura stramonium is a toxic plant that may be mistakenly collected as an edible wild vegetable at the seedling stage, resulting in accidental poisoning. However, real-world investigations integrating clinical characterization, source attribution, quantitative toxin analysis, and exploratory computational analysis remain limited. This study investigated a fatal familial poisoning incident associated with inadvertent ingestion of Datura stramonium seedlings. METHODS: A retrospective investigation was conducted using epidemiological surveys, clinical records, and on-site inspection. The suspected plant was identified by morphological examination and sequence-based molecular analysis. Major tropane alkaloids in different plant parts were quantified by ultra-performance liquid chromatography-tandem mass spectrometry (UPLC-MS/MS). Network toxicology and molecular docking were additionally performed as exploratory analyses to identify potential neurotoxicity-related targets and pathways associated with atropine, scopolamine, and anisodamine. RESULTS: Three household members were exposed after consuming a soup containing wild seedlings. The most heavily exposed patient developed severe anticholinergic toxicity with metabolic acidosis, hyperlactatemia, and multiple organ failure and subsequently died, whereas the less-exposed patient recovered after emergency treatment. Within the single incident-derived specimen, measured alkaloid concentrations differed markedly among plant parts. Atropine was highest in immature fruits (approximately 280 mg/kg) and flowers (approximately 160 mg/kg), whereas scopolamine was highest in mature fruits (approximately 80 mg/kg) and flowers (approximately 60 mg/kg). Anisodamine was present at lower levels overall and peaked in flowers (approximately 19.25 mg/kg). The analytical method showed good linearity (r ≥ 0.9982), recoveries of 84.90%-100.9%, and relative standard deviations below 7.7%. Exploratory computational analyses identified 360 overlapping neurotoxicity-related targets, with enrichment in oxidative stress- and kinase-related processes and signaling pathways including PI3K-Akt and ErbB. Molecular docking suggested theoretical binding compatibility between the three alkaloids and several predicted core targets, particularly AKT1 and PIK3CA. CONCLUSIONS: This study integrates incident investigation, source attribution, and quantitative toxicological analysis to investigate a fatal poisoning event epidemiologically attributed to Datura stramonium seedlings. The combined epidemiological, botanical, and plant-analytical findings support source attribution, although the absence of toxicological measurements in patient biological specimens precludes direct confirmation of internal exposure. The computational analyses are hypothesis-generating and identify oxidative stress- and kinase-related signaling as potential secondary molecular responses associated with alkaloid-related neurotoxicity; these findings require further experimental validation.",
+      "journal": "BMC Pharmacol Toxicol",
+      "date": "2026-09-21",
+      "authors": [
+        "Wu A",
+        "Yang S",
+        "Qu Q",
+        "Zhou Q",
+        "Zuo P",
+        "Yang L",
+        "Lei Y",
+        "Guo H",
+        "Pan R",
+        "Zou L"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1186/s40360-026-01230-z",
+      "journal_tier": 3,
+      "impact": 2.7,
+      "section": "toksikoloji",
+      "score": 35.0,
+      "score_parts": {
+        "journal": 35,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43181836",
+      "title": "Galactose‑functionalized DSPE-PEG‑based micelles for targeted delivery of marein: ameliorative effects and mechanisms against methotrexate‑induced acute and chronic liver injury.",
+      "abstract": "BACKGROUND: Methotrexate (MTX) is widely used in oncology and autoimmune diseases, but dose‑limiting hepatotoxicity restricts its clinical utility. Marein (Mar) exhibits hepatoprotective potential; however, its poor aqueous solubility and limited cellular uptake hinder effective delivery. Hepatocyte‑targeted DSPE-PEG‑based micelles may overcome these limitations. OBJECTIVES: To develop galactose (Gal)-modified DSPE-PEG‑based micelles (Gal@M(Mar)) targeting the asialoglycoprotein receptor (ASGPR) on hepatocytes, and to evaluate their protective effects in acute and chronic MTX‑induced liver injury models. METHODS: Gal@M(Mar) was prepared and physicochemically characterized. In vitro cellular uptake was assessed in HepG2 cells, and network pharmacology was used to predict involved pathways. In vivo acute and chronic MTX liver injury models were employed to evaluate serum ALT/AST, histopathology, inflammation, apoptosis, and fibrosis markers (α‑SMA, collagen I), using free Mar and M(Mar) as controls. RESULTS: Gal@M(Mar) improved the apparent aqueous dispersibility of Mar, enhanced cellular uptake, and was associated with the modulation of PI3K-Akt/MAPK and inflammatory signaling pathways. Compared with free Mar and M(Mar), Gal@M(Mar) reduced ALT/AST levels, mitigated acute liver injury, as indicated by histopathological, inflammatory, and apoptotic indices, and suppressed chronic fibrosis, as indicated by α-SMA and collagen I expression. CONCLUSIONS: Galactose‑functionalized DSPE-PEG‑based micelles facilitated the targeted delivery of Mar to hepatocytes and attenuated MTX-induced acute and chronic liver injury, possibly through the regulation of multiple signaling pathways. These findings support the potential of this nanocarrier-based strategy for the treatment of MTX-associated liver injury.",
+      "journal": "BMC Pharmacol Toxicol",
+      "date": "2026-09-22",
+      "authors": [
+        "Yang L",
+        "Haihua C",
+        "Wang Y",
+        "Qian J",
+        "Liu Y",
+        "Zhou S",
+        "Kai Q",
+        "Wang X",
+        "Huang S"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1186/s40360-026-01231-y",
+      "journal_tier": 3,
+      "impact": 2.7,
+      "section": "onko",
+      "score": 35.0,
+      "score_parts": {
+        "journal": 35,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43181057",
+      "title": "A Candidate Delivery System for Passive Targeting to Tumor: I. Development, Optimization and Stability of Chitosan Nanoparticles.",
+      "abstract": "OBJECTIVE: This study aimed to develop chitosan-tripolyphosphate nanoparticles as a pharmaceutical delivery system by ionic gelation method and optimize the formulation by changing the chitosan/tripolyphosphate mass ratio and stirring speed and to investigate the weekly dispersion stability of the nanoparticles. SIGNIFICANCE: The most significant factor limiting success in cancer treatment is the lack of selectivity of anticancer agents against cancerous cells. Therefore, targeted approaches are needed in cancer treatment. In this study, chitosan nanoparticles were developed as a carrier system with the potential to both protect anticancer agents against biological barriers and passively target them to cancerous cells. METHODS: Optimization of nanoparticles and monitoring of dispersion stability were performed by measuring particle size, polydispersity index and zeta potential. FT-IR spectra and SEM images were also taken to confirm the formation of nanoparticles. RESULTS: Monodisperse particles with a size of 176 to 225 nm and a zeta potential between +29 and +34 mV were obtained at different chitosan/tripolyphosphate mass ratios. When the stirring speed was increased, the size decreased. The optimal storage temperature for nanoparticle dispersions was 5 °C and the optimal chitosan/tripolyphosphate ratio for the chitosan used was [5.0:1]. FT-IR measurements and SEM images confirmed the formation of nanoparticles. CONCLUSIONS: Considering their particle size and zeta potential, the developed nanoparticles have the potential to be used as a delivery system that can passively target tumor cells.",
+      "journal": "Drug Dev Ind Pharm",
+      "date": "2026-12-13",
+      "authors": [
+        "Sahin G",
+        "Saleem I",
+        "Yildiz Pekoz A"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1080/03639045.2026.2770214",
+      "journal_tier": 3,
+      "impact": 2.9,
+      "section": "onko",
+      "score": 35.0,
+      "score_parts": {
+        "journal": 35,
+        "pubtype": 0,
         "recency": 0.0
       },
       "tier": 3,
@@ -2137,39 +2760,6 @@
       "abstract_tr": ""
     },
     {
-      "pmid": "43177763",
-      "title": "Acute Kidney Injury and 60-Day Mortality Outcomes in Patients Treated With Vancomycin for Methicillin-Resistant Staphylococcus aureus Bloodstream Infections.",
-      "abstract": "BACKGROUND: Vancomycin remains the cornerstone of therapy for methicillin-resistant Staphylococcus aureus (MRSA) bloodstream infections. However, its use is frequently complicated by acute kidney injury (AKI). The clinical impact of AKI on outcomes in patients receiving vancomycin remains unclear. The objective of this analysis was to evaluate the association between AKI and 60-day mortality outcomes among vancomycin-treated patients with MRSA bloodstream infections. METHODS: We performed a secondary analysis of the PROVIDE prospective multicenter cohort of hospitalized adults with MRSA bloodstream infections. Eligible patients had a baseline serum creatinine (SCR) available with creatinine clearance ≥ 30 mL/min and at least one follow-up SCR measurement during or within 48 hours after vancomycin therapy. AKI was defined using Kidney Disease: Improving Global Outcomes (KDIGO) stage 1 and Risk, Injury, Failure, Loss, End-stage kidney disease (RIFLE) Risk criteria. Outcomes were 60-day all-cause mortality and the composite of 60-day mortality or discharge to hospice. RESULTS: Among 230 patients, the incidence of AKI was 31.7% using KDIGO criteria and 23.9% using RIFLE criteria. After multivariable adjustment, KDIGO-defined AKI was independently associated with a 16.1-percentage-point increase in 60-day mortality (adjusted absolute risk difference [aRD], +16.1 percentage points; 95% confidence interval [CI], +6.0 to +27.0), corresponding to six patients with AKI per one 60-day mortality outcome difference (95% CI, 4-17). RIFLE-defined AKI was similarly associated with increased 60-day mortality (aRD, +11.8 percentage points; 95% CI, +2.3 to +23.2), corresponding to eight patients with AKI per one 60-day mortality outcome difference (95% CI, 4-43). CONCLUSIONS: Among patients with MRSA bacteremia receiving vancomycin, AKI was associated with increased 60-day mortality. Although causality cannot be established, the consistency and magnitude of these associations support the clinical relevance of AKI.",
-      "journal": "Pharmacotherapy",
-      "date": "2027-01",
-      "authors": [
-        "Lodise TP",
-        "Karimi K",
-        "Scheetz M",
-        "Carreno JJ",
-        "Evans S",
-        "Chambers H",
-        "Fowler V",
-        "Holland TL",
-        "Antibacterial Resistance Leadership Group"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1002/phar.70224",
-      "journal_tier": 3,
-      "impact": 3.0,
-      "section": "antimikrobiyal",
-      "score": 35.0,
-      "score_parts": {
-        "journal": 35,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
       "pmid": "43180476",
       "title": "Comment on Adverse Drug Reactions Associated With Longer All-Oral MDR/XDR-TB Regimens: Prospective Pharmacovigilance Evidence From a High-Burden Tertiary Care Setting in North India.",
       "abstract": "",
@@ -2190,6 +2780,65 @@
       "score_parts": {
         "journal": 35,
         "pubtype": -30,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43181411",
+      "title": "Corrigendum to \"Sini San ameliorates CCl4-induced liver fibrosis in mice by inhibiting AKT-mediated hepatocyte apoptosis\" [J. Ethnopharmacol. 303, (2023), 115965].",
+      "abstract": "",
+      "journal": "J Ethnopharmacol",
+      "date": "2026-12-13",
+      "authors": [
+        "Jiang M",
+        "Huang C",
+        "Wu Q",
+        "Su Y",
+        "Wang X",
+        "Xuan Z",
+        "Wang Y",
+        "Xu F",
+        "Ge C"
+      ],
+      "pubtypes": [
+        "Published Erratum"
+      ],
+      "doi": "10.1016/j.jep.2026.122701",
+      "journal_tier": 2,
+      "impact": 5.4,
+      "section": "onko",
+      "score": -40.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": -100,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43181410",
+      "title": "Corrigendum to \"From DNA-encoded library (DEL) screening to in vivo validation: LILRB4 (ILT3)-targeted small molecules reprograms myeloid immune suppression\" [ Biomed. Pharmacother. 201 (2026), 119740].",
+      "abstract": "",
+      "journal": "Biomed Pharmacother",
+      "date": "2026-12-13",
+      "authors": [
+        "Abdel-Rahman SA",
+        "Gabr MT"
+      ],
+      "pubtypes": [
+        "Published Erratum"
+      ],
+      "doi": "10.1016/j.biopha.2026.120114",
+      "journal_tier": 2,
+      "impact": 6.5,
+      "section": "immuno",
+      "score": -40.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": -100,
         "recency": 0.0
       },
       "tier": 3,
