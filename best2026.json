@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T01:07:52+00:00",
+  "updated": "2026-12-16T02:06:51+00:00",
   "year": 2026,
   "count": 60,
   "criteria": "Etki faktörü (sonra etki skoru) sıralı",
@@ -1515,107 +1515,76 @@
       "abstract_tr": ""
     },
     {
-      "pmid": "42768084",
-      "title": "Two trials or not two trials? That should not be the question.",
+      "pmid": "43187743",
+      "title": "Psychedelics step up to regulators.",
       "abstract": "",
       "journal": "Nat Rev Drug Discov",
-      "date": "2026-09-21",
+      "date": "2026-12-14",
       "authors": [
-        "Arlett P",
-        "Thirstrup S",
-        "Day F",
-        "Burgos JG",
-        "Mbaeliachi N",
-        "Foggi P",
-        "Roes K",
-        "Cooke E",
-        "Sepodes B"
+        "Kingwell K"
       ],
       "pubtypes": [
-        "Letter"
+        "News"
       ],
-      "doi": "10.1038/s41573-026-01537-w",
+      "doi": "10.1038/d41573-026-00198-z",
       "journal_tier": 1,
       "impact": 60.8,
       "section": "diger",
-      "score": 70.0,
+      "score": 100.0,
       "score_parts": {
         "journal": 100,
-        "pubtype": -30,
+        "pubtype": 0,
         "recency": 0.0
       },
-      "tier": 3,
+      "tier": 2,
       "abstract_tr": ""
     },
     {
-      "pmid": "43026294",
-      "title": "From hope to adoption: an industry perspective on the maturation of new approach methodologies.",
+      "pmid": "43187742",
+      "title": "A living history of the pharmaceutical industry.",
       "abstract": "",
       "journal": "Nat Rev Drug Discov",
-      "date": "2026-11-13",
+      "date": "2026-12-14",
       "authors": [
-        "Royer L",
-        "Rytved KA",
-        "Babinet L",
-        "Beilmann M",
-        "Boonen H",
-        "Couvreur N",
-        "Damme K",
-        "De Smedt A",
-        "Doherty A",
-        "Kustermann S",
-        "Mazelin-Winum L",
-        "Mow T",
-        "Oinonen T",
-        "Steger-Hartmann T",
-        "Tilmant K",
-        "Vicart A",
-        "Weber S",
-        "Lyon J",
-        "Hewitt P",
-        "Valentin JP"
+        "Mullard A"
       ],
       "pubtypes": [
-        "Letter"
+        "News"
       ],
-      "doi": "10.1038/s41573-026-01583-4",
+      "doi": "10.1038/d41573-026-00197-0",
       "journal_tier": 1,
       "impact": 60.8,
       "section": "diger",
-      "score": 70.0,
+      "score": 100.0,
       "score_parts": {
         "journal": 100,
-        "pubtype": -30,
+        "pubtype": 0,
         "recency": 0.0
       },
-      "tier": 3,
+      "tier": 2,
       "abstract_tr": ""
     },
     {
-      "pmid": "43073649",
-      "title": "Formalizing combination therapy for resistant bacterial infections.",
+      "pmid": "43187741",
+      "title": "Expanding the therapeutic landscape.",
       "abstract": "",
       "journal": "Nat Rev Drug Discov",
-      "date": "2026-11-23",
-      "authors": [
-        "Rangarajan R",
-        "Chopra S",
-        "Silver LL"
-      ],
+      "date": "2026-12-14",
+      "authors": [],
       "pubtypes": [
-        "Letter"
+        "News"
       ],
-      "doi": "10.1038/s41573-026-01575-4",
+      "doi": "10.1038/d41573-026-00195-2",
       "journal_tier": 1,
       "impact": 60.8,
-      "section": "antimikrobiyal",
-      "score": 70.0,
+      "section": "diger",
+      "score": 100.0,
       "score_parts": {
         "journal": 100,
-        "pubtype": -30,
+        "pubtype": 0,
         "recency": 0.0
       },
-      "tier": 3,
+      "tier": 2,
       "abstract_tr": ""
     }
   ]
