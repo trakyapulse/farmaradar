@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-20T11:52:09+00:00",
+  "updated": "2026-12-21T14:43:30+00:00",
   "window_days": 1,
   "datetype": "edat",
-  "count": 63,
-  "tier1_count": 5,
+  "count": 77,
+  "tier1_count": 3,
   "source": "PubMed (NCBI E-utilities)",
   "articles": [
     {
@@ -103,64 +103,40 @@
       "abstract_tr": ""
     },
     {
-      "pmid": "43212719",
-      "title": "Cancer therapy-related cardiotoxicity: from molecular mechanisms to clinical surveillance and prevention.",
-      "abstract": "Advances in cancer therapy have substantially improved patient survival, but cardiovascular (CV) complications have emerged as a major cause of morbidity and mortality among cancer survivors. Cancer therapy-related cardiotoxicity encompasses a broad spectrum of conditions, including myocardial dysfunction, acute and chronic heart failure, myocarditis, arrhythmias and vascular disease. This review summarises the current understanding of epidemiology, molecular mechanisms and clinical manifestations of cardiotoxicity associated with both conventional and emerging cancer therapies. This review highlights key mechanistic pathways, including mitochondrial dysfunction, oxidative stress, impaired cardiomyocyte survival signalling, immune-mediated injury and endothelial dysfunction. In addition, we discuss current strategies for early detection, including circulating biomarkers, advanced imaging techniques and emerging translational models, such as human-induced pluripotent stem cell-derived cardiomyocytes and engineered cardiac tissues, for preclinical safety assessment and potential treatment approaches. Improved mechanistic insights and early-detection strategies will be essential to minimise cardiovascular complications and optimise long-term outcomes for patients with cancer and survivors.",
-      "journal": "Br J Pharmacol",
-      "date": "2026-12-18",
+      "pmid": "43217973",
+      "title": "Targeting a RUNX2-Associated Fibro-Osseous State Identifies Miglitol as a Repurposing Candidate for Dermal Fibrosis.",
+      "abstract": "Keloids are sustained by persistent, disease-enriched fibroblast states, yet whether these states can guide pharmacological intervention remains largely unexplored. We previously identified a fibro-osseous state in keloids characterized by RUNX2-positive fibroblasts and deposition of bone- and cartilage-associated matrix. Here, we asked whether this developmentally rewired fibroblast state could provide a disease-informed entry point for therapeutic intervention. Donor-level transcriptomic and candidate-regulator analyses identified co-enrichment of extracellular matrix (ECM) and skeletal-development programs in keloid fibroblasts and prioritized RUNX2 as a candidate regulator. Virtual RUNX2 knockout predicted shifts of selected disease-associated genes toward the normal reference, and siRNA-mediated RUNX2 knockdown reduced representative ECM and skeletal-development transcripts in primary keloid fibroblasts. Guided by these findings, structure-based screening of a natural-compound library prioritized candidate modulators of the RUNX2-DNA interface. Among the resulting compounds, miglitol emerged as the most pharmacologically coherent candidate, combining RUNX2-associated target-stability evidence with the broadest antifibrotic response after topical administration in bleomycin-induced dermal fibrosis. Miglitol reduced dermal thickening, collagen accumulation and organization, glycosaminoglycan-rich matrix and RUNX2+ cells. Molecular-dynamics analyses further supported a stable model of the miglitol-bound RUNX2-DNA complex and implicated Lys218 and Asp222 as potential interaction determinants. Together, these findings establish the keloid fibro-osseous state as a pharmacologically tractable disease program and identify miglitol, a clinically used α-glucosidase inhibitor, as a repurposing candidate for topical antifibrotic therapy. More broadly, our study illustrates how disease-state-guided pharmacology can convert pathological fibroblast heterogeneity into therapeutic opportunity.",
+      "journal": "Pharmacol Res",
+      "date": "2026-12-20",
       "authors": [
-        "El-Battrawy I",
-        "Abdellatif M",
-        "Akin I",
-        "Paneni F",
-        "Hamdani N"
+        "Wang J",
+        "Liang J",
+        "Zhao L",
+        "Wang Z",
+        "Ding W",
+        "Liu X",
+        "Deng S",
+        "Zhenyao XU",
+        "Sun Y",
+        "Chen R",
+        "Sun Y",
+        "Wang H",
+        "Lou F"
       ],
       "pubtypes": [
-        "Journal Article",
-        "Review"
+        "Journal Article"
       ],
-      "doi": "10.1111/bph.70787",
+      "doi": "10.1016/j.phrs.2026.109852",
       "journal_tier": 1,
-      "impact": 6.8,
-      "section": "kardiyometabolik",
-      "score": 110.0,
+      "impact": 9.1,
+      "section": "diger",
+      "score": 100.0,
       "score_parts": {
         "journal": 100,
-        "pubtype": 10,
+        "pubtype": 0,
         "recency": 0.0
       },
-      "tier": 1,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43212708",
-      "title": "Targeting immune checkpoint molecules for the immunotherapy of cardiovascular disease.",
-      "abstract": "Immune checkpoint molecules are key regulators of adaptive immunity and have revolutionized anticancer therapy through the clinical success of immune checkpoint inhibitors (ICIs). However, the cardiovascular adverse effects observed with ICIs highlight the fundamental role of co-inhibitory and co-stimulatory checkpoint pathways in maintaining cardiac and vascular immune homeostasis. Preclinical and clinical data demonstrate that inhibition of co-inhibitory pathways such as PD-1/PD-L1 and CTLA-4 accelerates atherosclerosis, increases myocardial inflammation and predisposes to heart failure development, and potentially to cardiac allograft rejection. Conversely, stimulation of co-inhibitory signalling or blockade of co-stimulatory pathways (e.g. CD28-CD80/86 or CD40-CD40L signalling) attenuates atherosclerosis development and plaque inflammation, which limits adverse postinfarction remodelling, improves cardiac function in pressure-overload heart failure models and prolongs cardiac allograft survival. Clinically used immunosuppressive agents, such as abatacept and belatacept, provide proof-of-concept that checkpoint modulation can be translated into clinical therapy, while other strategies involving immune checkpoint signalling are currently under development to target cardiovascular inflammation. Overall, immune checkpoint pathways represent a bidirectional immunopharmacological axis in cardiovascular disease. Selective modulation shows either mechanisms of cardiotoxicity or offers novel therapeutic opportunities. A deeper mechanistic understanding and optimized disease-specific targeting strategies will be essential to harness immune checkpoint modulation as a next-generation immunotherapy for cardiovascular diseases. In this review, we evaluate current evidence on the therapeutic potential of immune checkpoint modulation in cardiovascular diseases, including atherosclerosis, myocardial infarction, heart failure and cardiac allograft rejection.",
-      "journal": "Br J Pharmacol",
-      "date": "2026-12-18",
-      "authors": [
-        "Gergely TG",
-        "Drobni ZD",
-        "Meijers WC",
-        "Nikolaou PE",
-        "Ferdinandy P",
-        "Varga ZV"
-      ],
-      "pubtypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "doi": "10.1111/bph.70776",
-      "journal_tier": 1,
-      "impact": 6.8,
-      "section": "kardiyometabolik",
-      "score": 110.0,
-      "score_parts": {
-        "journal": 100,
-        "pubtype": 10,
-        "recency": 0.0
-      },
-      "tier": 1,
+      "tier": 2,
       "abstract_tr": ""
     },
     {
@@ -436,34 +412,97 @@
       "abstract_tr": ""
     },
     {
-      "pmid": "43213229",
-      "title": "Betaine, a beneficial exercise mimetic, protects against ischaemic/reperfusion-induced cardiac arrhythmia in diabetic rats via NOS1-dependent mechanisms.",
-      "abstract": "BACKGROUND AND PURPOSE: Sudden cardiac death (SCD) following myocardial ischaemia/reperfusion (I/R) remains a major cause of mortality in diabetic patients. Exercise confers cardioprotection partly through circulating exerkines. Betaine, an exercise mimetic that increases with physical activity, has been linked to metabolic and cardiovascular benefits. EXPERIMENTAL APPROACH: Streptozotocin-induced diabetic rats were pretreated with betaine (200 mg kg-1) and subjected to myocardial I/R (5 min left main coronary occlusion/20-min reperfusion). Ventricular arrhythmias and SCD were assessed by electrocardiogram (ECG). Calcium handling was examined using optical mapping. Network pharmacology was applied to identify candidate targets, followed by molecular docking and molecular dynamics simulations to evaluate betaine-NOS1 interactions. Myocardial NOS1 expression was determined by western blotting and immunohistochemistry. To test the mechanism of action, the selective NOS1 inhibitor 7-nitroindazole was co-administered. KEY RESULTS: Exercise significantly increased betaine levels in kidney and plasma in nondiabetic rats. In diabetic rats, betaine pretreatment did not alter baseline electrocardiographic parameters but markedly suppressed reperfusion-triggered ventricular arrhythmias and prevented SCD. Network pharmacology identified NOS1 as a central hub gene. Experimentally, betaine reversed I/R-induced down-regulation of myocardial NOS1 protein. Optical mapping showed that betaine restored calcium transient duration (CaD90), reduced regional CaD90 dispersion and decreased beat-to-beat calcium transient heterogeneity. Importantly, 7-nitroindazole prevented betaine-mediated antiarrhythmic protection and eliminated its beneficial effects on calcium transient kinetics and restitution. CONCLUSIONS AND IMPLICATIONS: Betaine protects diabetic hearts from I/R-induced lethal ventricular arrhythmias through an NOS1-dependent mechanism associated with stabilised calcium handling, supporting its potential as a therapeutic strategy for diabetic patients at high SCD risk.",
-      "journal": "Br J Pharmacol",
-      "date": "2026-12-18",
+      "pmid": "43219793",
+      "title": "Exploring the pharmacokinetics of novel drugs to TREAT schizophrenia and bipolar I disorder.",
+      "abstract": "INTRODUCTION: This review provides a comprehensive and critical appraisal of the pharmacokinetic (PK) characteristics of recently approved and late-stage investigational drugs for schizophrenia and bipolar I disorder (BD-I). The following drugs were included: lumateperone, xanomeline-trospium, milsaperidone, ulotaront, evenamide, brilaroxazine, roluperidone, azetukalner, and pramipexole. AREAS COVERED: Articles were obtained from PubMed®, Web of Science, SCOPUS, and Google Scholar searches performed for each of the included medications. In addition to different pharmacodynamic mechanisms, these novel medications to treat schizophrenia and BD-I exhibit heterogeneous absorption, distribution, metabolism, and elimination profiles, with implications for dosing, tolerability, drug-drug interactions (DDIs), and use in specific patient populations. Understanding these characteristics is essential for translating pharmacological innovation into individualized treatment. EXPERT OPINION: Further PK studies are needed to characterize DDIs, exposure-response relationships, and variability in special populations. Integrating pharmacogenetics, therapeutic drug monitoring, and model-informed approaches may improve individualized dosing and optimize the clinical use of these novel treatments.",
+      "journal": "Expert Opin Drug Metab Toxicol",
+      "date": "2026-12-21",
       "authors": [
-        "Wei S",
-        "Sun H",
-        "Xiao J",
-        "Wang T",
-        "Kang Y",
-        "Liao R",
-        "Hu Z"
+        "Spina E",
+        "Cicala G",
+        "de Leon J",
+        "Barbieri MA"
       ],
       "pubtypes": [
-        "Journal Article"
+        "Journal Article",
+        "Review"
       ],
-      "doi": "10.1111/bph.70782",
-      "journal_tier": 1,
-      "impact": 6.8,
-      "section": "kardiyometabolik",
-      "score": 100.0,
+      "doi": "10.1080/17425255.2026.2783847",
+      "journal_tier": 2,
+      "impact": 4.0,
+      "section": "klinik",
+      "score": 72.0,
       "score_parts": {
-        "journal": 100,
-        "pubtype": 0,
+        "journal": 60,
+        "pubtype": 10,
+        "recency": 2.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43219213",
+      "title": "Vepdegestrant (ARV-471), the first approved PROTAC: technology and clinical assessment.",
+      "abstract": "INTRODUCTION: Vepdegestrant, approved by the US FDA on 1 May 2026 for ESR1-mutated, ER+/HER2- advanced breast cancer, is the first PROTAC (proteolysis-targeting chimera) to reach the market. PROTACs are heterobifunctional molecules that recruit an E3 ubiquitin ligase to a target protein, triggering its ubiquitination and proteasomal degradation rather than simply blocking it. This review examines vepdegestrant from a drug-delivery perspective, as oral administration of a beyond-rule-of-five molecule poses distinctive formulation challenges. AREAS COVERED: Based on a PubMed literature search conducted in October 2026 and on data from the VERITAC phase 1/2 and VERITAC-2 phase 3 studies, this review covers vepdegestrant chemistry, event-driven pharmacodynamics, oral pharmacokinetics, the spray-dried dispersion formulation, clinical efficacy and safety, regulatory status, and the wider PROTAC pipeline. VERITAC-2 showed a significant progression-free survival benefit versus fulvestrant in ESR1-mutant patients (5.0 vs 2.1 months; HR 0.57) but not overall. EXPERT OPINION: Vepdegestrant provides delivery and pharmacodynamic proof of concept: a ≈724 g/mol oral degrader can reach exposures sufficient to drive catalytic ER degradation in patients. Clinical efficacy, however, was shown only in ESR1-mutant disease, so this is not yet validation of broad clinical benefit. Progress will depend on improved permeability, tissue-targeted delivery, and companion diagnostics.",
+      "journal": "Expert Opin Drug Deliv",
+      "date": "2026-12-20",
+      "authors": [
+        "Peinoit A",
+        "Mathiot L",
+        "Frenel JS",
+        "Robert M",
+        "Quintin J",
+        "Patsouris A",
+        "Campone M"
+      ],
+      "pubtypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "doi": "10.1080/17425247.2026.2778215",
+      "journal_tier": 2,
+      "impact": 5.0,
+      "section": "klinik",
+      "score": 70.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 10,
         "recency": 0.0
       },
-      "tier": 2,
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43218035",
+      "title": "Ethnomedicines and plant-derived interventions in hypoxia-induced neuroinflammation: a critical appraisal of the HIF-1α-associated NLRP3 inflammasome network.",
+      "abstract": "ETHNOPHARMACOLOGICAL RELEVANCE: Researchers have investigated ethnomedicines and plant-derived interventions for hypoxic and ischemic brain injury. Their dependence on hypoxia-inducible factor-1α (HIF-1α)-associated regulation of the NOD-like receptor family pyrin domain-containing 3 (NLRP3) inflammasome remains uncertain. AIM OF THE REVIEW: This review assessed the effects of ethnomedicines and plant-derived interventions in hypoxic or ischemic brain models and examined how strongly the evidence links those effects to HIF signaling and the NLRP3 inflammasome. MATERIALS AND METHODS: We searched PubMed, Web of Science Core Collection and China National Knowledge Infrastructure (CNKI) through October 2026. The predefined searches yielded 884 records, with 581 unique records remaining after deduplication. This structured narrative appraisal examined experimental models, pathway interventions, cell specificity and translation. We assessed evidence strength (Levels I-IV) separately from mechanistic topology. RESULTS: In mice exposed to hypobaric hypoxia, salidroside pretreatment reduced hippocampal inflammasome markers. Pharmacological evidence for HIF involvement came from a separate study in rats treated after cerebral reperfusion. Jie-Du-Huo-Xue Decoction reduced pyroptosis-related responses in rat models of cerebral ischemia/reperfusion. Across the mechanistic studies, HIF manipulation could enhance or restrain NLRP3-related responses depending on the experimental setting. Direct HIF-1α-dependent transcription of NLRP3 remains unresolved in the brain models reviewed. Evidence for brain exposure and pathway engagement in humans is limited. CONCLUSIONS: The evidence supports effects of specific preparations in defined experimental settings. Establishing their relevance to treatment requires tests of pathway dependence, measurements of brain exposure and clinical studies of well-characterized preparations.",
+      "journal": "J Ethnopharmacol",
+      "date": "2026-12-20",
+      "authors": [
+        "Li FF",
+        "Cheng ZF",
+        "Zhang YJ",
+        "Gao R",
+        "Wang XR",
+        "Wang CB",
+        "Zheng YD",
+        "Yang JL"
+      ],
+      "pubtypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "doi": "10.1016/j.jep.2026.122826",
+      "journal_tier": 2,
+      "impact": 5.4,
+      "section": "immuno",
+      "score": 70.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 10,
+        "recency": 0.0
+      },
+      "tier": 3,
       "abstract_tr": ""
     },
     {
@@ -484,11 +523,11 @@
       "journal_tier": 2,
       "impact": 4.0,
       "section": "klinik",
-      "score": 72.0,
+      "score": 70.0,
       "score_parts": {
         "journal": 60,
         "pubtype": 10,
-        "recency": 2.0
+        "recency": 0.0
       },
       "tier": 3,
       "abstract_tr": ""
@@ -688,6 +727,287 @@
       "score_parts": {
         "journal": 60,
         "pubtype": 10,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43218139",
+      "title": "Advancing precision chelation: Exposure-guided deferasirox therapy in transfusion-dependent thalassaemia.",
+      "abstract": "AIMS: Deferasirox, an oral iron chelator critical for patients with transfusion-dependent thalassaemia (TDT), has marked interindividual variability in systemic exposure. Understanding the determinants and implications of this variability is an unmet need; however, providers empirically split once-daily dosing into twice-daily dosing to improve tolerability. This study aimed to characterize determinants of exposure variability and inform individualized dosing strategies. METHODS: A prospective, observational population pharmacokinetic study with exploratory exposure-response analysis was carried out in 50 paediatric and adult patients with TDT receiving deferasirox under routine care. Sparse plasma concentrations were analysed using nonlinear mixed-effects modelling. Adherence, transfusion volume, concomitant chelation and dosing history were also recorded. RESULTS: A two-compartment model adequately described deferasirox pharmacokinetics. Apparent clearance (CL/F) exhibited between-subject variability (BSV) of 63.5% CV in the base model, which decreased to 49.9% following allometric scaling. No demographic, renal, hepatic or genetic factor evaluated explained the residual variability. Although AUC0-24 h did not differ between once- and twice-daily dosing (p = 0.35), Cmax was lower with twice-daily administration (p = 0.037). In an exploratory analysis not powered to establish a therapeutic target, logistic regression identified an AUC0-24 h of 553 h·mg/L (bootstrap 95% CI 401-703) corresponding to a 50% predicted probability of response, with modest discrimination (ROC area 0.77, 95% CI 0.64-0.90); model-predicted doses to reach this benchmark fell within or below the approved range. CONCLUSIONS: The persistence of approximately 50% BSV in clearance after allometric scaling, unexplained by the covariates evaluated, supports prospective evaluation of therapeutic drug monitoring for individualized dose optimization. CLINICAL TRIAL REGISTRATION: Not applicable. This was a prospective observational study and did not require trial registration.",
+      "journal": "Br J Clin Pharmacol",
+      "date": "2026-12-20",
+      "authors": [
+        "Nagar A",
+        "Li J",
+        "Patel C",
+        "Shastri V",
+        "Lal A",
+        "Long-Boyle J",
+        "Lamba J",
+        "Vichinsky EP",
+        "Dunn A",
+        "Usac FR",
+        "Winger BA"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/bcp.70962",
+      "journal_tier": 2,
+      "impact": 3.5,
+      "section": "klinik",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43218133",
+      "title": "XXXIII Congreso de la Sociedad Española de Farmacología Clínica (SEFC), 21-23 Octubre 2026, Madrid.",
+      "abstract": "",
+      "journal": "Basic Clin Pharmacol Toxicol",
+      "date": "2026-12",
+      "authors": [],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1111/bcpt.70314",
+      "journal_tier": 2,
+      "impact": 2.9,
+      "section": "diger",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43218074",
+      "title": "Co-evolution of regulatory paradigms in drug development and approval: From pre-authorisation certainty to lifecycle management of uncertainty.",
+      "abstract": "",
+      "journal": "Br J Clin Pharmacol",
+      "date": "2026-12-20",
+      "authors": [
+        "Costa E",
+        "Leufkens HGM"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/bcp.70982",
+      "journal_tier": 2,
+      "impact": 3.5,
+      "section": "diger",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43218036",
+      "title": "Baicalein ameliorates IBS-D via the intestinal PPARγ-LXRα/β-AREG axis to maintain epithelial homeostasis.",
+      "abstract": "ETHNOPHARMACOLOGICAL RELEVANCE: Scutellaria baicalensis Georgi (family Lamiaceae), commonly known as Huang Qin, is a medicinal herb whose dried root has been traditionally used in traditional Chinese medicine for clearing heat and drying dampness, purging fire and detoxification, and for treating damp-heat dysentery, diarrhea and other intestinal disorders. Baicalein, a major bioactive flavonoid in S. baicalensis, has demonstrated therapeutic efficacy in preclinical models of diarrhea-predominant irritable bowel syndrome (IBS-D). However, the precise mechanism by which baicalein acts on the intestinal epithelium remains incompletely characterized, and its low oral bioavailability suggests that its therapeutic effects may involve local actions within the intestinal tract. These considerations provide the ethnopharmacological rationale for investigating baicalein as an intestinal epithelial targeting agent in IBS-D. AIM OF THE STUDY: This study aimed to determine whether baicalein ameliorates IBS-D from a novel perspective by directly targeting intestinal epithelial PPARγ to remodel epithelial homeostasis and restore barrier integrity, and to define the mechanisms responsible. MATERIALS AND METHODS: Therapeutic effects were evaluated in an IBS-D rat model through behavioral tests, histopathological examination, and in vivo intestinal permeability assays. Untargeted metabolomics and metagenomics were performed to profile systemic metabolic and gut microbial alterations. A mouse colonic organoid model of IBS-D was innovatively established to assess the direct regulation of epithelial proliferation, apoptosis, and barrier function by baicalein. Molecular docking, luciferase reporter assays, cellular thermal shift assay (CETSA) and drug affinity responsive target stability (DARTS) were employed to validate PPARγ as a direct binding target; RT-qPCR and Western blotting were used to decipher the downstream repair mechanisms. RESULTS: Baicalein significantly alleviated diarrheal symptoms, visceral hypersensitivity, and comorbid depressive-like behaviors in IBS-D rats, while restoring colonic barrier integrity, reducing epithelial permeability, and reversing gut microbiota dysbiosis and metabolic disturbances. Mechanistically, baicalein directly bound to and activated intestinal PPARγ, which in turn initiated the LXRα/β-AREG axis. The secreted AREG engaged EGFR and induced its phosphorylation, promoting epithelial proliferation and suppressing apoptosis. CONCLUSIONS: These findings demonstrate that baicalein ameliorates IBS-D by activating the intestinal PPARγ-LXRα/β-AREG pathway to maintain epithelial homeostasis, providing a modern pharmacological rationale for the traditional use of S. baicalensis in treating diarrhea-related disorders.",
+      "journal": "J Ethnopharmacol",
+      "date": "2026-12-20",
+      "authors": [
+        "Ji HY",
+        "Wang R",
+        "Ding C",
+        "Du K",
+        "Liu X",
+        "Diao J",
+        "Zhang W",
+        "Ma X",
+        "Du Y",
+        "Zhao Y"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.jep.2026.122827",
+      "journal_tier": 2,
+      "impact": 5.4,
+      "section": "onko",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43218034",
+      "title": "Sagacious Confucius' Pillow Elixir ameliorates cognitive impairment by regulating NLRP3 through the autophagy and ubiquitin-proteasome pathways.",
+      "abstract": "ETHNOPHARMACOLOGICAL RELEVANCE: In traditional Chinese medicine, mild cognitive impairment (MCI) is commonly associated with the accumulation of phlegm-turbidity, kidney deficiency, and disturbance of the mind. Sagacious Confucius' Pillow Elixir (SCPE) is a traditional Chinese medicinal formula documented in ancient Chinese medical texts that comprises four medicinal ingredients in equal proportions: Yuanzhi (Polygala tenuifolia Willd.), Shichangpu (Acorus tatarinowii Schott), Guijia (Testudinis Carapax et Plastrum), and Longgu (Os Draconis). Traditionally, SCPE is believed to tonify the kidney, resolve phlegm-turbidity, and calm the mind and has been used primarily to treat forgetfulness. In clinical practice, SCPE has been used as an adjunctive treatment for MCI. However, the precise pharmacological mechanisms underlying its therapeutic effects on MCI remain poorly understood. PURPOSE: This study aimed to elucidate the mechanisms by which SCPE exerts its therapeutic effects on MCI by inhibiting NLRP3 inflammasome-driven pyroptosis via the autophagy-ubiquitin-proteasome pathway. METHODS: Previous studies demonstrated that SCPE at 4.6 g/kg/day was effective in SAMP8 mice. SAMP8 mice were used as an animal model of MCI, with selected groups receiving stereotaxic intracerebral injections of an adeno-associated virus overexpressing Nlrp3. SAMR1 mice served as controls. SCPE was administered for 28 days. Behavioral performance was assessed using nesting, novel object recognition, and Y-maze tests, while hippocampal injury was evaluated through histological, immunofluorescence, and ultrastructural examinations. High-performance liquid chromatography coupled with high-resolution mass spectrometry was employed to characterize the chemical profile of SCPE. In vitro, SH-SY5Y cells treated with lipopolysaccharide, nigericin, and VX-765 and 293T cells expressing wild-type or K496R-mutant NLRP3 were used to investigate cellular injury and NLRP3 regulation following pharmacological modulation of autophagy and proteasomal inhibition. Changes in NLRP3 and proteins associated with autophagy and ubiquitination were analyzed using Western blotting, co-immunoprecipitation, and cycloheximide chase assays. RESULTS: Chemical profiling yielded 89 putatively annotated compounds, including tenuifolin and β-asarone. SCPE attenuated neuronal death in the hippocampal CA1 and CA3 regions of SAMP8 mice and enhanced autophagic and ubiquitin-proteasome-mediated degradation. Mechanistically, SCPE reduced the protein levels of NLRP3, a key component of the NLRP3 inflammasome, through autophagy- and ubiquitin-proteasome-dependent mechanisms. SCPE promoted autophagy in neuronal cells, at least in part, by inhibiting the PI3K/AKT/mTOR signaling pathway. In the 293T overexpression system, the K496R mutation attenuated the SCPE-induced reduction in NLRP3 protein levels, enhancement of the NLRP3-CBL-B interaction, and increase in NLRP3-associated K48-linked ubiquitination, suggesting that K496 contributes to SCPE-mediated regulation of NLRP3 in this cellular system. Furthermore, the autophagy and ubiquitin-proteasome pathways exhibited potentially complementary and compensatory effects, possibly mediated by p62. Together, these pathways may constitute a coordinated degradation system that maintains neuronal homeostasis. CONCLUSION: Overall, SCPE modestly ameliorated cognitive impairment in SAMP8 mice. Mechanistically, SCPE reduced NLRP3 protein levels through the autophagy and ubiquitin-proteasome pathways, thereby suppressing NLRP3 inflammasome activation and attenuating neuronal death. These findings suggest that SCPE is a potential therapeutic candidate for MCI.",
+      "journal": "J Ethnopharmacol",
+      "date": "2026-12-20",
+      "authors": [
+        "Li S",
+        "Song M",
+        "Hao Z",
+        "Bu Y",
+        "Li W",
+        "Zhao Z",
+        "Chen J"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.jep.2026.122835",
+      "journal_tier": 2,
+      "impact": 5.4,
+      "section": "immuno",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43217983",
+      "title": "FAPα-positive cancer-associated fibroblasts promote tumor progression and docetaxel resistance by inhibiting ferroptosis and apoptosis via the IL-6/STAT3 axis in triple-negative breast cancer.",
+      "abstract": "Cancer-associated fibroblasts (CAFs) play critical roles in promoting tumor growth, metastasis, and chemoresistance in triple-negative breast cancer (TNBC). CAFs are highly heterogeneous and plastic within the tumor microenvironment, and their crosstalk with tumor cells may provide a promising therapeutic opportunity. However, the mechanisms by which specific CAF subsets drive TNBC progression and docetaxel (DTX) resistance remain largely unclear. In this study, we identified fibroblast activation protein-α-positive CAFs (FAPα⁺ CAFs) as a distinct CAF subpopulation using single-cell sequencing datasets and found that FAPα⁺ CAFs are enriched in TNBC-derived activated CAFs and localized to a late CAF-like pseudotime state. Clinical analyses further showed that FAPα was significantly upregulated in TNBC tissues and correlated with poor overall survival. Functionally, FAPα⁺ CAFs were positively associated with tumor growth, metastasis, and chemoresistance in TNBC. Mechanistically, FAPα+ CAFs promoted DTX resistance by suppressing ferroptosis and apoptosis in TNBC cells. IL-6 sreted by FAPα+ CAFs directly engaged IL-6R on DTX-treated TNBC cells and activated the STAT3 signaling pathway, thereby attenuating DTX-induced ferroptosis and apoptosis. This protective effect was reversed by the anti-IL-6R monoclonal antibody tocilizumab (TCZ). In clinical TNBC specimens, FAPα, IL-6, SLC7A11, and survivin were significantly overexpressed compared with adjacent normal tissues and were associated with tumor progression and poor prognosis. Collectively, our findings reveal a novel stromal-mediated mechanism of chemoresistance in which FAPα+ CAFs promote TNBC progression and DTX resistance through the IL-6/STAT3-dependent inhibition of ferroptosis and apoptosis. Targeting the FAPα+ CAF/IL-6/STAT3 axis may provide a promising therapeutic strategy for overcoming DTX resistance in TNBC.",
+      "journal": "Biochem Pharmacol",
+      "date": "2026-12-20",
+      "authors": [
+        "Pan W",
+        "Wang Z",
+        "Wang Z",
+        "Zhang Z",
+        "Wang Q",
+        "Liu B",
+        "Zhong J",
+        "Dai H",
+        "Wang C",
+        "Xia C",
+        "Liu F"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.bcp.2026.118751",
+      "journal_tier": 2,
+      "impact": 5.3,
+      "section": "onko",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43217944",
+      "title": "Tacrolimus-loaded polymeric nanocapsules attenuate vascular toxicity and modulate patient-derived Th17 cells from autoimmune hepatitis.",
+      "abstract": "Autoimmune hepatitis (AIH) and other autoimmune diseases rely on tacrolimus (TAC) and similar immunosuppressants, whose narrow therapeutic window and broad immunosuppression limit clinical use. Here, we evaluate whether polymeric nanoencapsulation can improve TAC's safety profile while modulating Th17 responses in cells from AIH patients. Tacrolimus-loaded poly(ε-caprolactone) nanocapsules (NCtac) were prepared by interfacial deposition and characterized for particle size, polydispersity, zeta potential, pH, drug content, and encapsulation efficiency. The formulation exhibited nanosized particles (~213 nm) with low polydispersity, a zeta potential of approximately -13 mV, and a mildly acidic pH (~5.4), with a drug content of 98.80 ± 2.5 mg·mL-1 and an encapsulation efficiency of 99.17 ± 0.3%. NCtac displayed sustained drug release in vitro (~56% over 48 h vs. ~90% for nonencapsulated TAC). Safety was assessed using complementary in vitro and ex vivo models. NCtac was non-cytotoxic in human fibroblasts and HepG2 cells and was classified as non-irritant in the HET-CAM assay. NCtac significantly reduced AST and ALT release compared with nonencapsulated TAC, which alone increased ALT relative to control at higher concentrations. In a microvessel networking assay, nonencapsulated TAC at the highest concentration reduced vessel density. In contrast, NCtac preserved vascular development at all tested concentrations, indicating that nanoencapsulation attenuates TAC-induced vascular toxicity. In Th17 cells differentiated from AIH patients (n = 7) and healthy subjects (n = 5), NCtac significantly upregulated CD39 (p = 0.022) and IL-10 (p = 0.043) in AIH-derived cells, markers of regulatory function, indicating a shift toward an immunoregulatory Th17 phenotype. Direct comparison between groups showed a significant difference only for IL-10 under NC treatment, which was higher in healthy subjects (p = 0.0021). These findings offer preliminary, exploratory evidence that nanoencapsulated TAC may be associated with upregulation of regulatory markers in patient-derived Th17 cells in autoimmune hepatitis. Given the small sample size and the immunosuppressive status of the AIH cohort, these observations should be regarded as hypothesis-generating, warranting confirmation in larger, ideally treatment-naïve cohorts and in vivo models before any translational potential of NCtac can be assessed.",
+      "journal": "Life Sci",
+      "date": "2026-12-20",
+      "authors": [
+        "Gomes GS",
+        "Benin T",
+        "Palma VM",
+        "Alves ACS",
+        "Piton YV",
+        "Visioli F",
+        "Arbo MD",
+        "Garcia SC",
+        "Villas P",
+        "Longhi MS",
+        "Guterres SS",
+        "Pohlmann AR",
+        "Frank LA"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.lfs.2026.124847",
+      "journal_tier": 2,
+      "impact": 5.2,
+      "section": "kardiyometabolik",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43217943",
+      "title": "RACGAP1 acts as a nuclear scaffold for MYC to drive the unfolded protein response and defines a therapeutic vulnerability in esophageal squamous cell carcinoma.",
+      "abstract": "The MYC oncogene drives aggressive malignancies such as esophageal squamous cell carcinoma (ESCC) and induces marked endoplasmic reticulum (ER) stress, rendering tumor cells reliant on the unfolded protein response (UPR) for survival. Despite the established concept of oncogene addiction to UPR pathways, the epigenetic co-factors required for MYC to sustain this protective signaling remain largely elusive. By interrogating genome-scale CRISPR-Cas9 dependency datasets, we identified RACGAP1 as a lineage-enriched vulnerability associated with MYC amplification in ESCC. While classically characterized as a regulator of cytokinesis, we uncover an essential, non-canonical nuclear function for RACGAP1 in buffering MYC-induced ER stress. RACGAP1 depletion selectively triggers apoptosis in MYC-high ESCC cells by disrupting the critical IRE1α-XBP1s UPR axis, significantly suppressing tumor growth in vitro and in vivo. Mechanistically, RACGAP1 physically interacts with MYC and acts as a structural scaffold, coupling MYC to the core transcriptional initiation complex on the promoters of XBP1 and ERN1, thereby driving the expression of UPR genes. Furthermore, we show that MYC directly transactivates RACGAP1 expression via conserved E-box motifs, establishing a reciprocal positive feedback loop that reinforces this adaptive transcriptional circuitry. Collectively, our findings describe a previously unrecognized structural paradigm of MYC-driven UPR regulation and nominate the RACGAP1-MYC interactive axis as a candidate synthetic lethal vulnerability for the targeted treatment of MYC-amplified ESCC.",
+      "journal": "Life Sci",
+      "date": "2026-12-20",
+      "authors": [
+        "Zhao W",
+        "Chen X",
+        "Cui F",
+        "Wang C",
+        "Wang M",
+        "Lin Z"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.lfs.2026.124864",
+      "journal_tier": 2,
+      "impact": 5.2,
+      "section": "onko",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43217939",
+      "title": "Thermoreversible pickering emulgels stabilised by cellulose nanocrystals for gastrointestinal applications.",
+      "abstract": "Current therapies for inflammatory bowel disease (IBD) are limited by poor drug solubility, systemic adverse effects, and inadequate retention at the site of inflammation. Using budesonide (BUD) as an example of an IBD small drug therapeutic with poor aqueous solubility and adalimumab (Adb) as a biologic, this study developed a thermoresponsive, in situ gelling delivery system for localised gastrointestinal delivery of small drug molecules and biologics in IBD. Oil-in-water Pickering emulsions stabilised with 0.2% (w/w) cellulose nanocrystals (CNCs) and containing 40-70% (w/w) oil were reinforced by the thermogelling polymer Pluronic F127 (15-25% w/w) in the bulk, to impart a sol-gel transition at physiological temperature. Formulations were characterised for droplet size, rheological behaviour, ex vivo mucoadhesion, cytotoxicity, in vitrorelease, and epithelial permeability. Thermoresponsive behaviour was retained in formulations with 40-50% oil, but was lost at oil content ≥ 60%. The optimised emulgels displayed thixotropic properties and better mucoadhesion than chitosan and F127 controls. Sustained drug release was observed in both Fasted-state simulated intestinal fluid (FaSSIF) and fasted-state simulated colonic fluid (FaSSCoF). In FaSSIF, cumulative BUD release reached approximately 90% at 120 h, and Adb release reached 32% at 72 h. In FaSSCoF, cumulative BUD and Adb release reached 70% and 49%, respectively The formulations were non-cytotoxic and preserved epithelial barrier integrity. Adb transport across Caco-2 monolayers was limited, as expected from its high molecular weight, although prolonged contact with the inflamed mucosa achieved by the emulgel may still constitute a clinically effective delivery strategy. Overall, CNC-stabilised thermoreversible Pickering emulgels are a promising platform for localised gastrointestinal drug delivery of both hydrophobic and biologic therapeutics for IBD treatment.",
+      "journal": "Int J Pharm",
+      "date": "2026-12-20",
+      "authors": [
+        "Akapan P",
+        "Zhang Y",
+        "Ding N",
+        "da Silva M",
+        "Vllasaliu D",
+        "Dreiss CA"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.ijpharm.2026.127815",
+      "journal_tier": 2,
+      "impact": 5.3,
+      "section": "onko",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
         "recency": 0.0
       },
       "tier": 3,
@@ -1583,85 +1903,172 @@
       "abstract_tr": ""
     },
     {
-      "pmid": "43212850",
-      "title": "Reconciling discrepancies in psychedelic neuroimaging: A multi-site examination.",
-      "abstract": "AIM: Randomized clinical trials have renewed interest in psychedelic compounds such as psilocybin and LSD, prompting efforts to understand their neural mechanisms. Pharmacological resting-state fMRI (ph-rsfMRI) offers a powerful means of identifying systems-level signatures of psychedelic neurobiology, but conflicting findings have raised concerns about reliability-particularly regarding 'global brain connectivity' (GBC), which has yielded nearly opposite effects across two leading sites. METHODS: We applied multiple preprocessing and analysis pipelines to four datasets-LSD and psilocybin from both Imperial College London (ICL; n = 20 LSD, n = 15 psilocybin) and the University of Zurich (UZH; n = 24 LSD, n = 23 psilocybin)-and compared group- and subject-level effects. To further investigate, we conducted principal component analysis (PCA) on pooled drug-specific datasets to assess latent structure in interindividual variability. RESULTS: While differences in preprocessing strategy accounted for part of the divergence, inconsistencies persisted. PCA revealed substantial interindividual variability and shared spatial patterns across sites, despite divergent group-level effects. These findings suggest that, beyond methodological variation, insufficient recognition of individual differences and sampling variability are key contributors to reported inconsistencies. Findings were more consistent for LSD than psilocybin; the latter should be considered preliminary given methodological differences in scan design across datasets. CONCLUSIONS: While limited to voxel-wise GBC, our findings highlight the need to complement group-level averages with study designs that also explicitly characterize and account for interindividual variability. Larger and more richly phenotyped ph-rsfMRI studies are needed to systematically characterize the diversity of responses to psychedelics, thereby advancing towards precision psychiatry approaches to therapy.",
-      "journal": "Br J Clin Pharmacol",
+      "pmid": "43219227",
+      "title": "Quinolone Derivatives for Diabetic Foot Infections: A Review of Design Strategies, Antimicrobial Activity, and Therapeutic Potential.",
+      "abstract": "INTRODUCTION: Diabetic foot infections (DFIs) create devastating and severe complications. They account for most non-traumatic lower-limb amputations globally. Quinoline and its derivatives combine a rigid, planar bicyclic aromatic nucleus with extraordinary amenability to structural diversification, and the scaffold underpins clinically approved agents spanning antimalarials (quinine), fluoroquinolone antibiotics (ciprofloxacin, levofloxacin), and antitubercular drugs (bedaquiline). This review critically evaluates existing hybrid quinoline derivatives containing pharmacophores such as triazoles, imidazoles, benzimidazoles, chalcones, and other heterocyclic moieties as antimicrobial agents for the treatment of DFIs. METHOD: A critical survey of the literature published between 2010 and 2026. It provides synthetic strategies for quinoline core construction and functionalization, structural analyses, biological evaluation, and mechanistic evidence for quinolone derivatives. RESULT: The key structural determinants for potency have been identified at C-2, C-3, C-6, C-7, and C-8, with the C-7 basic substituent and the C-3 heterocyclic appendage having the largest influence on broad-spectrum activity. DISCUSSION: Hybrid architectures of quinoline core and secondary pharmacophores enable inhibition of multiple bacterial targets. Most notably, DNA gyrase/topoisomerase IV and biofilm biosynthetic machinery Conclusion: Quinoline derivatives show promising activity against DFI pathogens, including Methicillin- Resistant S. aureus (MRSA) and Multidrug-Resistant (MDR) Gram-negatives. However, there is a large translational gap, as most promising compounds have not progressed beyond in vitro testing. This gap emphasizes the need for systematic in vivo validation and pharmacokinetic optimization.",
+      "journal": "Curr Pharm Des",
       "date": "2026-12-18",
       "authors": [
-        "Moujaes F",
-        "Girn M",
-        "Roseman L",
-        "Spreng RN",
-        "Vollenweider FX",
-        "Nutt DJ",
-        "Anticevic A",
-        "Carhart-Harris RL",
-        "Preller KH"
+        "Zayed MF",
+        "Farag HM"
       ],
       "pubtypes": [
         "Journal Article"
       ],
-      "doi": "10.1002/bcp.70970",
-      "journal_tier": 2,
-      "impact": 3.5,
-      "section": "diger",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43212683",
-      "title": "Machine learning with maturational covariates for neonatal phenobarbital dosing: Does adding a trough concentration improve performance?",
-      "abstract": "AIMS: Phenobarbital remains a first-line antiseizure medication for neonatal seizures despite wide pharmacokinetic variability. This study evaluated machine learning (ML) algorithms predicting phenobarbital doses using covariates, with and without an early day 3 trough concentration, and compared dose error, target attainment and safety against standard dosing. METHODS: Using the Völler pharmacokinetic model, 10 000 neonates were simulated. Predictors were postnatal age, birth weight and target steady-state concentration (Css) (a priori), plus a day 3 trough (a posteriori). Six ML algorithms and a maximum a posteriori Bayesian (MAPB) comparator were evaluated. Target attainment (15 to 40 mg/L) and toxicity risk (Css > 45 mg/L) were compared using McNemar's test. RESULTS: CatBoost, LightGBM, XGBoost and SVR performed similarly. Adding trough concentration reduced dose error across all algorithms. Target attainment was similar for standard dosing (79.4%) and the a priori model (78.7%) and higher for the a posteriori model (82.3%). Toxicity risk was higher under both ML strategies than standard dosing (9.5% and 8.5% vs. 5.2%). The MAPB approach using the same trough concentration matched the a posteriori model's dose error with higher target attainment (83.9%) and lower toxicity risk (6.4%). CONCLUSIONS: ML models using maturational covariates lowered dose error against the simulated reference dose but did not consistently improve target attainment, and both ML strategies yielded higher toxicity risk than standard dosing. An MAPB approach using the same trough achieved dose accuracy comparable to the ML model while offering a lower risk of toxicity, indicating no clear clinical advantage of ML over Bayesian forecasting.",
-      "journal": "Br J Clin Pharmacol",
-      "date": "2026-12-18",
-      "authors": [
-        "Methaneethorn J",
-        "AlEjielat R"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1002/bcp.70975",
-      "journal_tier": 2,
-      "impact": 3.5,
-      "section": "klinik",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43212353",
-      "title": "Calcitonin gene-related peptide-targeting therapies and migraine's acute-preventive divide: Toward a mechanism-based treatment framework.",
-      "abstract": "Migraine is a highly prevalent neurological disorder in which calcitonin gene-related peptide (CGRP) is a central pathophysiological mediator, affecting more than one billion people globally and, in a national population-based Saudi survey, an adjusted 25.0% of adults. Pharmacological treatment has traditionally been divided into acute and preventive categories, a framework shaped substantially by historical limitations in drug availability rather than by disease biology alone. CGRP contributes to migraine across two temporal scales: phasic release during attacks drives vasodilation, mast-cell degranulation, and Aδ-fibre sensitisation, while tonically elevated interictal CGRP has been associated with persistent sensitisation between attacks. Rimegepant and atogepant show that CGRP-receptor blockade can address both acute and preventive treatment goals through a single molecular target, and rimegepant is approved for both uses; whether this reflects action on a distinct tonic process or simply sustained receptor occupancy remains unresolved. Across pivotal episodic-migraine trials, anti-CGRP monoclonal antibodies achieve 50% responder rates of approximately 48-59%, against placebo rates of approximately 27-37%. In the only head-to-head randomised trial (HER-MES), erenumab produced fewer discontinuations due to adverse events than topiramate (10.6 versus 38.9%, the primary endpoint) and a higher 50% responder rate (55.4 versus 31.2%, a key secondary endpoint). Randomised evidence, strongest for erenumab, supports initiating anti-CGRP monoclonal antibodies in medication-overuse headache without mandatory prior withdrawal. This narrative Review argues that dual-purpose CGRP-targeting therapies challenge the acute-preventive distinction and support a more mechanism-based framework, while distinguishing throughout what the evidence establishes from what it merely suggests, and acknowledging the cost, access, and long-term safety uncertainties relevant to clinical pharmacists and neurologists in Saudi Arabia and the Gulf Cooperation Council region.",
-      "journal": "Saudi Pharm J",
-      "date": "2026-12-18",
-      "authors": [
-        "Omaer A"
-      ],
-      "pubtypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "doi": "10.1007/s44446-026-00125-8",
+      "doi": "10.2174/0113816128536430261207174717",
       "journal_tier": 3,
-      "impact": 3.5,
+      "impact": 3.0,
       "section": "klinik",
-      "score": 45.0,
+      "score": 35.0,
       "score_parts": {
         "journal": 35,
-        "pubtype": 10,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43219226",
+      "title": "Cannabinoid Receptor Dysregulation as a Central Node in Metaflammation and Homeostatic Disruption of Metabolic Syndrome: A Molecular Therapeutic Perspective.",
+      "abstract": "INTRODUCTION: Metabolic syndrome (MetS) represents a global health burden characterized by a cluster of interrelated metabolic abnormalities, including insulin resistance, central obesity, dyslipidemia, hypertension, and non-alcoholic fatty liver disease (NAFLD). Increasing evidence highlights the pivotal role of the endocannabinoid system (ECS) in regulating energy balance, glucose metabolism, lipid homeostasis, and inflammatory responses. This review aims to comprehensively discuss the mechanistic role of cannabinoid receptor signaling in the pathogenesis of MetS, with particular emphasis on the disease-specific functions of the CB1-CB2 axis and the experimental status of ECS-targeting phytoconstituents as candidates for obesity-related metabolic disturbances and associated hepatic complications. METHODS: A comprehensive literature search was conducted using major electronic databases, including Pub- Med/MEDLINE, Scopus, Web of Science, Google Scholar, and ScienceDirect, to identify relevant studies on cannabinoid receptor signaling and metabolic syndrome. Original research articles, review articles, and preclinical and clinical studies investigating the roles of CB1 and CB2 receptors in diabetes, obesity, hyperlipidemia, hypertension, and NAFLD, as well as phytoconstituents targeting the ECS, were critically evaluated and synthesized. DISCUSSION: CB₁ and CB₂ signaling may influence metabolic regulation and inflammation, although receptor effects vary across tissues and experimental models. Most positive findings for ECS-targeting phytoconstituents concern cellular or animal models of obesity-related metabolic abnormalities and liver injury. These data identify therapeutic candidates rather than established treatments for MetS; controlled clinical efficacy and long-term safety remain insufficiently demonstrated. RESULTS: The ECS, primarily mediated through cannabinoid receptors CB1 and CB2, exhibits tissue-specific and disease-dependent functions. Overactivation of CB1 receptors is strongly associated with the pathogenesis of obesity, type 2 diabetes, hyperlipidemia, and hepatic steatosis, whereas reported effects of CB2 receptor activation are context-dependent and predominantly derived from experimental models. Among the phytoconstituents examined, CBD has not shown consistent metabolic benefit over placebo in a small human pilot trial; THCV has yielded a preliminary glycemic signal; and β-caryophyllene has primarily in vitro and animal evidence. Claims of disease-wide therapeutic efficacy or superior clinical safety are therefore premature. CONCLUSION: ECS-targeting phytoconstituents should currently be considered investigational candidates for obesity-related metabolic disturbances and associated hepatic complications, rather than validated therapies for MetS as a whole. Target-specific preclinical validation and adequately powered clinical studies are needed to establish efficacy, safety, and relevance to distinct metabolic outcomes.",
+      "journal": "Curr Pharm Des",
+      "date": "2026-12-18",
+      "authors": [
+        "Pawar HD",
+        "Sharma T",
+        "Raval R",
+        "Barote P",
+        "Salve Y",
+        "Goyal SN"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.2174/0113816128460163261210180553",
+      "journal_tier": 3,
+      "impact": 3.0,
+      "section": "kardiyometabolik",
+      "score": 35.0,
+      "score_parts": {
+        "journal": 35,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43219178",
+      "title": "GSk-3β Derivatives as Potential Inhibitors for Targeting Alzheimer's Disease: A Promising Therapeutic Strategy.",
+      "abstract": "Alzheimer's Disease (AD) is a progressive neurodegenerative disorder that manifests clinically with memory impairment, cognitive decline, and brain dysfunction. A lot of research has been done, but there is no cure at the moment, and the available treatments only relieve the symptoms. GSK-3β is a major target among the various pathogenic pathways implicated in AD because it plays a key role in tau hyperphosphorylation, amyloid-β generation, oxidative stress, and neuroinflammation. GSK-3 is a well-known serine/ threonine kinase, identified as the enzyme that phosphorylates and inhibits glycogen synthase. Hence, GSK-3β inhibition has attracted considerable interest as a potential disease-modifying strategy. This review highlights the structural diversity, mechanistic insights, and clinical value of GSK-3β derivatives as potential inhibitors. Particular attention is paid to small-molecule scaffolds that can modulate GSK-3β activity with improved selectivity and pharmacokinetic parameters, such as oxadiazoles, thiadiazolidinones, purines, and pyrimidines, along with their SAR studies. Moreover, the application of computer-aided drug design, molecular docking, and virtual screening approaches has facilitated the rapid Identification and optimization of new GSK-3β inhibitors. Preclinical evidence of neuroprotective effects and improved cognitive outcomes further supports the therapeutic relevance of these derivatives. This review highlights the potential of GSK-3β derivatives as new therapeutic opportunities for AD and the path to future clinical translation, bridging recent advances in medicinal chemistry and computational drug design.",
+      "journal": "Curr Pharm Des",
+      "date": "2026-12-17",
+      "authors": [
+        "Panjeta R",
+        "Jhagta C",
+        "Singh M"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.2174/0113816128524741261208074008",
+      "journal_tier": 3,
+      "impact": 3.0,
+      "section": "klinik",
+      "score": 35.0,
+      "score_parts": {
+        "journal": 35,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43219177",
+      "title": "Dexmedetomidine for Sedation and Analgesia in Adult Patients: A Narrative Review.",
+      "abstract": "Dexmedetomidine is a highly selective α2-adrenoceptor agonist that has reshaped contemporary approaches to procedural and intensive-care sedation because it produces an arousable, cooperative sedative state while preserving respiratory drive and reducing opioid requirements. Acting principally on α2 receptors in the locus coeruleus, it induces a condition that resembles natural non-rapid-eye-movement sleep, distinguishing it mechanistically from the gamma-aminobutyric acid (GABA)-ergic sedatives that have traditionally been the mainstay of sedation in critical care. This review summarises the randomised and meta-analytic evidence published over the past 20 years on the use of dexmedetomidine for sedation and analgesia in adults across the intensive care unit, the operating room, procedural suites, and regional anaesthesia. Such a review is timely because the use of dexmedetomidine has expanded rapidly in all of these settings, and recently published multicentre trials and updated international sedation guidelines call for a critical appraisal that weighs its clinical benefits against its cardiovascular adverse effects. In mechanically ventilated critically ill adults, dexmedetomidine provides sedation comparable to that achieved with benzodiazepines and propofol, reduces the incidence and duration of delirium, and modestly shortens mechanical ventilation and intensive care unit stay; however, no effect on mortality has been demonstrated. It also improves the quality of sleep during critical illness. As an anaesthetic adjunct, it decreases perioperative opioid requirements, attenuates the haemodynamic response to laryngoscopy, reduces emergence agitation and post-anaesthetic shivering, lowers the incidence of postoperative delirium in older patients, and prolongs sensory block and analgesia when added to local anaesthetics for neuraxial and peripheral techniques. Its principal adverse effects, which are dose-related, are bradycardia and hypotension, together with a transient hypertensive response after rapid loading and the potential for rebound phenomena after prolonged infusion. Careful titration, avoidance of rapid boluses and attention to patient selection allow these effects to be managed in most settings. The overall evidence supports dexmedetomidine as a versatile, well-tolerated agent whose main benefits are lighter sedation with a lower risk of delirium and its contribution to multimodal analgesia, rather than improved survival. Clinicians should therefore individualise its use according to the required depth of sedation and the cardiovascular status of each patient.",
+      "journal": "Curr Pharm Des",
+      "date": "2026-12-17",
+      "authors": [
+        "Karcioglu O",
+        "Ozkaya B",
+        "Kaytuoglu N",
+        "Erdem AB",
+        "Beyoglu R",
+        "Bozkurt S",
+        "Vargun P",
+        "Sahin S"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.2174/0113816128537347261206120728",
+      "journal_tier": 3,
+      "impact": 3.0,
+      "section": "noro",
+      "score": 35.0,
+      "score_parts": {
+        "journal": 35,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43218932",
+      "title": "The top JPharmSci reviewers for 2026.",
+      "abstract": "",
+      "journal": "J Pharm Sci",
+      "date": "2026-11-03",
+      "authors": [
+        "Audus KL"
+      ],
+      "pubtypes": [
+        "Editorial"
+      ],
+      "doi": "10.1016/j.xphs.2026.104580",
+      "journal_tier": 2,
+      "impact": 3.3,
+      "section": "diger",
+      "score": 35.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": -25,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43218065",
+      "title": "Multitarget Anti-Inflammatory Effects of a Hybrid Molecule of Ketoprofen and Triclosan Associated With Modulation of Inflammatory Mediators and NF-κB Signaling.",
+      "abstract": "BACKGROUND: Pain and inflammation are fundamental pathophysiological processes involved in various clinical conditions. Combining compounds with distinct mechanisms of action can produce synergistic or additive effects, reducing the necessary doses and minimizing the adverse effects of prolonged nonsteroidal anti-inflammatory drug (NSAID) use. OBJECTIVE: To evaluate the anti-inflammatory and analgesic activities of JO04 (5-chloro-2-(2,4-dichlorophenoxy) phenyl propanoate 2-(3-benzyl phenyl)), a synthesized hybrid molecule obtained by covalently linking the NSAID ketoprofen to the antiseptic triclosan. METHODS: Male Swiss mice were evaluated in paw edema, air pouch, zymosan-induced arthritis, von Frey, and articular incapacitation tests; COX activity and gastric toxicology were also assessed. RESULTS: JO04 inhibited paw edema induced by carrageenan, histamine, serotonin, and bradykinin; reduced leukocyte migration and levels of TNF-α, IL-1β, IL-6, and IL-8, while increasing IL-10. In zymosan-induced arthritis, JO04 reduced joint swelling and joint TNF-α/IL-1β levels, increased the nociceptive threshold in the von Frey test and paw elevation time, and inhibited NF-κB activation. Inhibition of cyclooxygenase-mediated prostaglandin synthesis was also observed. Gastric toxicology showed less extensive lesions and less mucus reduction than its precursors after single administration, with no significant alterations after daily administration. CONCLUSION: JO04 exhibits significant anti-inflammatory and analgesic activities, accompanied by reduced NF-κB activation, decreased pro-inflammatory cytokines, reduced leukocyte migration, and attenuated responses to histamine, serotonin, and bradykinin. However, these associations do not establish NF-κB inhibition as the primary causal mechanism.",
+      "journal": "Fundam Clin Pharmacol",
+      "date": "2027-01",
+      "authors": [
+        "Dos Santos DBS",
+        "Dos Santos Ferreira KN",
+        "da Costa de Andrade J",
+        "Ferreira AB",
+        "Laureano-Melo R",
+        "da Silva Côrtes W",
+        "Capim SL",
+        "Marinho BG"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1111/fcp.70127",
+      "journal_tier": 3,
+      "impact": 2.4,
+      "section": "noro",
+      "score": 35.0,
+      "score_parts": {
+        "journal": 35,
+        "pubtype": 0,
         "recency": 0.0
       },
       "tier": 3,
@@ -1795,22 +2202,21 @@
       "abstract_tr": ""
     },
     {
-      "pmid": "43216076",
-      "title": "Comment on \"How Feasible is the Use of Saliva for Antiviral Therapeutic Drug Monitoring? A Systematic Review and Analysis\".",
+      "pmid": "43218904",
+      "title": "Extracorporeal treatment in lithium poisoning: Why clinical outcomes matter beyond timing.",
       "abstract": "",
-      "journal": "Clin Pharmacokinet",
-      "date": "2026-12-19",
+      "journal": "Br J Clin Pharmacol",
+      "date": "2026-12-20",
       "authors": [
-        "Poojar B"
+        "Shabaka A"
       ],
       "pubtypes": [
-        "Letter",
-        "Comment"
+        "Letter"
       ],
-      "doi": "10.1007/s40262-026-01724-3",
+      "doi": "10.1002/bcp.70950",
       "journal_tier": 2,
-      "impact": 4.6,
-      "section": "klinik",
+      "impact": 3.5,
+      "section": "toksikoloji",
       "score": 30.0,
       "score_parts": {
         "journal": 60,
@@ -1864,6 +2270,32 @@
         "Letter"
       ],
       "doi": "10.1007/s40262-026-01751-0",
+      "journal_tier": 2,
+      "impact": 4.6,
+      "section": "klinik",
+      "score": 30.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": -30,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43216076",
+      "title": "Comment on \"How Feasible is the Use of Saliva for Antiviral Therapeutic Drug Monitoring? A Systematic Review and Analysis\".",
+      "abstract": "",
+      "journal": "Clin Pharmacokinet",
+      "date": "2026-12-19",
+      "authors": [
+        "Poojar B"
+      ],
+      "pubtypes": [
+        "Letter",
+        "Comment"
+      ],
+      "doi": "10.1007/s40262-026-01724-3",
       "journal_tier": 2,
       "impact": 4.6,
       "section": "klinik",
